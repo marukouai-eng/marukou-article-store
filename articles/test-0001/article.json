@@ -1,0 +1,11 @@
+{
+  "id": "test-0001",
+  "site": "marukou",
+  "title": "接続テスト記事（自動公開の試験・あとで削除可）",
+  "slug": "auto-post-connection-test-0001",
+  "status": "draft",
+  "categories": ["テスト"],
+  "excerpt": "自動投稿パイプラインの接続テスト。",
+  "content_html": "<p>これは自動投稿の仕組みの接続テストです。問題なければ削除してください。</p><p>{{IMG:eye.jpg}}</p>",
+  "images": [ {"url":"articles/test-0001/eye.jpg","filename":"eye.jpg","featured":true,"alt":"テスト画像"} ]
+}
