@@ -1,0 +1,11 @@
+{
+  "id": "test-0002",
+  "site": "marukou",
+  "title": "ヘルパー送信テスト（下書き・削除可）",
+  "slug": "helper-push-test-0002",
+  "status": "draft",
+  "categories": ["テスト"],
+  "excerpt": "push_article.pyの動作確認。",
+  "content_html": "<p>送信ヘルパーのテストです。</p><p>{{IMG:photo.jpg}}</p>",
+  "images": [ {"url":"","filename":"photo.jpg","featured":true,"alt":"テスト写真"} ]
+}
