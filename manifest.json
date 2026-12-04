@@ -30,6 +30,11 @@
       "id": "conntest2-yane-20261204",
       "site": "yane",
       "json": "articles/conntest2-yane-20261204/article.json"
+    },
+    {
+      "id": "conntest3-gaiheki-20261204",
+      "site": "gaiheki",
+      "json": "articles/conntest3-gaiheki-20261204/article.json"
     }
   ]
 }

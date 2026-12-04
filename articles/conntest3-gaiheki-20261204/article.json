@@ -1,0 +1,20 @@
+{
+  "id": "conntest3-gaiheki-20261204",
+  "site": "gaiheki",
+  "title": "【接続テスト3】既存カテゴリー＋imgタグの確認（下書き・削除可）gaiheki",
+  "slug": "auto-post-conntest3-gaiheki-20261204",
+  "status": "draft",
+  "categories": [
+    "外壁塗装について"
+  ],
+  "excerpt": "既存カテゴリーとimgタグ描画の接続テスト（下書き）。",
+  "content_html": "<p>これは既存カテゴリー＋imgタグの接続テストです（gaiheki3）。確認後に削除してください。</p><p><img src=\"{{IMG:img.jpg}}\" alt=\"接続テスト画像外壁3\"></p>",
+  "images": [
+    {
+      "url": "https://raw.githubusercontent.com/marukouai-eng/marukou-article-store/main/articles/conntest3-gaiheki-20261204/img.jpg",
+      "filename": "img.jpg",
+      "featured": true,
+      "alt": "接続テスト画像外壁3"
+    }
+  ]
+}
