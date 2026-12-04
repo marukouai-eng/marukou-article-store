@@ -1,0 +1,20 @@
+{
+  "id": "conntest2-yane-20261204",
+  "site": "yane",
+  "title": "【接続テスト2】画像つき自動投稿の確認（下書き・削除可）yane",
+  "slug": "auto-post-conntest2-yane-20261204",
+  "status": "draft",
+  "categories": [
+    "テスト"
+  ],
+  "excerpt": "画像つき自動投稿パイプラインの接続テスト（下書き）。",
+  "content_html": "<p>これは画像つき自動投稿の接続テストです（yane）。確認後に削除してください。</p><p>{{IMG:img.jpg}}</p>",
+  "images": [
+    {
+      "url": "https://raw.githubusercontent.com/marukouai-eng/marukou-article-store/main/articles/conntest2-yane-20261204/img.jpg",
+      "filename": "img.jpg",
+      "featured": true,
+      "alt": "接続テスト画像屋根ラボ"
+    }
+  ]
+}

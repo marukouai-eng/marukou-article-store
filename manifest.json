@@ -15,6 +15,21 @@
       "id": "conntest-yane-20261204",
       "site": "yane",
       "json": "articles/conntest-yane-20261204/article.json"
+    },
+    {
+      "id": "conntest2-marukou-20261204",
+      "site": "marukou",
+      "json": "articles/conntest2-marukou-20261204/article.json"
+    },
+    {
+      "id": "conntest2-gaiheki-20261204",
+      "site": "gaiheki",
+      "json": "articles/conntest2-gaiheki-20261204/article.json"
+    },
+    {
+      "id": "conntest2-yane-20261204",
+      "site": "yane",
+      "json": "articles/conntest2-yane-20261204/article.json"
     }
   ]
 }
