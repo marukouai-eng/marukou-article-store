@@ -5,6 +5,11 @@
       "id": "conntest-marukou-20261204",
       "site": "marukou",
       "json": "articles/conntest-marukou-20261204/article.json"
+    },
+    {
+      "id": "conntest-gaiheki-20261204",
+      "site": "gaiheki",
+      "json": "articles/conntest-gaiheki-20261204/article.json"
     }
   ]
 }
