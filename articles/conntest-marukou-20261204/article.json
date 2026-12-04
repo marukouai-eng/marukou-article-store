@@ -1,0 +1,11 @@
+{
+  "id": "conntest-marukou-20261204",
+  "site": "marukou",
+  "title": "【接続テスト】自動投稿の確認（下書き・削除可）marukou",
+  "slug": "auto-post-conntest-marukou-20261204",
+  "status": "draft",
+  "categories": ["テスト"],
+  "excerpt": "自動投稿パイプラインの接続テスト（下書き）。",
+  "content_html": "<p>これは自動投稿の仕組みの接続テストです（marukou）。確認後に削除してください。</p><p>{{IMG:img.jpg}}</p>",
+  "images": [ {"url":"","filename":"img.jpg","featured":true,"alt":"テスト画像"} ]
+}
