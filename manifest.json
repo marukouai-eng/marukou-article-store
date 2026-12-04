@@ -1,15 +1,4 @@
 {
   "note": "記事の置き場所。Claudeが追記し、各サイトのプラグインがsite別に取得して公開する。",
-  "articles": [
-    {
-      "id": "test-0001",
-      "site": "marukou",
-      "json": "articles/test-0001/article.json"
-    },
-    {
-      "id": "test-0002",
-      "site": "marukou",
-      "json": "articles/test-0002/article.json"
-    }
-  ]
+  "articles": []
 }
