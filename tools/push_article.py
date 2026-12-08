@@ -49,6 +49,10 @@ def main():
     # 画像の実在チェック
     for img in art.get("images", []):
         fn = img.get("filename") or ""
+        if str(img.get("url", "")).startswith("http"):
+            continue  # サイト上の既存画像(フルURL)はプラグインが直接取得する
+        if not img.get("url"):
+            print("ERROR: images[].url is empty (plugin skips it): " + fn); sys.exit(1)
         if fn and not os.path.isfile(os.path.join(src, fn)):
             print("ERROR: image file missing in src: " + fn); sys.exit(1)
 
