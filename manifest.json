@@ -1,4 +1,10 @@
 {
   "note": "記事の置き場所。Claudeが追記し、各サイトのプラグインがsite別に取得して公開する。",
-  "articles": []
+  "articles": [
+    {
+      "id": "gaiheki-20261208",
+      "site": "gaiheki",
+      "json": "articles/gaiheki-20261208/article.json"
+    }
+  ]
 }
