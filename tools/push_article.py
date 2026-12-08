@@ -56,26 +56,12 @@ def main():
         if fn and not os.path.isfile(os.path.join(src, fn)):
             print("ERROR: image file missing in src: " + fn); sys.exit(1)
 
-    # 1) コピー
-    dst = os.path.join(repo, "articles", a.id)
+    # 検査待ち(pending/)に置くだけ。manifest.json には載せない=公開されない。
+    # 公開は会社PCの Codex 検査に合格した後だけ(codex_gate.py)。
+    dst = os.path.join(repo, "pending", a.id)
     if os.path.isdir(dst):
         shutil.rmtree(dst)
     shutil.copytree(src, dst)
-
-    # 2) manifest 更新
-    mpath = os.path.join(repo, "manifest.json")
-    manifest = {"note": "記事の置き場所。Claudeが追記し、各サイトのプラグインがsite別に取得して公開する。", "articles": []}
-    if os.path.isfile(mpath):
-        try:
-            with open(mpath, encoding="utf-8") as f:
-                manifest = json.load(f)
-        except Exception:
-            pass
-    arts = [x for x in manifest.get("articles", []) if x.get("id") != a.id]
-    arts.append({"id": a.id, "site": a.site, "json": "articles/%s/article.json" % a.id})
-    manifest["articles"] = arts
-    with open(mpath, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, ensure_ascii=False, indent=2)
 
     # 3) git
     run(["git", "add", "-A"], repo)
@@ -88,7 +74,8 @@ def main():
     rc, out, err = run(["git", "-c", "push.negotiate=true", "push", "origin", "HEAD:main"], repo)
     if rc != 0:
         print("ERROR push: " + out + " " + err); sys.exit(1)
-    print("OK pushed: " + a.id + " site=" + a.site)
+    print("OK 検査待ちに送信(未公開): pending/" + a.id)
+    print("Codex検査に合格するまで公開されません。manifest.json は編集しないこと。記録の状態は「検査待ち」。")
 
 if __name__ == "__main__":
     main()
