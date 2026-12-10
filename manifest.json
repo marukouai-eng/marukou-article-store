@@ -15,6 +15,11 @@
       "id": "gaiheki-20261210",
       "site": "gaiheki",
       "json": "articles/gaiheki-20261210/article.json"
+    },
+    {
+      "id": "marukou-20261210",
+      "site": "marukou",
+      "json": "articles/marukou-20261210/article.json"
     }
   ]
 }
