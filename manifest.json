@@ -65,6 +65,11 @@
       "id": "yane-20261213",
       "site": "yane",
       "json": "articles/yane-20261213/article.json"
+    },
+    {
+      "id": "yane-20261214",
+      "site": "yane",
+      "json": "articles/yane-20261214/article.json"
     }
   ]
 }
