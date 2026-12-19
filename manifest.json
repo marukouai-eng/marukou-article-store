@@ -110,6 +110,41 @@
       "id": "yane-20261219",
       "site": "yane",
       "json": "articles/yane-20261219/article.json"
+    },
+    {
+      "id": "yane-20261209",
+      "site": "yane",
+      "json": "articles/yane-20261209/article.json"
+    },
+    {
+      "id": "yane-20261217",
+      "site": "yane",
+      "json": "articles/yane-20261217/article.json"
+    },
+    {
+      "id": "gaiheki-20261218",
+      "site": "gaiheki",
+      "json": "articles/gaiheki-20261218/article.json"
+    },
+    {
+      "id": "marukou-20261218",
+      "site": "marukou",
+      "json": "articles/marukou-20261218/article.json"
+    },
+    {
+      "id": "yane-20261218",
+      "site": "yane",
+      "json": "articles/yane-20261218/article.json"
+    },
+    {
+      "id": "gaiheki-20261219",
+      "site": "gaiheki",
+      "json": "articles/gaiheki-20261219/article.json"
+    },
+    {
+      "id": "marukou-20261219",
+      "site": "marukou",
+      "json": "articles/marukou-20261219/article.json"
     }
   ]
 }
