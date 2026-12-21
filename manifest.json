@@ -170,6 +170,11 @@
       "id": "yane-20261221",
       "site": "yane",
       "json": "articles/yane-20261221/article.json"
+    },
+    {
+      "id": "marukou-20261221",
+      "site": "marukou",
+      "json": "articles/marukou-20261221/article.json"
     }
   ]
 }
