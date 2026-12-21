@@ -165,6 +165,11 @@
       "id": "gaiheki-20261221",
       "site": "gaiheki",
       "json": "articles/gaiheki-20261221/article.json"
+    },
+    {
+      "id": "yane-20261221",
+      "site": "yane",
+      "json": "articles/yane-20261221/article.json"
     }
   ]
 }
