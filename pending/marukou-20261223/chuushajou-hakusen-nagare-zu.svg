@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1050" width="750" height="1050">
+<rect width="750" height="1050" fill="#ffffff"/>
+<text x="375" y="52" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">白線の引き直しの流れ</text>
+<rect x="60" y="80" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="80" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="80" width="20" height="100" fill="#14213d"/>
+<text x="110" y="144" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">1</text>
+<text x="190" y="142" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">現地確認・寸法を測る</text>
+<polygon points="355,188 395,188 375,214" fill="#e60012"/>
+<rect x="60" y="220" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="220" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="220" width="20" height="100" fill="#14213d"/>
+<text x="110" y="284" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">2</text>
+<text x="190" y="282" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">入居者へ案内・車を移す</text>
+<polygon points="355,328 395,328 375,354" fill="#e60012"/>
+<rect x="60" y="360" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="360" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="360" width="20" height="100" fill="#14213d"/>
+<text x="110" y="424" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">3</text>
+<text x="190" y="422" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">路面の清掃・乾燥</text>
+<polygon points="355,468 395,468 375,494" fill="#e60012"/>
+<rect x="60" y="500" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="500" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="500" width="20" height="100" fill="#14213d"/>
+<text x="110" y="564" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">4</text>
+<text x="190" y="562" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">線の位置出し・養生</text>
+<polygon points="355,608 395,608 375,634" fill="#e60012"/>
+<rect x="60" y="640" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="640" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="640" width="20" height="100" fill="#14213d"/>
+<text x="110" y="704" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">5</text>
+<text x="190" y="702" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">下塗り（プライマー）</text>
+<polygon points="355,748 395,748 375,774" fill="#e60012"/>
+<rect x="60" y="780" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="780" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="780" width="20" height="100" fill="#14213d"/>
+<text x="110" y="844" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">6</text>
+<text x="190" y="842" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">白線・番号を塗る</text>
+<polygon points="355,888 395,888 375,914" fill="#e60012"/>
+<rect x="60" y="920" width="630" height="100" rx="12" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="60" y="920" width="100" height="100" rx="12" fill="#14213d"/>
+<rect x="140" y="920" width="20" height="100" fill="#14213d"/>
+<text x="110" y="984" text-anchor="middle" font-size="44" font-weight="bold" fill="#ffd400" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">7</text>
+<text x="190" y="982" font-size="34" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">乾いてから駐車を再開</text>
+</svg>
