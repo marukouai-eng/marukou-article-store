@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 720" width="750" height="720">
+<rect width="750" height="720" fill="#ffffff"/>
+<text x="375" y="52" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">扉の状態ごとの直し方の目安</text>
+<rect x="40" y="84" width="300" height="56" fill="#14213d"/><text x="190" y="122" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">扉の状態</text>
+<rect x="410" y="84" width="300" height="56" fill="#14213d"/><text x="560" y="122" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">向いている直し方</text>
+<rect x="40" y="170" width="300" height="140" rx="12" fill="#f4f6f9" stroke="#14213d" stroke-width="3"/>
+<circle cx="40" cy="170" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="40" y="181" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">A</text>
+<text x="190" y="230" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">サビ・穴・</text>
+<text x="190" y="272" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">大きなへこみ</text>
+<polygon points="350,225 380,225 380,210 402,240 380,270 380,255 350,255" fill="#e60012"/>
+<rect x="410" y="170" width="300" height="140" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<text x="560" y="230" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">補修してから</text>
+<text x="560" y="272" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗装</text>
+<rect x="40" y="350" width="300" height="140" rx="12" fill="#f4f6f9" stroke="#14213d" stroke-width="3"/>
+<circle cx="40" cy="350" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="40" y="361" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">B</text>
+<text x="190" y="410" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">色あせ・</text>
+<text x="190" y="452" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">小さな傷</text>
+<polygon points="350,405 380,405 380,390 402,420 380,450 380,435 350,435" fill="#e60012"/>
+<rect x="410" y="350" width="300" height="140" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<text x="560" y="410" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗装または</text>
+<text x="560" y="452" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">化粧フィルム</text>
+<rect x="40" y="530" width="300" height="140" rx="12" fill="#f4f6f9" stroke="#14213d" stroke-width="3"/>
+<circle cx="40" cy="530" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="40" y="541" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">C</text>
+<text x="190" y="590" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">木目などの柄で</text>
+<text x="190" y="632" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">見た目を変えたい</text>
+<polygon points="350,585 380,585 380,570 402,600 380,630 380,615 350,615" fill="#e60012"/>
+<rect x="410" y="530" width="300" height="140" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<text x="560" y="611" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">化粧フィルム</text>
+</svg>
