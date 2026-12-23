@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1090" width="750" height="1090">
+<rect width="750" height="1090" fill="#ffffff"/>
+<text x="375" y="52" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">線の引き直し 2つのやり方</text>
+<rect x="30" y="80" width="690" height="56" fill="#14213d"/>
+<text x="375" y="119" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">A 同じ位置に引き直す</text>
+<text x="185" y="178" text-anchor="middle" font-size="32" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗る前</text>
+<rect x="30" y="194" width="310" height="210" fill="#5d6168"/>
+<rect x="60" y="214" width="10" height="170" fill="#a3a8b0"/>
+<rect x="140" y="214" width="10" height="170" fill="#a3a8b0"/>
+<rect x="220" y="214" width="10" height="170" fill="#a3a8b0"/>
+<rect x="300" y="214" width="10" height="170" fill="#a3a8b0"/>
+<text x="565" y="178" text-anchor="middle" font-size="32" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗った後</text>
+<rect x="410" y="194" width="310" height="210" fill="#5d6168"/>
+<rect x="440" y="214" width="10" height="170" fill="#ffffff"/>
+<rect x="520" y="214" width="10" height="170" fill="#ffffff"/>
+<rect x="600" y="214" width="10" height="170" fill="#ffffff"/>
+<rect x="680" y="214" width="10" height="170" fill="#ffffff"/>
+<polygon points="358,277 358,321 394,299" fill="#e60012"/>
+<text x="375" y="450" text-anchor="middle" font-size="36" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">古い線に重ねて塗る</text>
+<rect x="30" y="490" width="690" height="56" fill="#14213d"/>
+<text x="375" y="529" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">B 区画を変える</text>
+<text x="185" y="588" text-anchor="middle" font-size="32" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗る前</text>
+<rect x="30" y="604" width="310" height="210" fill="#5d6168"/>
+<rect x="60" y="624" width="10" height="170" fill="#a3a8b0"/>
+<rect x="140" y="624" width="10" height="170" fill="#a3a8b0"/>
+<rect x="220" y="624" width="10" height="170" fill="#a3a8b0"/>
+<rect x="300" y="624" width="10" height="170" fill="#a3a8b0"/>
+<text x="565" y="588" text-anchor="middle" font-size="32" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗った後</text>
+<rect x="410" y="604" width="310" height="210" fill="#5d6168"/>
+<rect x="460" y="624" width="10" height="170" fill="#ffffff"/>
+<rect x="560" y="624" width="10" height="170" fill="#ffffff"/>
+<rect x="660" y="624" width="10" height="170" fill="#ffffff"/>
+<polygon points="358,687 358,731 394,709" fill="#e60012"/>
+<text x="375" y="860" text-anchor="middle" font-size="36" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">古い線を消してから新しい線を引く</text>
+<rect x="40" y="900" width="670" height="160" rx="10" fill="#f4f6fa" stroke="#14213d" stroke-width="2"/>
+<rect x="70" y="925" width="90" height="40" fill="#5d6168"/><rect x="80" y="940" width="70" height="10" fill="#a3a8b0"/>
+<text x="180" y="959" text-anchor="start" font-size="38" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">灰色の線＝薄くなった古い線</text>
+<rect x="70" y="995" width="90" height="40" fill="#5d6168"/><rect x="80" y="1010" width="70" height="10" fill="#ffffff"/>
+<text x="180" y="1029" text-anchor="start" font-size="38" font-weight="bold" fill="#1b1b1b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">白い線＝塗った後の線</text>
+</svg>
