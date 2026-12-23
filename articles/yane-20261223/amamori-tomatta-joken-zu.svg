@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 840" width="750" height="840">
+<rect width="750" height="840" fill="#ffffff"/>
+<text x="375" y="52" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">漏れた日と漏れなかった日の例</text>
+<rect x="20" y="80" width="345" height="620" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
+<text x="192" y="132" text-anchor="middle" font-size="34" font-weight="bold" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">漏れなかった日</text>
+<polygon points="55,300 147,232 240,300" fill="#1f3a5f"/>
+<rect x="75" y="300" width="145" height="200" fill="#ffffff" stroke="#1f3a5f" stroke-width="4"/>
+<rect x="125" y="335" width="42" height="45" fill="#dfe9f3" stroke="#1f3a5f" stroke-width="3"/>
+<rect x="220" y="432" width="85" height="68" fill="#ffffff" stroke="#1f3a5f" stroke-width="4"/>
+<polygon points="220,385 325,434 220,434" fill="#1f3a5f"/>
+<line x1="40" y1="500" x2="345" y2="500" stroke="#9aa3ad" stroke-width="4"/>
+<text x="60" y="565" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">・弱い雨</text>
+<text x="60" y="615" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">・短い雨</text>
+<text x="60" y="665" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">・風が弱い</text>
+<rect x="385" y="80" width="345" height="620" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
+<text x="557" y="132" text-anchor="middle" font-size="34" font-weight="bold" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">漏れた日</text>
+<polygon points="420,300 512,232 605,300" fill="#1f3a5f"/>
+<rect x="440" y="300" width="145" height="200" fill="#ffffff" stroke="#1f3a5f" stroke-width="4"/>
+<rect x="490" y="335" width="42" height="45" fill="#dfe9f3" stroke="#1f3a5f" stroke-width="3"/>
+<rect x="585" y="432" width="85" height="68" fill="#ffffff" stroke="#1f3a5f" stroke-width="4"/>
+<polygon points="585,385 690,434 585,434" fill="#1f3a5f"/>
+<line x1="405" y1="500" x2="710" y2="500" stroke="#9aa3ad" stroke-width="4"/>
+<text x="425" y="565" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">・強い雨</text>
+<text x="425" y="615" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">・長く続く雨</text>
+<text x="425" y="665" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">・横からの風</text>
+<line x1="70" y1="165" x2="70" y2="187" stroke="#0080c9" stroke-width="3"/>
+<line x1="115" y1="180" x2="115" y2="202" stroke="#0080c9" stroke-width="3"/>
+<line x1="160" y1="165" x2="160" y2="187" stroke="#0080c9" stroke-width="3"/>
+<line x1="205" y1="180" x2="205" y2="202" stroke="#0080c9" stroke-width="3"/>
+<line x1="250" y1="165" x2="250" y2="187" stroke="#0080c9" stroke-width="3"/>
+<line x1="295" y1="180" x2="295" y2="202" stroke="#0080c9" stroke-width="3"/>
+<line x1="445" y1="152" x2="419" y2="200" stroke="#0080c9" stroke-width="5"/>
+<line x1="477" y1="168" x2="451" y2="216" stroke="#0080c9" stroke-width="5"/>
+<line x1="509" y1="152" x2="483" y2="200" stroke="#0080c9" stroke-width="5"/>
+<line x1="541" y1="168" x2="515" y2="216" stroke="#0080c9" stroke-width="5"/>
+<line x1="573" y1="152" x2="547" y2="200" stroke="#0080c9" stroke-width="5"/>
+<line x1="605" y1="168" x2="579" y2="216" stroke="#0080c9" stroke-width="5"/>
+<line x1="637" y1="152" x2="611" y2="200" stroke="#0080c9" stroke-width="5"/>
+<line x1="669" y1="168" x2="643" y2="216" stroke="#0080c9" stroke-width="5"/>
+<line x1="701" y1="152" x2="675" y2="200" stroke="#0080c9" stroke-width="5"/>
+<line x1="672" y1="318" x2="609.0" y2="366.4" stroke="#ff6a00" stroke-width="7"/><polygon points="590,381 601.1,356.1 617.0,376.7" fill="#ff6a00"/>
+<line x1="40" y1="738" x2="80" y2="738" stroke="#0080c9" stroke-width="5"/><text x="92" y="749" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">雨</text>
+<line x1="170" y1="738" x2="201.0" y2="738.0" stroke="#ff6a00" stroke-width="7"/><polygon points="225,738 201.0,751.0 201.0,725.0" fill="#ff6a00"/><text x="237" y="749" text-anchor="start" font-size="30" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">水が入りこむ所（屋根と外壁の境目）</text>
+<text x="375" y="810" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">一例です。漏れる条件は建物で異なります</text>
+</svg>
