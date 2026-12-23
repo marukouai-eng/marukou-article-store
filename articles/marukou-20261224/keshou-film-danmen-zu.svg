@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 530" width="750" height="530">
+<rect width="750" height="530" fill="#ffffff"/>
+<text x="375" y="52" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">化粧フィルムを貼った扉の断面</text>
+<rect x="200" y="90" width="510" height="70" rx="0" fill="#e8cfae" stroke="#14213d" stroke-width="2"/>
+<circle cx="236" cy="125" r="22" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="236" y="136" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">1</text>
+<text x="480" y="136" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">柄の付いたフィルム</text>
+<rect x="200" y="160" width="510" height="60" rx="0" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+<circle cx="236" cy="190" r="22" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="236" y="201" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">2</text>
+<text x="480" y="201" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">のり（接着剤）</text>
+<rect x="200" y="220" width="510" height="60" rx="0" fill="#d6ebf7" stroke="#14213d" stroke-width="2"/>
+<circle cx="236" cy="250" r="22" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="236" y="261" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">3</text>
+<text x="480" y="261" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">プライマー（下塗り）</text>
+<rect x="200" y="280" width="510" height="220" rx="0" fill="#14213d" stroke="#14213d" stroke-width="2"/>
+<path d="M290,280 L670,280 Q640,372 480,372 Q320,372 290,280 Z" fill="#ffffff" stroke="#14213d" stroke-width="2"/>
+<circle cx="360" cy="312" r="22" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="360" y="323" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">4</text>
+<text x="500" y="323" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">パテ補修</text>
+<circle cx="236" cy="440" r="22" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="236" y="451" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">5</text>
+<text x="480" y="451" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">扉の基材（鉄・アルミなど）</text>
+<rect x="168" y="90" width="12" height="130" fill="#e60012"/>
+<text x="90" y="145" text-anchor="middle" font-size="30" font-weight="bold" fill="#e60012" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">化粧</text>
+<text x="90" y="181" text-anchor="middle" font-size="30" font-weight="bold" fill="#e60012" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">フィルム</text>
+<rect x="168" y="220" width="12" height="280" fill="#14213d"/>
+<text x="90" y="350" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">下地と</text>
+<text x="90" y="386" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">扉</text>
+</svg>
