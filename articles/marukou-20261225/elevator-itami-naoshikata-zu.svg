@@ -22,16 +22,18 @@
 <rect x="410" y="480" width="310" height="140" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
 <circle cx="62" cy="512" r="24" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="62" y="523" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">C</text>
 <path d="M350,550 H385" stroke="#14213d" stroke-width="8"/><path d="M380,532 L402,550 L380,568 Z" fill="#14213d"/>
-<text x="195" y="540" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">枠の下の</text>
-<text x="195" y="582" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">サビ・欠け</text>
-<text x="565" y="540" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">溶接で補修</text>
-<text x="565" y="582" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">してから塗装</text>
+<text x="195" y="522" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">枠の下の</text>
+<text x="195" y="561" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">サビによる</text>
+<text x="195" y="600" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">欠け・穴</text>
+<text x="565" y="522" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">保守会社と</text>
+<text x="565" y="561" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">確認し、補修・</text>
+<text x="565" y="600" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">交換を検討</text>
 <rect x="30" y="650" width="310" height="140" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <rect x="410" y="650" width="310" height="140" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
 <circle cx="62" cy="682" r="24" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="62" y="693" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">D</text>
 <path d="M350,720 H385" stroke="#14213d" stroke-width="8"/><path d="M380,702 L402,720 L380,738 Z" fill="#14213d"/>
-<text x="195" y="710" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">枠と壁の</text>
-<text x="195" y="752" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">すき間の切れ</text>
+<text x="195" y="710" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">枠と壁の間の</text>
+<text x="195" y="752" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">シーリングの切れ</text>
 <text x="565" y="710" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">シーリングの</text>
 <text x="565" y="752" text-anchor="middle" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">打ち替え</text>
 </svg>

@@ -19,7 +19,7 @@
 <path d="M375,540 V558" stroke="#14213d" stroke-width="6"/><path d="M362,556 L375,572 L388,556 Z" fill="#14213d"/>
 <rect x="95" y="570" width="560" height="86" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="140" cy="613" r="24" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="140" y="624" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">5</text>
-<text x="180" y="624" text-anchor="start" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">錆止めを塗る</text>
+<text x="180" y="624" text-anchor="start" font-size="30" font-weight="bold" fill="#14213d" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">材質に合う下塗り</text>
 <path d="M375,660 V678" stroke="#14213d" stroke-width="6"/><path d="M362,676 L375,692 L388,676 Z" fill="#14213d"/>
 <rect x="95" y="690" width="560" height="86" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="140" cy="733" r="24" fill="#e60012" stroke="#fff" stroke-width="3"/><text x="140" y="744" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">6</text>

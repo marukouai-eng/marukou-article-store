@@ -220,6 +220,11 @@
       "id": "yane-20261224",
       "site": "yane",
       "json": "articles/yane-20261224/article.json"
+    },
+    {
+      "id": "marukou-20261225",
+      "site": "marukou",
+      "json": "articles/marukou-20261225/article.json"
     }
   ]
 }
