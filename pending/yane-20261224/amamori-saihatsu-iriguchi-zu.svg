@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 860" width="750" height="860" font-family="'Yu Gothic','Meiryo','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect x="0" y="0" width="750" height="860" fill="#ffffff"/>
+<text x="375" y="56" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">修理後も雨漏りが続く例</text>
+<!-- 2階の屋根 -->
+<polygon points="70,230 250,110 430,230" fill="#1f3a5f"/>
+<text x="250" y="200" text-anchor="middle" font-size="30" fill="#ffffff">屋根</text>
+<!-- 2階の外壁 -->
+<rect x="110" y="230" width="280" height="390" fill="#e9eef5" stroke="#1f3a5f" stroke-width="4"/>
+<text x="200" y="300" text-anchor="middle" font-size="30" fill="#1f3a5f">外壁</text>
+<!-- 1階の屋根（下屋） -->
+<polygon points="390,390 710,470 710,494 390,414" fill="#1f3a5f"/>
+<text x="600" y="514" text-anchor="middle" font-size="30" fill="#1f3a5f">1階の屋根</text>
+<!-- 1階の部屋 -->
+<line x1="390" y1="540" x2="690" y2="540" stroke="#1f3a5f" stroke-width="6"/>
+<line x1="690" y1="482" x2="690" y2="620" stroke="#1f3a5f" stroke-width="4"/>
+<text x="610" y="590" text-anchor="middle" font-size="30" fill="#1f3a5f">天井</text>
+<line x1="60" y1="620" x2="720" y2="620" stroke="#1f3a5f" stroke-width="4"/>
+<!-- 雨水の通り道 -->
+<path d="M 400 420 L 400 500 Q 400 520 420 520 L 488 520" fill="none" stroke="#0080c9" stroke-width="8" stroke-dasharray="16 10"/>
+<!-- シミ -->
+<ellipse cx="500" cy="552" rx="40" ry="10" fill="#b08a5a"/>
+<!-- 番号 -->
+<circle cx="610" cy="350" r="28" fill="#ff6a00"/><text x="610" y="361" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">1</text>
+<line x1="610" y1="378" x2="610" y2="432" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="350" cy="420" r="28" fill="#ff6a00"/><text x="350" y="431" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">2</text>
+<circle cx="500" cy="600" r="28" fill="#ff6a00"/><text x="500" y="611" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">3</text>
+<!-- 凡例 -->
+<line x1="40" y1="660" x2="710" y2="660" stroke="#cfd8e3" stroke-width="2"/>
+<circle cx="70" cy="702" r="22" fill="#ff6a00"/><text x="70" y="713" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffffff">1</text>
+<text x="108" y="713" font-size="30" fill="#222222">修理した場所</text>
+<circle cx="70" cy="752" r="22" fill="#ff6a00"/><text x="70" y="763" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffffff">2</text>
+<text x="108" y="763" font-size="30" fill="#222222">残っていた入り口（屋根と外壁の境目）</text>
+<circle cx="70" cy="802" r="22" fill="#ff6a00"/><text x="70" y="813" text-anchor="middle" font-size="28" font-weight="bold" fill="#ffffff">3</text>
+<text x="108" y="813" font-size="30" fill="#222222">天井のシミ</text>
+<line x1="420" y1="803" x2="490" y2="803" stroke="#0080c9" stroke-width="8" stroke-dasharray="16 10"/>
+<text x="502" y="813" font-size="30" fill="#222222">雨水の通り道</text>
+</svg>

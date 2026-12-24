@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 560" width="750" height="560" font-family="'Yu Gothic','Meiryo','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect x="0" y="0" width="750" height="560" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">直し方のちがい</text>
+<rect x="20" y="90" width="345" height="80" rx="10" fill="#0080c9"/>
+<text x="192" y="142" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">再発しにくい</text>
+<rect x="385" y="90" width="345" height="80" rx="10" fill="#ff6a00"/>
+<text x="557" y="142" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">再発しやすい</text>
+<g font-size="30" fill="#1f3a5f">
+<rect x="20" y="190" width="345" height="100" rx="10" fill="#eaf5fc" stroke="#0080c9" stroke-width="3"/>
+<text x="40" y="250">1 入り口を調べる</text>
+<rect x="20" y="310" width="345" height="100" rx="10" fill="#eaf5fc" stroke="#0080c9" stroke-width="3"/>
+<text x="40" y="370">2 傷んだ部分を直す</text>
+<rect x="20" y="430" width="345" height="100" rx="10" fill="#eaf5fc" stroke="#0080c9" stroke-width="3"/>
+<text x="40" y="490">3 水をかけて確認</text>
+<rect x="385" y="190" width="345" height="100" rx="10" fill="#fff3ea" stroke="#ff6a00" stroke-width="3"/>
+<text x="405" y="250">1 シミの上だけ見る</text>
+<rect x="385" y="310" width="345" height="100" rx="10" fill="#fff3ea" stroke="#ff6a00" stroke-width="3"/>
+<text x="405" y="370">2 すき間をふさぐ</text>
+<rect x="385" y="430" width="345" height="100" rx="10" fill="#fff3ea" stroke="#ff6a00" stroke-width="3"/>
+<text x="405" y="490">3 確認しないで終了</text>
+</g>
+</svg>
