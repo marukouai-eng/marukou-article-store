@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 876" width="750" height="876" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="876" fill="#ffffff"/>
+<text x="375" y="46" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">傷み方と直し方</text>
+<text x="180" y="94" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">状態</text>
+<text x="570" y="94" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">直し方</text>
+<rect x="30" y="110" width="300" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="110" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="72" cy="185.0" r="26" fill="#14213d"/><text x="72" y="196.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<text x="112" y="175.0" font-size="30" fill="#14213d">色あせ・</text>
+<text x="112" y="217.0" font-size="30" fill="#14213d">粉をふく</text>
+<text x="570" y="196.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">塗り替え</text>
+<line x1="340" y1="185.0" x2="384" y2="185.0" stroke="#14213d" stroke-width="6"/><polygon points="384,171.0 402,185.0 384,199.0" fill="#14213d"/>
+<rect x="30" y="284" width="300" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="284" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="72" cy="359.0" r="26" fill="#14213d"/><text x="72" y="370.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+<text x="112" y="349.0" font-size="30" fill="#14213d">はがれ・</text>
+<text x="112" y="391.0" font-size="30" fill="#14213d">点サビ</text>
+<text x="570" y="349.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">サビを落とし</text>
+<text x="570" y="391.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">錆止め＋上塗り</text>
+<line x1="340" y1="359.0" x2="384" y2="359.0" stroke="#14213d" stroke-width="6"/><polygon points="384,345.0 402,359.0 384,373.0" fill="#14213d"/>
+<rect x="30" y="458" width="300" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="458" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="72" cy="533.0" r="26" fill="#14213d"/><text x="72" y="544.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+<text x="112" y="523.0" font-size="30" fill="#14213d">サビの穴・</text>
+<text x="112" y="565.0" font-size="30" fill="#14213d">板が薄い</text>
+<text x="570" y="523.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">溶接補修や</text>
+<text x="570" y="565.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">部材交換＋塗装</text>
+<line x1="340" y1="533.0" x2="384" y2="533.0" stroke="#14213d" stroke-width="6"/><polygon points="384,519.0 402,533.0 384,547.0" fill="#14213d"/>
+<rect x="30" y="632" width="300" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="632" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="72" cy="707.0" r="26" fill="#14213d"/><text x="72" y="718.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+<text x="112" y="697.0" font-size="30" fill="#14213d">床シートの</text>
+<text x="112" y="739.0" font-size="30" fill="#14213d">浮き・破れ</text>
+<text x="570" y="697.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">シートの</text>
+<text x="570" y="739.0" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">張り替え</text>
+<line x1="340" y1="707.0" x2="384" y2="707.0" stroke="#14213d" stroke-width="6"/><polygon points="384,693.0 402,707.0 384,721.0" fill="#14213d"/>
+<rect x="30" y="812" width="34" height="30" fill="#ffffff" stroke="#14213d" stroke-width="3"/><text x="74" y="836" font-size="30" fill="#14213d">状態</text>
+<rect x="220" y="812" width="34" height="30" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="264" y="836" font-size="30" fill="#14213d">直し方</text>
+</svg>

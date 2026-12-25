@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1052" width="750" height="1052" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1052" fill="#ffffff"/>
+<text x="375" y="46" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">非常階段の塗装工事の流れ</text>
+<rect x="80" y="80" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="122.0" r="26" fill="#14213d"/><text x="126" y="133.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="172" y="133.0" font-size="32" font-weight="bold" fill="#14213d">範囲と日程を決める</text>
+<polygon points="361,170 389,170 375,190" fill="#14213d"/>
+<rect x="80" y="194" width="590" height="84" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="236.0" r="26" fill="#14213d"/><text x="126" y="247.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="172" y="247.0" font-size="32" font-weight="bold" fill="#14213d">掲示でお知らせする</text>
+<polygon points="361,284 389,284 375,304" fill="#14213d"/>
+<rect x="80" y="308" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="350.0" r="26" fill="#14213d"/><text x="126" y="361.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="172" y="361.0" font-size="32" font-weight="bold" fill="#14213d">足場・シート・ネットを組む</text>
+<polygon points="361,398 389,398 375,418" fill="#14213d"/>
+<rect x="80" y="422" width="590" height="84" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="464.0" r="26" fill="#14213d"/><text x="126" y="475.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="172" y="475.0" font-size="32" font-weight="bold" fill="#14213d">通れる道を残して区切る</text>
+<polygon points="361,512 389,512 375,532" fill="#14213d"/>
+<rect x="80" y="536" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="578.0" r="26" fill="#14213d"/><text x="126" y="589.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="172" y="589.0" font-size="32" font-weight="bold" fill="#14213d">サビ・古い塗装を落とす</text>
+<polygon points="361,626 389,626 375,646" fill="#14213d"/>
+<rect x="80" y="650" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="692.0" r="26" fill="#14213d"/><text x="126" y="703.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="172" y="703.0" font-size="32" font-weight="bold" fill="#14213d">錆止めを塗る</text>
+<polygon points="361,740 389,740 375,760" fill="#14213d"/>
+<rect x="80" y="764" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="806.0" r="26" fill="#14213d"/><text x="126" y="817.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<text x="172" y="817.0" font-size="32" font-weight="bold" fill="#14213d">上塗りを2回塗る</text>
+<polygon points="361,854 389,854 375,874" fill="#14213d"/>
+<rect x="80" y="878" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="126" cy="920.0" r="26" fill="#14213d"/><text x="126" y="931.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<text x="172" y="931.0" font-size="32" font-weight="bold" fill="#14213d">確認して足場を外す</text>
+<rect x="80" y="986" width="40" height="32" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="132" y="1012" font-size="30" fill="#14213d">黄色＝避難経路を守る段取り</text>
+</svg>
