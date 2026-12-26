@@ -245,6 +245,11 @@
       "id": "yane-20261225",
       "site": "yane",
       "json": "articles/yane-20261225/article.json"
+    },
+    {
+      "id": "kouatsu-20261227",
+      "site": "kouatsu",
+      "json": "articles/kouatsu-20261227/article.json"
     }
   ]
 }
