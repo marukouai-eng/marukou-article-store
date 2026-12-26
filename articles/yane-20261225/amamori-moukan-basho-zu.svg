@@ -45,7 +45,7 @@
 <line x1="100" y1="550" x2="650" y2="550" stroke="#c5ceda" stroke-width="2"/>
 <line x1="100" y1="590" x2="650" y2="590" stroke="#c5ceda" stroke-width="2"/>
 <line x1="100" y1="630" x2="650" y2="630" stroke="#c5ceda" stroke-width="2"/>
-<line x1="300" y1="390" x2="300" y2="650" stroke="#c5ceda" stroke-width="3"/>
+<line x1="300" y1="390" x2="300" y2="650" stroke="#6f86a6" stroke-width="5"/>
 <rect x="420" y="440" width="160" height="120" fill="#bfe0f5" stroke="#1f3a5f" stroke-width="6"/>
 <line x1="500" y1="440" x2="500" y2="560" stroke="#1f3a5f" stroke-width="4"/>
 <rect x="92" y="650" width="566" height="12" fill="#444"/>
@@ -56,8 +56,8 @@
 <text x="375" y="151" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">2</text>
 <circle cx="600" cy="575" r="26" fill="#ff6a00" stroke="#ffffff" stroke-width="4"/>
 <text x="600" y="586" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">3</text>
-<circle cx="200" cy="652" r="26" fill="#ff6a00" stroke="#ffffff" stroke-width="4"/>
-<text x="200" y="663" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">4</text>
+<circle cx="300" cy="652" r="26" fill="#ff6a00" stroke="#ffffff" stroke-width="4"/>
+<text x="300" y="663" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">4</text>
 <circle cx="70" cy="760" r="26" fill="#ff6a00" stroke="#ffffff" stroke-width="4"/>
 <text x="70" y="771" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">1</text>
 <text x="112" y="771" font-size="30" fill="#1f3a5f">スレートなど屋根材の重なり</text>

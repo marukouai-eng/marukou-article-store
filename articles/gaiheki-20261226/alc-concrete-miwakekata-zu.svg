@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 760" width="750" height="760" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect width="750" height="760" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#12325b">外から見たときの違い</text>
+<rect x="30" y="85" width="330" height="62" rx="12" fill="#12325b"/><text x="195" y="127" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">ALC</text>
+<rect x="390" y="85" width="330" height="62" rx="12" fill="#12325b"/><text x="555" y="127" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">打ち放しコンクリート</text>
+<rect x="30" y="230" width="330" height="330" fill="#eef1f5" stroke="#8c98a9" stroke-width="3"/>
+<line x1="96" y1="230" x2="96" y2="560" stroke="#12325b" stroke-width="6"/>
+<line x1="162" y1="230" x2="162" y2="560" stroke="#12325b" stroke-width="6"/>
+<line x1="228" y1="230" x2="228" y2="560" stroke="#12325b" stroke-width="6"/>
+<line x1="294" y1="230" x2="294" y2="560" stroke="#12325b" stroke-width="6"/>
+<rect x="390" y="230" width="330" height="330" fill="#d3d8de" stroke="#8c98a9" stroke-width="3"/>
+<line x1="555" y1="230" x2="555" y2="560" stroke="#7b8796" stroke-width="3"/><line x1="390" y1="395" x2="720" y2="395" stroke="#7b8796" stroke-width="3"/>
+<circle cx="431" cy="271" r="9" fill="#5d6876"/>
+<circle cx="431" cy="354" r="9" fill="#5d6876"/>
+<circle cx="431" cy="436" r="9" fill="#5d6876"/>
+<circle cx="431" cy="519" r="9" fill="#5d6876"/>
+<circle cx="514" cy="271" r="9" fill="#5d6876"/>
+<circle cx="514" cy="354" r="9" fill="#5d6876"/>
+<circle cx="514" cy="436" r="9" fill="#5d6876"/>
+<circle cx="514" cy="519" r="9" fill="#5d6876"/>
+<circle cx="596" cy="271" r="9" fill="#5d6876"/>
+<circle cx="596" cy="354" r="9" fill="#5d6876"/>
+<circle cx="596" cy="436" r="9" fill="#5d6876"/>
+<circle cx="596" cy="519" r="9" fill="#5d6876"/>
+<circle cx="679" cy="271" r="9" fill="#5d6876"/>
+<circle cx="679" cy="354" r="9" fill="#5d6876"/>
+<circle cx="679" cy="436" r="9" fill="#5d6876"/>
+<circle cx="679" cy="519" r="9" fill="#5d6876"/>
+<line x1="228" y1="190" x2="228" y2="240" stroke="#f7931e" stroke-width="5"/>
+<circle cx="228" cy="188" r="28" fill="#f7931e" stroke="#fff" stroke-width="4"/><text x="228" y="200" text-anchor="middle" font-size="34" font-weight="bold" fill="#fff">1</text>
+<line x1="596" y1="190" x2="596" y2="262" stroke="#f7931e" stroke-width="5"/>
+<circle cx="596" cy="188" r="28" fill="#f7931e" stroke="#fff" stroke-width="4"/><text x="596" y="200" text-anchor="middle" font-size="34" font-weight="bold" fill="#fff">2</text>
+<text x="195" y="612" text-anchor="middle" font-size="30" font-weight="bold" fill="#222">目地の線が</text>
+<text x="195" y="654" text-anchor="middle" font-size="30" font-weight="bold" fill="#222">同じ間隔で並ぶ</text>
+<text x="555" y="612" text-anchor="middle" font-size="30" font-weight="bold" fill="#222">丸い穴と</text>
+<text x="555" y="654" text-anchor="middle" font-size="30" font-weight="bold" fill="#222">型枠の継ぎ目の線</text>
+<text x="375" y="722" text-anchor="middle" font-size="30" font-weight="bold" fill="#12325b">番号は下の説明の1と2です</text>
+</svg>

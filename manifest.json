@@ -230,6 +230,21 @@
       "id": "gaiheki-20261225",
       "site": "gaiheki",
       "json": "articles/gaiheki-20261225/article.json"
+    },
+    {
+      "id": "marukou-20261226",
+      "site": "marukou",
+      "json": "articles/marukou-20261226/article.json"
+    },
+    {
+      "id": "gaiheki-20261226",
+      "site": "gaiheki",
+      "json": "articles/gaiheki-20261226/article.json"
+    },
+    {
+      "id": "yane-20261225",
+      "site": "yane",
+      "json": "articles/yane-20261225/article.json"
     }
   ]
 }

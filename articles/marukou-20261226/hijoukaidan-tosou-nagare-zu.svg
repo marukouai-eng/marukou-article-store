@@ -11,7 +11,7 @@
 <polygon points="361,284 389,284 375,304" fill="#14213d"/>
 <rect x="80" y="308" width="590" height="84" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="126" cy="350.0" r="26" fill="#14213d"/><text x="126" y="361.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
-<text x="172" y="361.0" font-size="32" font-weight="bold" fill="#14213d">足場・シート・ネットを組む</text>
+<text x="172" y="361.0" font-size="32" font-weight="bold" fill="#14213d">足場を組みシート・ネットを張る</text>
 <polygon points="361,398 389,398 375,418" fill="#14213d"/>
 <rect x="80" y="422" width="590" height="84" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
 <circle cx="126" cy="464.0" r="26" fill="#14213d"/><text x="126" y="475.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
