@@ -1,0 +1,148 @@
+{
+ "id": "kouatsu-20261227",
+ "site": "kouatsu",
+ "title": "駐車場コンクリートのタイヤ痕・油じみ・黒ずみ｜落ちる汚れと残る汚れ",
+ "slug": "parking-tire-mark-oil-stain",
+ "status": "publish",
+ "categories": [
+  "土間の高圧洗浄"
+ ],
+ "excerpt": "駐車場のコンクリートに付いたタイヤ痕・油じみ・黒ずみは落ちるのか。汚れの付き方の違い、自分で洗う時の注意、業者に頼む目安を高圧洗浄ラボが説明します。",
+ "images": [
+  {
+   "filename": "wash-eye-parking.jpg",
+   "featured": true,
+   "alt": "駐車場の床の洗浄前と、高圧洗浄中の様子を並べた画像",
+   "title": "駐車場の洗浄前と洗浄中の写真",
+   "description": "駐車場の床の洗浄前と、高圧洗浄中の様子を並べた画像です。駐車場コンクリートのタイヤ痕・油じみ・黒ずみ｜落ちる汚れと残る汚れのアイキャッチ画像。",
+   "url": "articles/kouatsu-20261227/wash-eye-parking.jpg"
+  },
+  {
+   "filename": "wash-parking-concrete-before.jpg",
+   "featured": false,
+   "alt": "玄関前のコンクリートの駐車スペースが、場所によって黒ずんでいる様子",
+   "title": "玄関前のコンクリートの駐車スペースが、場所によって黒ずんでいる様子",
+   "description": "玄関前のコンクリートの駐車スペースが、場所によって黒ずんでいる様子",
+   "url": "articles/kouatsu-20261227/wash-parking-concrete-before.jpg"
+  },
+  {
+   "filename": "wash-parking-block-before.jpg",
+   "featured": false,
+   "alt": "駐車場のブロック敷きの床が、手前だけ黒っぽく汚れている様子",
+   "title": "駐車場のブロック敷きの床が、手前だけ黒っぽく汚れている様子",
+   "description": "駐車場のブロック敷きの床が、手前だけ黒っぽく汚れている様子",
+   "url": "articles/kouatsu-20261227/wash-parking-block-before.jpg"
+  },
+  {
+   "filename": "wash-parking-wash-now.jpg",
+   "featured": false,
+   "alt": "駐車場の奥で、作業員が床を高圧洗浄している様子",
+   "title": "駐車場の奥で、作業員が床を高圧洗浄している様子",
+   "description": "駐車場の奥で、作業員が床を高圧洗浄している様子",
+   "url": "articles/kouatsu-20261227/wash-parking-wash-now.jpg"
+  },
+  {
+   "filename": "wash-doma-line-now.jpg",
+   "featured": false,
+   "alt": "土間を高圧洗浄し、洗った部分だけ色が明るくなっている様子",
+   "title": "土間を高圧洗浄し、洗った部分だけ色が明るくなっている様子",
+   "description": "土間を高圧洗浄し、洗った部分だけ色が明るくなっている様子",
+   "url": "articles/kouatsu-20261227/wash-doma-line-now.jpg"
+  },
+  {
+   "filename": "01_parking.svg",
+   "featured": false,
+   "alt": "コンクリートの断面図。砂ぼこりは上にのり、タイヤ痕は表面にこびりつき、油じみは中へしみる",
+   "title": "コンクリートの断面図。砂ぼこりは上にのり、タイヤ痕は表面にこびりつき、油じみは中へしみる",
+   "description": "コンクリートの断面図。砂ぼこりは上にのり、タイヤ痕は表面にこびりつき、油じみは中へしみる",
+   "url": "articles/kouatsu-20261227/01_parking.svg"
+  },
+  {
+   "filename": "06_photo.svg",
+   "featured": false,
+   "alt": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "title": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "description": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "url": "articles/kouatsu-20261227/06_photo.svg"
+  }
+ ],
+ "schema": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "{{URL}}#article",
+    "mainEntityOfPage": "{{URL}}",
+    "headline": "駐車場コンクリートのタイヤ痕・油じみ・黒ずみ｜落ちる汚れと残る汚れ",
+    "description": "駐車場のコンクリートに付いたタイヤ痕・油じみ・黒ずみは落ちるのか。汚れの付き方の違い、自分で洗う時の注意、業者に頼む目安を高圧洗浄ラボが説明します。",
+    "image": [
+     "{{IMAGE}}"
+    ],
+    "datePublished": "{{PUBLISHED}}",
+    "dateModified": "{{MODIFIED}}",
+    "inLanguage": "ja",
+    "author": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "{{URL}}#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "タイヤ痕は完全に消えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "消えるとはお約束できません。薄くなる場合もありますが、付いてからの時間や表面の状態で差が出ます。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "車を止めたまま洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "洗う場所から車を動かしていただきます。水や泥がはねるため、近くの車も移動をお願いします。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "アスファルトの駐車場も洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "状態によります。水圧が強いと表面がはがれることがあるため、傷み具合を見て判断します。"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "content_html": "<div style=\"border:3px solid #0b6fb8;background:#f4f9fd;padding:16px;margin:0 0 24px;\"><p style=\"margin:0 0 8px;\"><strong>先に結論</strong></p><ul><li>砂ぼこりや泥の黒ずみは、高圧洗浄で落としやすい汚れです。</li><li>タイヤ痕は薄くなる場合もありますが、跡が残ることもあります。</li><li>油じみは中へしみ込みやすく、水だけの洗浄では残りやすい汚れです。</li></ul></div>\n<p>「新しい家の駐車場にタイヤの跡が付いた」「訪問先の駐車場を汚してしまった」。私たちにも、こうしたご相談が届きます。まず、どの汚れなのかを見分けましょう。</p>\n<h2>駐車場の汚れは「付き方」で落ちやすさが変わる</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:01_parking.svg}}\" alt=\"コンクリートの断面図。砂ぼこりは上にのり、タイヤ痕は表面にこびりつき、油じみは中へしみる\" width=\"1500\" height=\"1120\" style=\"width:100%;height:auto;\" /></p>\n<p>①は水で流れやすく、③は中に入り込んでいるため残りやすくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">汚れ</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">見た目</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">高圧洗浄では</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">砂ぼこり・泥</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">全体が灰色〜黒っぽい</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">落としやすい</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">タイヤ痕</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">車輪の通り道に黒い線</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">薄くなる場合も、残る場合もある</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">油じみ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">丸く濃いしみ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">水だけでは残りやすい</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">サビの跡</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">茶色いしみ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">水だけでは落ちにくい</td></tr></table>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-parking-concrete-before.jpg}}\" alt=\"玄関前のコンクリートの駐車スペースが、場所によって黒ずんでいる様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">同じ敷地のコンクリートでも、黒ずみの濃さが違います。</p></div></div>\n<p>三鷹市の住宅の駐車スペースです。屋根のない所は、雨と土ぼこりで少しずつ黒くなります。</p>\n<h2>タイヤ痕が付きやすい場所</h2>\n<p>タイヤ痕は、タイヤのゴムやその成分がコンクリートの表面に移ったものです。次の場所によく出ます。</p>\n<ul><li>止まったままハンドルを切る場所</li><li>車を長く止めておく、タイヤの真下</li><li>ブレーキをかける出入口</li></ul>\n<p>新しいコンクリートは色が明るいため、少しの跡でも目立ちます。打ったばかりの時期は表面が傷みやすいので、洗う前に施工した会社へ確認してください。</p>\n<h2>自分で洗う前に知っておきたいこと</h2>\n<ul><li><strong>一か所に強く当て続けない。</strong>表面が削れ、そこだけ白く残ることがあります。</li><li><strong>酸性の洗剤を使わない。</strong>コンクリートは酸に弱く、表面が荒れることがあります。</li><li><strong>塩素系と酸性の洗剤を混ぜない。</strong>有毒なガスが出て危険です。</li><li><strong>油を側溝へ流さない。</strong>こぼれてすぐなら、先に布や吸着材で吸い取ります。</li></ul>\n<p>初めは目立たない隅で試し、色や手ざわりが変わらないかを見てから広げます。</p>\n<h2>高圧洗浄の様子</h2>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-parking-block-before.jpg}}\" alt=\"駐車場のブロック敷きの床が、手前だけ黒っぽく汚れている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄に取りかかる前の駐車場。手前が黒っぽくなっています。</p></div><div><img src=\"{{IMG:wash-parking-wash-now.jpg}}\" alt=\"駐車場の奥で、作業員が床を高圧洗浄している様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">奥の車止めのまわりから洗っています。</p></div><div><img src=\"{{IMG:wash-doma-line-now.jpg}}\" alt=\"土間を高圧洗浄し、洗った部分だけ色が明るくなっている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗った所と、まだの所の境目です。</p></div></div>\n<p>1・2枚目は墨田区の住宅の駐車場（2025年）、3枚目は大田区の集合住宅の建物わきの土間（2026年）です。いずれも表面の汚れの例で、タイヤ痕や油じみの事例ではありません。</p>\n<h2>業者に相談した方がよい場合</h2>\n<ul><li>自分で洗っても、黒い線やしみが残った</li><li>洗った所だけ白くなり、まだらになった</li><li>お客様や大家さんの駐車場で、傷を付けられない</li><li>塗装や模様仕上げがしてあり、はがれが心配</li></ul>\n<p>水で落ちない汚れは、薬品での洗浄や塗装で目立たなくする方法もあります。どこまできれいになるかは素材と汚れの深さで変わるため、写真か現地で確認してからご案内します。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>タイヤ痕や油じみの写真を送って相談</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>写真の撮り方とお見積り</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:06_photo.svg}}\" alt=\"送る写真は3枚。全体、汚れのアップ、広さが分かるもの\" width=\"1500\" height=\"1360\" style=\"width:100%;height:auto;\" /></p>\n<p>この3枚がそろうと、汚れの種類と広さを判断しやすくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<p>いつ頃、何で付いた汚れかも、分かる範囲で教えてください。</p>\n<p>お見積りは無料です。洗いたい場所の写真と、おおよその広さをお知らせいただければ、概算をお伝えできる場合があります。洗う範囲が10㎡以上の場合や、2階以上・大きな建物の場合は、現地を見てからお見積りします。</p>\n<h2>よくある質問</h2>\n<h3>Q. タイヤ痕は完全に消えますか？</h3>\n<p>A. 消えるとはお約束できません。薄くなる場合もありますが、付いてからの時間や表面の状態で差が出ます。</p>\n<h3>Q. 車を止めたまま洗えますか？</h3>\n<p>A. 洗う場所から車を動かしていただきます。水や泥がはねるため、近くの車も移動をお願いします。</p>\n<h3>Q. アスファルトの駐車場も洗えますか？</h3>\n<p>A. 状態によります。水圧が強いと表面がはがれることがあるため、傷み具合を見て判断します。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>駐車場の高圧洗浄のご相談・お見積り</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>このページの案内元</h2><p>高圧洗浄ラボ（運営：株式会社丸巧）は、外壁・塀・土間などの高圧洗浄を行っています。事務局は東京都足立区舎人5-14-12です。運営者について詳しくは<a href=\"https://seisou-labo.com/wash/company/\">会社概要</a>をご覧ください。</p>\n<h2>関連する高圧洗浄のページ</h2><ul><li><a href=\"https://seisou-labo.com/wash/genkan-doma-wooddeck-wash/\">コンクリート土間・玄関まわりの高圧洗浄（杉並区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/toshimahouse-genkan-block-wash/\">ブロック塀・土間の高圧洗浄（豊島区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/bicycle-parking-slope-wash/\">店舗駐輪場スロープの高圧洗浄（板橋区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/\">高圧洗浄ラボ トップ</a></li></ul>"
+}

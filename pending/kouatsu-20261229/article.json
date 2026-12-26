@@ -1,0 +1,140 @@
+{
+ "id": "kouatsu-20261229",
+ "site": "kouatsu",
+ "title": "ブロック塀の黒い筋・白い粉・緑の汚れ｜洗っても落ちない理由と直し方",
+ "slug": "block-wall-stain-ochinai",
+ "status": "publish",
+ "categories": [
+  "塀・擁壁の高圧洗浄"
+ ],
+ "excerpt": "ブロック塀の汚れを自分で洗っても落ちない理由を、黒い筋・白い粉・緑の色別に説明。高圧洗浄で済む場合と、薬品・塗装・補修を考える場合が分かります。",
+ "images": [
+  {
+   "filename": "wash-eye-block.jpg",
+   "featured": true,
+   "alt": "黒い筋の付いたブロック塀の洗浄前と、洗浄後を並べた画像",
+   "title": "ブロック塀の洗浄前と洗浄後の写真",
+   "description": "黒い筋の付いたブロック塀の洗浄前と、洗浄後を並べた画像です。ブロック塀の黒い筋・白い粉・緑の汚れ｜洗っても落ちない理由と直し方のアイキャッチ画像。",
+   "url": "articles/kouatsu-20261229/wash-eye-block.jpg"
+  },
+  {
+   "filename": "wash-block-fence-before.jpg",
+   "featured": false,
+   "alt": "道路に面したブロック塀に、黒い筋と黒ずみが付いている様子",
+   "title": "道路に面したブロック塀に、黒い筋と黒ずみが付いている様子",
+   "description": "道路に面したブロック塀に、黒い筋と黒ずみが付いている様子",
+   "url": "articles/kouatsu-20261229/wash-block-fence-before.jpg"
+  },
+  {
+   "filename": "wash-block-fence-now.jpg",
+   "featured": false,
+   "alt": "ブロック塀に高圧の水を当て、黒ずみを洗っている様子",
+   "title": "ブロック塀に高圧の水を当て、黒ずみを洗っている様子",
+   "description": "ブロック塀に高圧の水を当て、黒ずみを洗っている様子",
+   "url": "articles/kouatsu-20261229/wash-block-fence-now.jpg"
+  },
+  {
+   "filename": "wash-block-fence-after.jpg",
+   "featured": false,
+   "alt": "高圧洗浄した後の、黒い筋が目立たなくなったブロック塀",
+   "title": "高圧洗浄した後の、黒い筋が目立たなくなったブロック塀",
+   "description": "高圧洗浄した後の、黒い筋が目立たなくなったブロック塀",
+   "url": "articles/kouatsu-20261229/wash-block-fence-after.jpg"
+  },
+  {
+   "filename": "03_block.svg",
+   "featured": false,
+   "alt": "ブロック塀の図。上部の黒い筋は雨だれやカビ、中央の白い粉は中の成分、地面近くの緑は苔や藻",
+   "title": "ブロック塀の図。上部の黒い筋は雨だれやカビ、中央の白い粉は中の成分、地面近くの緑は苔や藻",
+   "description": "ブロック塀の図。上部の黒い筋は雨だれやカビ、中央の白い粉は中の成分、地面近くの緑は苔や藻",
+   "url": "articles/kouatsu-20261229/03_block.svg"
+  },
+  {
+   "filename": "06_photo.svg",
+   "featured": false,
+   "alt": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "title": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "description": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "url": "articles/kouatsu-20261229/06_photo.svg"
+  }
+ ],
+ "schema": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "{{URL}}#article",
+    "mainEntityOfPage": "{{URL}}",
+    "headline": "ブロック塀の黒い筋・白い粉・緑の汚れ｜洗っても落ちない理由と直し方",
+    "description": "ブロック塀の汚れを自分で洗っても落ちない理由を、黒い筋・白い粉・緑の色別に説明。高圧洗浄で済む場合と、薬品・塗装・補修を考える場合が分かります。",
+    "image": [
+     "{{IMAGE}}"
+    ],
+    "datePublished": "{{PUBLISHED}}",
+    "dateModified": "{{MODIFIED}}",
+    "inLanguage": "ja",
+    "author": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "{{URL}}#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "塀の片側だけでも洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "ご相談いただけます。となりの敷地に入る必要がある場合は、事前にお隣の了解が必要です。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "工事の泥で、となりの塀を汚してしまいました。洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "ご相談いただけます。固まったモルタルは無理に取ると塀を傷つけるため、触らずに写真をお送りください。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "洗ったあと、また汚れますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "雨や湿気がかかるので、時間がたてば汚れます。塀の足元の草や落ち葉を取り、乾きやすくすると、苔は付きにくくなります。"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "content_html": "<div style=\"border:3px solid #0b6fb8;background:#f4f9fd;padding:16px;margin:0 0 24px;\"><p style=\"margin:0 0 8px;\"><strong>先に結論</strong></p><ul><li>緑の苔や藻は、高圧洗浄で落としやすい汚れです。</li><li>黒い筋は、しみ込みが深いと水だけでは残ります。</li><li>白い粉は塀の中から出た成分のことが多く、洗っても水が入り続ければ再び出ます。</li></ul></div>\n<p>「自分で洗ったけれど落ちなかった」。駐車場と塀のご相談で、実際にいただいた言葉です。力が足りないのではなく、汚れの種類と洗い方が合っていないことがあります。</p>\n<h2>まず、色と場所を見る</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:03_block.svg}}\" alt=\"ブロック塀の図。上部の黒い筋は雨だれやカビ、中央の白い粉は中の成分、地面近くの緑は苔や藻\" width=\"1500\" height=\"1240\" style=\"width:100%;height:auto;\" /></p>\n<p>上から①黒い筋、②白い粉、③緑色。出る場所にも傾向があります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">色</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">主な正体</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">洗い方の目安</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">緑</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">苔・藻</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">高圧洗浄</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">黒</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">雨だれ・カビ・排気の汚れ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">高圧洗浄。残れば薬品洗浄</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">白</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">セメントの成分（白華）</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">乾いたブラシで試す。続くなら水の入口を直す</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">茶</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">中の鉄筋や金物のサビ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗う前に、ひび割れを点検</td></tr></table>\n<h2>洗っても落ちない3つの理由</h2>\n<h3>1. 表面がザラザラで、汚れが奥に入っている</h3>\n<p>ブロックには細かな穴があります。家庭用のブラシでは、奥の黒ずみまで届かないことがあります。</p>\n<h3>2. 白い粉を「カビ」だと思っている</h3>\n<p>白い粉は、しみ込んだ水がセメントの成分を運び、表面で固まったものが多くあります。白華（エフロ）と呼ばれ、カビ取り剤では落ちません。乾いたブラシで粉のように落ちるなら、白華の可能性があります。ただし、塗装した塀では、古くなった塗膜の粉のこともあります。</p>\n<h3>3. 塗装した塀の、塗膜が傷んでいる</h3>\n<p>塗った塀は、塗膜がはがれたり変色したりして汚れて見えることがあります。この場合は洗ってもきれいにならず、塗り直しが必要です。</p>\n<h2>洗う前に確かめたいこと</h2>\n<ul><li>少し離れて見て、塀が傾いていないか</li><li>大きなひび割れや、欠けがないか</li><li>塗膜が浮いていないか</li><li>となりの家や車に、水がはねないか</li></ul>\n<p><strong>傾きや大きなひび割れがある塀には、近づかないでください。</strong>押したり揺すったりして確かめるのは危険です。洗う前に、専門の業者に点検を頼みます。</p>\n<h2>ブロック塀を洗った例</h2>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-block-fence-before.jpg}}\" alt=\"道路に面したブロック塀に、黒い筋と黒ずみが付いている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄前。目地に沿って黒い筋が出ています。</p></div><div><img src=\"{{IMG:wash-block-fence-now.jpg}}\" alt=\"ブロック塀に高圧の水を当て、黒ずみを洗っている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄中。水の当たった所から色が変わります。</p></div><div><img src=\"{{IMG:wash-block-fence-after.jpg}}\" alt=\"高圧洗浄した後の、黒い筋が目立たなくなったブロック塀\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄後。ほぼ同じ向きから撮った写真です。</p></div></div>\n<p>葛飾区の住宅のブロック塀です（2021年）。黒い筋と黒ずみが、高圧洗浄で目立たなくなりました。洗浄後の写真は、まだぬれている部分があります。表札の部分は、個人情報のため写真をぼかしています。</p>\n<p><img class=\"aligncenter size-full\" src=\"https://seisou-labo.com/wash/wp-content/uploads/2019/10/img_results_924a4.jpg\" alt=\"ブロック塀の表面に緑や黒ずんだ苔の汚れが付いた洗浄前の様子\" width=\"670\" height=\"500\" style=\"width:100%;height:auto;\" /></p>\n<p>豊島区の住宅のブロック塀、洗浄前です。角や目地に、苔や黒ずみが付いています。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>塀の汚れの写真を送って相談</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>洗浄で済むか、塗装や補修も考えるか</h2>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">塀の状態</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">考えたい方法</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">苔や黒ずみだけで、傷みはない</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">高圧洗浄</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗っても黒ずみが残った</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">薬品洗浄、または塗装</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">白い粉が何度も出る</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">ひび割れや、塀の上からの水を止める補修</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">塗膜がはがれている</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗浄と下地の調整をして塗装</td></tr></table>\n<p>塗装をすると汚れは隠れますが、湿気が残ったまま塗ると、ふくれやはがれにつながります。洗って、よく乾かしてから塗ることが大切です。</p>\n<h2>お見積りについて</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:06_photo.svg}}\" alt=\"送る写真は3枚。全体、汚れのアップ、広さが分かるもの\" width=\"1500\" height=\"1360\" style=\"width:100%;height:auto;\" /></p>\n<p>この3枚がそろうと、汚れの種類と広さを判断しやすくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<p>お見積りは無料です。洗いたい場所の写真と、おおよその広さをお知らせいただければ、概算をお伝えできる場合があります。洗う範囲が10㎡以上の場合や、2階以上・大きな建物の場合は、現地を見てからお見積りします。</p>\n<p>塀の長さと高さ、道路側か庭側かも教えていただくと、話が早く進みます。</p>\n<h2>よくある質問</h2>\n<h3>Q. 塀の片側だけでも洗えますか？</h3>\n<p>A. ご相談いただけます。となりの敷地に入る必要がある場合は、事前にお隣の了解が必要です。</p>\n<h3>Q. 工事の泥で、となりの塀を汚してしまいました。洗えますか？</h3>\n<p>A. ご相談いただけます。固まったモルタルは無理に取ると塀を傷つけるため、触らずに写真をお送りください。</p>\n<h3>Q. 洗ったあと、また汚れますか？</h3>\n<p>A. 雨や湿気がかかるので、時間がたてば汚れます。塀の足元の草や落ち葉を取り、乾きやすくすると、苔は付きにくくなります。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>ブロック塀の高圧洗浄のご相談・お見積り</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>このページの案内元</h2><p>高圧洗浄ラボ（運営：株式会社丸巧）は、外壁・塀・土間などの高圧洗浄を行っています。事務局は東京都足立区舎人5-14-12です。運営者について詳しくは<a href=\"https://seisou-labo.com/wash/company/\">会社概要</a>をご覧ください。</p>\n<h2>関連する高圧洗浄のページ</h2><ul><li><a href=\"https://seisou-labo.com/wash/yoheki-fence/\">擁壁・ブロック塀の高圧洗浄</a></li><li><a href=\"https://seisou-labo.com/wash/toshimahouse-genkan-block-wash/\">ブロック塀・土間の高圧洗浄（豊島区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/entrance-wash/\">玄関まわり擁壁・外階段の高圧洗浄（越谷市の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/\">高圧洗浄ラボ トップ</a></li></ul>"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "kouatsu-20261228",
+ "site": "kouatsu",
+ "title": "コンクリートの苔・ぬめりが取れない、また生える｜原因と洗い方",
+ "slug": "concrete-koke-numeri",
+ "status": "publish",
+ "categories": [
+  "土間の高圧洗浄"
+ ],
+ "excerpt": "庭や通路のコンクリートに生える苔・ぬめり。取ってもまた生える理由、ブラシで足りる場合と高圧洗浄が向く場合、再発を遅らせる工夫を説明します。",
+ "images": [
+  {
+   "filename": "wash-eye-koke.jpg",
+   "featured": true,
+   "alt": "苔や黒ずみの付いたテラスの床の洗浄前と、洗浄後を並べた画像",
+   "title": "テラスの苔の洗浄前と洗浄後の写真",
+   "description": "苔や黒ずみの付いたテラスの床の洗浄前と、洗浄後を並べた画像です。コンクリートの苔・ぬめりが取れない、また生える｜原因と洗い方のアイキャッチ画像。",
+   "url": "articles/kouatsu-20261228/wash-eye-koke.jpg"
+  },
+  {
+   "filename": "wash-terrace-koke-before.jpg",
+   "featured": false,
+   "alt": "テラスのタイル床に苔や黒ずみが広がり、ぬれて光っている様子",
+   "title": "テラスのタイル床に苔や黒ずみが広がり、ぬれて光っている様子",
+   "description": "テラスのタイル床に苔や黒ずみが広がり、ぬれて光っている様子",
+   "url": "articles/kouatsu-20261228/wash-terrace-koke-before.jpg"
+  },
+  {
+   "filename": "wash-terrace-koke-now.jpg",
+   "featured": false,
+   "alt": "テラスのタイル床を高圧洗浄し、手前だけ元のピンク色に戻っている様子",
+   "title": "テラスのタイル床を高圧洗浄し、手前だけ元のピンク色に戻っている様子",
+   "description": "テラスのタイル床を高圧洗浄し、手前だけ元のピンク色に戻っている様子",
+   "url": "articles/kouatsu-20261228/wash-terrace-koke-now.jpg"
+  },
+  {
+   "filename": "wash-terrace-koke-after.jpg",
+   "featured": false,
+   "alt": "高圧洗浄した後の、ピンク色のタイル床のテラス",
+   "title": "高圧洗浄した後の、ピンク色のタイル床のテラス",
+   "description": "高圧洗浄した後の、ピンク色のタイル床のテラス",
+   "url": "articles/kouatsu-20261228/wash-terrace-koke-after.jpg"
+  },
+  {
+   "filename": "wash-bicycle-floor-now.jpg",
+   "featured": false,
+   "alt": "建物のわきのコンクリート土間を、作業員が高圧洗浄している様子",
+   "title": "建物のわきのコンクリート土間を、作業員が高圧洗浄している様子",
+   "description": "建物のわきのコンクリート土間を、作業員が高圧洗浄している様子",
+   "url": "articles/kouatsu-20261228/wash-bicycle-floor-now.jpg"
+  },
+  {
+   "filename": "02_koke.svg",
+   "featured": false,
+   "alt": "コンクリートの断面図。日かげ、水たまり、穴に残った苔や藻の3つが苔の再発につながる",
+   "title": "コンクリートの断面図。日かげ、水たまり、穴に残った苔や藻の3つが苔の再発につながる",
+   "description": "コンクリートの断面図。日かげ、水たまり、穴に残った苔や藻の3つが苔の再発につながる",
+   "url": "articles/kouatsu-20261228/02_koke.svg"
+  },
+  {
+   "filename": "06_photo.svg",
+   "featured": false,
+   "alt": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "title": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "description": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "url": "articles/kouatsu-20261228/06_photo.svg"
+  }
+ ],
+ "schema": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "{{URL}}#article",
+    "mainEntityOfPage": "{{URL}}",
+    "headline": "コンクリートの苔・ぬめりが取れない、また生える｜原因と洗い方",
+    "description": "庭や通路のコンクリートに生える苔・ぬめり。取ってもまた生える理由、ブラシで足りる場合と高圧洗浄が向く場合、再発を遅らせる工夫を説明します。",
+    "image": [
+     "{{IMAGE}}"
+    ],
+    "datePublished": "{{PUBLISHED}}",
+    "dateModified": "{{MODIFIED}}",
+    "inLanguage": "ja",
+    "author": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "{{URL}}#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "苔を放っておくとどうなりますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "湿った時間が長くなり、滑りやすくなります。人が通る場所は、転ぶ前に取り除くことをおすすめします。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "水道は必要ですか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "はい。基本的に、お客様の屋外の蛇口をお借りして洗います。蛇口がない場合は、先にお知らせください。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "狭い通路だけでも頼めますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "ご相談いただけます。通路の幅と長さが分かる写真をお送りください。"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "content_html": "<div style=\"border:3px solid #0b6fb8;background:#f4f9fd;padding:16px;margin:0 0 24px;\"><p style=\"margin:0 0 8px;\"><strong>先に結論</strong></p><ul><li>苔がまた生えるのは、日かげ・水たまり・穴に残った苔や藻が主な理由です。</li><li>範囲が狭く薄い苔なら、水とブラシで足ります。</li><li>ぬめって滑る、広い、何度も生えるなら、高圧洗浄が向いています。</li></ul></div>\n<p>家の裏の通路や、日の当たらない犬走り。「こすっても緑色が残る」「雨の日に滑って怖い」という場所は、表面だけを取っても元に戻りがちです。</p>\n<h2>苔がまた生える3つの理由</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:02_koke.svg}}\" alt=\"コンクリートの断面図。日かげ、水たまり、穴に残った苔や藻の3つが苔の再発につながる\" width=\"1500\" height=\"1240\" style=\"width:100%;height:auto;\" /></p>\n<p>①と②で湿った時間が長くなり、③の残りからまた広がります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<ul><li><strong>日かげ：</strong>雨のあとも乾きにくい場所です。</li><li><strong>水たまり：</strong>へこみや、勾配の足りない所に水が残ります。</li><li><strong>穴に残った苔や藻：</strong>コンクリートの表面には細かな穴があり、こすっただけでは奥に残ります。</li></ul>\n<h2>緑・黒・ぬるぬるの違い</h2>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">状態</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">考えられるもの</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">最初にすること</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">緑でふかふか</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">苔</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">乾いた日にヘラやほうきで取る</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">緑でぬるぬる</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">藻</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">滑るので、ぬれた時は歩かない</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">黒っぽい</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">カビ・古い藻・土ぼこり</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">水をかけてブラシで試す</td></tr></table>\n<p>見た目だけでは区別が難しいこともあります。どれも湿気の多い場所に出るので、乾きやすくすることが共通の対策です。</p>\n<h2>自分で取る時の手順</h2>\n<ol><li>厚い苔を、ヘラやほうきで先に取り除く</li><li>水をかけ、デッキブラシでこする</li><li>取れた苔を集めて捨てる（排水口に流すと詰まりの原因になります）</li><li>よく乾かす</li></ol>\n<p>ワイヤーブラシは表面を傷つけ、かえって汚れが入りやすくなることがあります。漂白剤を使う場合は、植木や金属、池の生き物に影響することがあるため、製品の注意書きを守ってください。<strong>酸性の洗剤とは絶対に混ぜないでください。</strong></p>\n<h2>高圧洗浄が向いている場合</h2>\n<ul><li>ブラシでこすっても、緑色や黒ずみが残る</li><li>通路や駐車場など、範囲が広い</li><li>雨の日に滑って危ない</li><li>毎年のように生えてくる</li></ul>\n<h3>苔と黒ずみが広がったテラスの例</h3>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-terrace-koke-before.jpg}}\" alt=\"テラスのタイル床に苔や黒ずみが広がり、ぬれて光っている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄前。床の色が分からないほど汚れています。</p></div><div><img src=\"{{IMG:wash-terrace-koke-now.jpg}}\" alt=\"テラスのタイル床を高圧洗浄し、手前だけ元のピンク色に戻っている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄中。手前が洗った所、奥がまだの所です。</p></div><div><img src=\"{{IMG:wash-terrace-koke-after.jpg}}\" alt=\"高圧洗浄した後の、ピンク色のタイル床のテラス\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄後。タイルの色が見えるようになりました。</p></div></div>\n<p>台東区の住宅の1階テラスです（2020年）。床はタイル、塀はモルタル仕上げで、どちらにも苔や黒ずみが広がっていました。素材はコンクリートの床と違いますが、日かげで湿りやすい場所という点は同じです。</p>\n<h3>建物横のコンクリート通路の例</h3>\n<p><img class=\"aligncenter size-full\" src=\"https://seisou-labo.com/wash/wp-content/uploads/2019/08/img_results_906b5.jpg\" alt=\"建物の横のコンクリート通路に緑がかった汚れが付いた洗浄前の様子\" width=\"670\" height=\"500\" style=\"width:100%;height:auto;\" /></p>\n<p>杉並区の住宅の、建物横の通路です。洗浄前は、うっすら緑がかった汚れが付いていました。</p>\n<p><img class=\"aligncenter size-full\" src=\"https://seisou-labo.com/wash/wp-content/uploads/2019/08/img_results_906b17.jpg\" alt=\"建物の横のコンクリート通路を高圧洗浄した後の様子\" width=\"670\" height=\"500\" style=\"width:100%;height:auto;\" /></p>\n<p>同じ現場の洗浄後です。まだぬれている状態の写真です。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>苔やぬめりの写真を送って相談</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>洗ったあと、苔を生えにくくするには</h2>\n<ul><li>落ち葉や土をためない</li><li>植木鉢や物を直接置きっぱなしにしない</li><li>枝を切って、風と日を通す</li><li>雨樋の水が、いつも同じ場所に落ちていないか見る</li><li>水がたまるへこみは、補修を考える</li></ul>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-bicycle-floor-now.jpg}}\" alt=\"建物のわきのコンクリート土間を、作業員が高圧洗浄している様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">壁ぎわを洗っているところ。奥の黒い部分は、まだ洗っていない所です。</p></div></div>\n<p>墨田区の住宅の、自転車置き場のコンクリート土間です（2025年）。壁ぎわや物のかげは乾きにくく、汚れが残りやすい場所です。</p>\n<p>洗浄で今ある苔は落とせますが、日かげや水はけが変わらなければ、また生えてきます。「もう生えない」とはお約束できません。水たまりが原因の場合は、洗浄だけでなく補修もあわせてご案内します。</p>\n<h2>お見積りについて</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:06_photo.svg}}\" alt=\"送る写真は3枚。全体、汚れのアップ、広さが分かるもの\" width=\"1500\" height=\"1360\" style=\"width:100%;height:auto;\" /></p>\n<p>この3枚がそろうと、汚れの種類と広さを判断しやすくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<p>お見積りは無料です。洗いたい場所の写真と、おおよその広さをお知らせいただければ、概算をお伝えできる場合があります。洗う範囲が10㎡以上の場合や、2階以上・大きな建物の場合は、現地を見てからお見積りします。</p>\n<h2>よくある質問</h2>\n<h3>Q. 苔を放っておくとどうなりますか？</h3>\n<p>A. 湿った時間が長くなり、滑りやすくなります。人が通る場所は、転ぶ前に取り除くことをおすすめします。</p>\n<h3>Q. 水道は必要ですか？</h3>\n<p>A. はい。基本的に、お客様の屋外の蛇口をお借りして洗います。蛇口がない場合は、先にお知らせください。</p>\n<h3>Q. 狭い通路だけでも頼めますか？</h3>\n<p>A. ご相談いただけます。通路の幅と長さが分かる写真をお送りください。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>コンクリートの苔・ぬめりのご相談・お見積り</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>このページの案内元</h2><p>高圧洗浄ラボ（運営：株式会社丸巧）は、外壁・塀・土間などの高圧洗浄を行っています。事務局は東京都足立区舎人5-14-12です。運営者について詳しくは<a href=\"https://seisou-labo.com/wash/company/\">会社概要</a>をご覧ください。</p>\n<h2>関連する高圧洗浄のページ</h2><ul><li><a href=\"https://seisou-labo.com/wash/genkan-doma-wooddeck-wash/\">コンクリート土間・玄関まわりの高圧洗浄（杉並区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/entrance-tile-wash/\">玄関タイル・土間の高圧洗浄（船橋市の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/yoheki-fence/\">擁壁・ブロック塀の高圧洗浄</a></li><li><a href=\"https://seisou-labo.com/wash/\">高圧洗浄ラボ トップ</a></li></ul>"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "kouatsu-20261231",
+ "site": "kouatsu",
+ "title": "アパートの階段・通路の苔と黒ずみ｜洗浄で済む場合と補修が先の場合",
+ "slug": "apart-stairs-corridor-koke",
+ "status": "publish",
+ "categories": [
+  "土間の高圧洗浄"
+ ],
+ "excerpt": "アパートの外階段・通路・廊下に出る苔、藻、黒ずみ。洗浄で済む場合と、シートのめくれやサビの補修が先の場合、入居者への案内と当日の流れを説明します。",
+ "images": [
+  {
+   "filename": "wash-eye-stairs.jpg",
+   "featured": true,
+   "alt": "集合住宅の外階段と通路を、それぞれ高圧洗浄している様子を並べた画像",
+   "title": "集合住宅の階段と通路の洗浄中の写真",
+   "description": "集合住宅の外階段と通路を、それぞれ高圧洗浄している様子を並べた画像です。アパートの階段・通路の苔と黒ずみ｜洗浄で済む場合と補修が先の場合のアイキャッチ画像。",
+   "url": "articles/kouatsu-20261231/wash-eye-stairs.jpg"
+  },
+  {
+   "filename": "wash-apart-stairs-now.jpg",
+   "featured": false,
+   "alt": "タイル張りの外階段の踏み面を、高圧洗浄している様子",
+   "title": "タイル張りの外階段の踏み面を、高圧洗浄している様子",
+   "description": "タイル張りの外階段の踏み面を、高圧洗浄している様子",
+   "url": "articles/kouatsu-20261231/wash-apart-stairs-now.jpg"
+  },
+  {
+   "filename": "wash-apart-floor-now.jpg",
+   "featured": false,
+   "alt": "白いタイルの通路を高圧洗浄し、洗った部分だけ白くなっている様子",
+   "title": "白いタイルの通路を高圧洗浄し、洗った部分だけ白くなっている様子",
+   "description": "白いタイルの通路を高圧洗浄し、洗った部分だけ白くなっている様子",
+   "url": "articles/kouatsu-20261231/wash-apart-floor-now.jpg"
+  },
+  {
+   "filename": "wash-apart-planter-before.jpg",
+   "featured": false,
+   "alt": "赤茶色のタイルの立ち上がりと床の目地に、黒ずみが付いている様子",
+   "title": "赤茶色のタイルの立ち上がりと床の目地に、黒ずみが付いている様子",
+   "description": "赤茶色のタイルの立ち上がりと床の目地に、黒ずみが付いている様子",
+   "url": "articles/kouatsu-20261231/wash-apart-planter-before.jpg"
+  },
+  {
+   "filename": "wash-apart-planter-after.jpg",
+   "featured": false,
+   "alt": "洗浄した後の、赤茶色のタイルの立ち上がりと白いタイルの床",
+   "title": "洗浄した後の、赤茶色のタイルの立ち上がりと白いタイルの床",
+   "description": "洗浄した後の、赤茶色のタイルの立ち上がりと白いタイルの床",
+   "url": "articles/kouatsu-20261231/wash-apart-planter-after.jpg"
+  },
+  {
+   "filename": "05_stairs.svg",
+   "featured": false,
+   "alt": "階段の図。苔や黒ずみは洗浄で相談、シートのめくれ、サビの穴、手すりのぐらつきは先に補修",
+   "title": "階段の図。苔や黒ずみは洗浄で相談、シートのめくれ、サビの穴、手すりのぐらつきは先に補修",
+   "description": "階段の図。苔や黒ずみは洗浄で相談、シートのめくれ、サビの穴、手すりのぐらつきは先に補修",
+   "url": "articles/kouatsu-20261231/05_stairs.svg"
+  },
+  {
+   "filename": "06_photo.svg",
+   "featured": false,
+   "alt": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "title": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "description": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "url": "articles/kouatsu-20261231/06_photo.svg"
+  }
+ ],
+ "schema": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "{{URL}}#article",
+    "mainEntityOfPage": "{{URL}}",
+    "headline": "アパートの階段・通路の苔と黒ずみ｜洗浄で済む場合と補修が先の場合",
+    "description": "アパートの外階段・通路・廊下に出る苔、藻、黒ずみ。洗浄で済む場合と、シートのめくれやサビの補修が先の場合、入居者への案内と当日の流れを説明します。",
+    "image": [
+     "{{IMAGE}}"
+    ],
+    "datePublished": "{{PUBLISHED}}",
+    "dateModified": "{{MODIFIED}}",
+    "inLanguage": "ja",
+    "author": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "{{URL}}#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "1階の通路だけでも頼めますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "ご相談いただけます。通路の長さと、排水口の場所が分かる写真があると助かります。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "入居者がいるままで洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "建物の状況を見てご相談します。通路の使い方と時間を先に決めておくことが必要です。階段が1か所の場合は、とくに事前の打ち合わせが大切です。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "どのくらいの間隔で洗えばよいですか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "日当たりや水はけで変わるため、決まった年数はありません。雨の日に滑る、緑色が見えてきたという時が目安です。"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "content_html": "<div style=\"border:3px solid #0b6fb8;background:#f4f9fd;padding:16px;margin:0 0 24px;\"><p style=\"margin:0 0 8px;\"><strong>先に結論</strong></p><ul><li>床に傷みがなければ、苔や黒ずみは洗浄で相談できます。</li><li>床のシートのめくれ、鉄のサビ穴、手すりのぐらつきは、補修が先です。</li><li>雨の日に滑る場所は、早めに注意を知らせます。通行を避けられない所は、滑り止めなどの応急対策も考えます。</li></ul></div>\n<p>「1階の通路に藻が出て滑る」「階段と廊下が黒ずんでいる」。アパートのオーナー様や管理会社様から、よくいただくご相談です。戸建てと違い、入居者の方が毎日通るため、洗う前の確認と案内が大切になります。</p>\n<h2>苔や黒ずみが出やすい場所</h2>\n<ul><li>日の当たらない1階の通路</li><li>階段の隅や、段の立ち上がり</li><li>雨が吹き込む廊下の外側</li><li>ゴミ置き場やダクトの下</li><li>排水溝のまわり</li></ul>\n<h2>洗う前に、4つの点を見る</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:05_stairs.svg}}\" alt=\"階段の図。苔や黒ずみは洗浄で相談、シートのめくれ、サビの穴、手すりのぐらつきは先に補修\" width=\"1500\" height=\"1440\" style=\"width:100%;height:auto;\" /></p>\n<p>①の苔・黒ずみは洗浄で相談できます。②シートのめくれ、③サビの穴、④手すりのぐらつきは、先に補修を考えます。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">見る所</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">こんな状態なら</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">順番</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">床のシート</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">端がめくれる、ふくらむ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">補修が先。水が下に入ります</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">鉄の階段</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">サビの穴、踏むとたわむ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">使用を控え、点検と補修が先</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">手すり</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">ぐらつく</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">使用を控え、点検と補修が先</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">床のコンクリート</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">苔・黒ずみだけ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗浄で相談</td></tr></table>\n<p>床のシートの端は、強い水を当てるとはがれが広がることがあります。水圧と当て方を場所ごとに変える必要があります。</p>\n<h2>集合住宅の階段・通路を洗った例</h2>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-apart-stairs-now.jpg}}\" alt=\"タイル張りの外階段の踏み面を、高圧洗浄している様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">外階段の洗浄中。一段ずつ洗います。</p></div><div><img src=\"{{IMG:wash-apart-floor-now.jpg}}\" alt=\"白いタイルの通路を高圧洗浄し、洗った部分だけ白くなっている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">通路の洗浄中。白い所が洗った部分です。</p></div><div><img src=\"{{IMG:wash-apart-planter-before.jpg}}\" alt=\"赤茶色のタイルの立ち上がりと床の目地に、黒ずみが付いている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">植え込みの立ち上がりの洗浄前。</p></div><div><img src=\"{{IMG:wash-apart-planter-after.jpg}}\" alt=\"洗浄した後の、赤茶色のタイルの立ち上がりと白いタイルの床\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">同じ場所の洗浄後。</p></div></div>\n<p>大田区の集合住宅の共用部です（2026年）。外階段、1階の通路、植え込みの立ち上がりをまとめて洗いました。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>階段・通路の写真を送って相談</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>入居者の方への案内</h2>\n<p>洗っている間と乾くまでは、床がぬれて滑りやすくなります。事前に次のことをお知らせします。</p>\n<ul><li>洗浄する日と、おおよその時間</li><li>通れなくなる場所と、その時間</li><li>玄関前の傘、自転車、植木鉢などの移動</li><li>洗濯物を外に干さないこと、窓を閉めること</li></ul>\n<p>階段が1か所しかない建物では、全部を一度に止められません。人が通る時は洗浄を止めるなど、進め方を先に決めておきます。</p>\n<h2>当日の流れ</h2>\n<ol><li>床や手すりの状態を確認する</li><li>玄関ドア、電気まわりなど、水をかけたくない所を養生する</li><li>排水口にたまった泥や落ち葉を先に取る</li><li>上の階から下の階へ洗い、排水口が詰まらないか見ながら進める</li><li>水を切り、滑らないか確認する</li></ol>\n<p>水は、建物の屋外の蛇口をお借りするのが基本です。共用の水栓があるか、使ってよいかを確認しておいてください。</p>\n<h2>洗っても滑る場合</h2>\n<p>苔がなくなっても滑るなら、床の表面がすり減っていたり、水がたまっていたりする可能性があります。滑り止めや床の張り替え、水はけの補修を考えます。</p>\n<h2>お見積りについて</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:06_photo.svg}}\" alt=\"送る写真は3枚。全体、汚れのアップ、広さが分かるもの\" width=\"1500\" height=\"1360\" style=\"width:100%;height:auto;\" /></p>\n<p>この3枚がそろうと、汚れの種類と広さを判断しやすくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<p>お見積りは無料です。階数、階段の数、廊下の長さが分かる写真をお送りください。アパートやマンションなど大きな建物は、現地を見てからお見積りします。</p>\n<h2>よくある質問</h2>\n<h3>Q. 1階の通路だけでも頼めますか？</h3>\n<p>A. ご相談いただけます。通路の長さと、排水口の場所が分かる写真があると助かります。</p>\n<h3>Q. 入居者がいるままで洗えますか？</h3>\n<p>A. 建物の状況を見てご相談します。通路の使い方と時間を先に決めておくことが必要です。階段が1か所の場合は、とくに事前の打ち合わせが大切です。</p>\n<h3>Q. どのくらいの間隔で洗えばよいですか？</h3>\n<p>A. 日当たりや水はけで変わるため、決まった年数はありません。雨の日に滑る、緑色が見えてきたという時が目安です。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>アパートの階段・通路の洗浄のご相談・お見積り</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>このページの案内元</h2><p>高圧洗浄ラボ（運営：株式会社丸巧）は、外壁・塀・土間などの高圧洗浄を行っています。事務局は東京都足立区舎人5-14-12です。運営者について詳しくは<a href=\"https://seisou-labo.com/wash/company/\">会社概要</a>をご覧ください。</p>\n<h2>関連する高圧洗浄のページ</h2><ul><li><a href=\"https://seisou-labo.com/wash/entrance-wash/\">玄関まわり擁壁・外階段の高圧洗浄（越谷市の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/bicycle-parking-slope-wash/\">店舗駐輪場スロープの高圧洗浄（板橋区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/concrete-wall-wash/\">コンクリート打ち放し外壁の高圧洗浄・薬品洗浄（世田谷区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/\">高圧洗浄ラボ トップ</a></li></ul>"
+}

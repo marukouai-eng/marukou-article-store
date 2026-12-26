@@ -5,7 +5,7 @@
 Claudeの定期実行(クラウド)が、作った記事フォルダを渡して呼ぶ。
 
 使い方:
-  python3 tools/push_article.py --repo <リポジトリの絶対パス> --src <記事フォルダ> --id <記事ID> --site <marukou|gaiheki|yane>
+  python3 tools/push_article.py --repo <リポジトリの絶対パス> --src <記事フォルダ> --id <記事ID> --site <marukou|gaiheki|yane|kouatsu>
 
 <記事フォルダ> の中身:
   article.json （必須。title/slug/status/categories/excerpt/content_html/images を含む）
@@ -29,7 +29,7 @@ def main():
     ap.add_argument("--repo", required=True)
     ap.add_argument("--src", required=True)
     ap.add_argument("--id", required=True)
-    ap.add_argument("--site", required=True, choices=["marukou", "gaiheki", "yane"])
+    ap.add_argument("--site", required=True, choices=["marukou", "gaiheki", "yane", "kouatsu"])
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args()
 

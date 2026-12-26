@@ -1,0 +1,148 @@
+{
+ "id": "kouatsu-20261230",
+ "site": "kouatsu",
+ "title": "外壁の北側だけ緑色になる｜苔・藻の原因と、洗えるかの見分け方",
+ "slug": "north-wall-green-koke",
+ "status": "publish",
+ "categories": [
+  "外壁の高圧洗浄"
+ ],
+ "excerpt": "外壁の北側だけが緑色になる原因は、日当たりと湿気です。自分で洗える範囲、洗う前に見るひび割れや白い粉、高圧洗浄と塗装の選び方を説明します。",
+ "images": [
+  {
+   "filename": "wash-eye-wall.jpg",
+   "featured": true,
+   "alt": "緑色の汚れが付いた外壁と、高圧洗浄中の様子を並べた画像",
+   "title": "緑色の外壁の洗浄前と洗浄中の写真",
+   "description": "緑色の汚れが付いた外壁と、高圧洗浄中の様子を並べた画像です。外壁の北側だけ緑色になる｜苔・藻の原因と、洗えるかの見分け方のアイキャッチ画像。",
+   "url": "articles/kouatsu-20261230/wash-eye-wall.jpg"
+  },
+  {
+   "filename": "wash-wall-green-before.jpg",
+   "featured": false,
+   "alt": "外壁の下の方に、緑色の筋状の汚れが付いている様子",
+   "title": "外壁の下の方に、緑色の筋状の汚れが付いている様子",
+   "description": "外壁の下の方に、緑色の筋状の汚れが付いている様子",
+   "url": "articles/kouatsu-20261230/wash-wall-green-before.jpg"
+  },
+  {
+   "filename": "wash-wall-green-now.jpg",
+   "featured": false,
+   "alt": "緑がかった外壁に、高圧洗浄機の水を当てている様子",
+   "title": "緑がかった外壁に、高圧洗浄機の水を当てている様子",
+   "description": "緑がかった外壁に、高圧洗浄機の水を当てている様子",
+   "url": "articles/kouatsu-20261230/wash-wall-green-now.jpg"
+  },
+  {
+   "filename": "wash-hood-green-before.jpg",
+   "featured": false,
+   "alt": "外壁の白い換気口カバーに、緑色の汚れが付いている様子",
+   "title": "外壁の白い換気口カバーに、緑色の汚れが付いている様子",
+   "description": "外壁の白い換気口カバーに、緑色の汚れが付いている様子",
+   "url": "articles/kouatsu-20261230/wash-hood-green-before.jpg"
+  },
+  {
+   "filename": "wash-hood-green-after.jpg",
+   "featured": false,
+   "alt": "洗浄した後の、白い換気口カバーと外壁",
+   "title": "洗浄した後の、白い換気口カバーと外壁",
+   "description": "洗浄した後の、白い換気口カバーと外壁",
+   "url": "articles/kouatsu-20261230/wash-hood-green-after.jpg"
+  },
+  {
+   "filename": "04_north.svg",
+   "featured": false,
+   "alt": "家を上から見た図。となりの建物が近く、植木があり、日の当たらない北の壁が緑色になっている",
+   "title": "家を上から見た図。となりの建物が近く、植木があり、日の当たらない北の壁が緑色になっている",
+   "description": "家を上から見た図。となりの建物が近く、植木があり、日の当たらない北の壁が緑色になっている",
+   "url": "articles/kouatsu-20261230/04_north.svg"
+  },
+  {
+   "filename": "06_photo.svg",
+   "featured": false,
+   "alt": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "title": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "description": "送る写真は3枚。全体、汚れのアップ、広さが分かるもの",
+   "url": "articles/kouatsu-20261230/06_photo.svg"
+  }
+ ],
+ "schema": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "{{URL}}#article",
+    "mainEntityOfPage": "{{URL}}",
+    "headline": "外壁の北側だけ緑色になる｜苔・藻の原因と、洗えるかの見分け方",
+    "description": "外壁の北側だけが緑色になる原因は、日当たりと湿気です。自分で洗える範囲、洗う前に見るひび割れや白い粉、高圧洗浄と塗装の選び方を説明します。",
+    "image": [
+     "{{IMAGE}}"
+    ],
+    "datePublished": "{{PUBLISHED}}",
+    "dateModified": "{{MODIFIED}}",
+    "inLanguage": "ja",
+    "author": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "高圧洗浄ラボ",
+     "legalName": "株式会社丸巧",
+     "url": "https://seisou-labo.com/wash/",
+     "telephone": "+81-120-162-716",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "121-0831",
+      "addressRegion": "東京都",
+      "addressLocality": "足立区",
+      "streetAddress": "舎人5-14-12",
+      "addressCountry": "JP"
+     }
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "{{URL}}#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "緑色の壁を放っておくと傷みますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "すぐに壁が壊れるわけではありません。ただ、いつも湿っている目印なので、ひび割れや目地の傷みがないかを見ておくと安心です。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "2階の壁も洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "洗えますが、高さや場所によって足場が必要です。現地を見てご案内します。"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "となりの家とのすき間が狭くても洗えますか？",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "人と道具が入れる幅があるかで変わります。すき間の幅が分かる写真をお送りください。"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "content_html": "<div style=\"border:3px solid #0b6fb8;background:#f4f9fd;padding:16px;margin:0 0 24px;\"><p style=\"margin:0 0 8px;\"><strong>先に結論</strong></p><ul><li>北側だけ緑になるのは、日が当たらず、乾きにくいためです。</li><li>壁に傷みがなければ、洗浄だけできれいになる場合があります。</li><li>ひび割れや、手に白い粉が付く壁は、洗浄だけで済ませず塗装も考えます。</li></ul></div>\n<p>正面から見るときれいなのに、裏へ回ると壁が緑色。サイディングの家でもモルタルの家でも起こります。汚れたのは掃除をしなかったからとは限らず、場所の条件が大きく関わっています。</p>\n<h2>北側だけ緑になる理由</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:04_north.svg}}\" alt=\"家を上から見た図。となりの建物が近く、植木があり、日の当たらない北の壁が緑色になっている\" width=\"1500\" height=\"1360\" style=\"width:100%;height:auto;\" /></p>\n<p>①となりの建物が近い、②北の壁で日が当たらない、③植木で風が通らない。重なるほど乾きにくくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<p>緑色の正体は、多くが藻や苔です。雨や夜露でぬれた壁が乾かないと、空気中を飛んできた藻などが育ちます。壁の表面が古くなって水をはじかなくなると、さらに付きやすくなります。</p>\n<h2>洗う前に、壁を4か所見る</h2>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">見る所</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">状態</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">考えられること</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">壁の表面</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">さわると白い粉が手に付く</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">塗膜が弱っている</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">壁の全体</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">ひび割れがある</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">水が中に入るおそれ</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">板のつなぎ目</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">ゴム状の目地が切れている</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">水が中に入るおそれ</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">窓や換気口のまわり</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">すき間がある</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">向きによって水が入る</td></tr></table>\n<p>一つでも当てはまる壁に強い水を当てると、壁の中へ水が入ったり、塗膜がはがれたりすることがあります。先に状態を確かめてください。</p>\n<h2>自分で洗える範囲</h2>\n<p><strong>上の4か所に一つでも異常があれば、自分では洗わず、先に点検を頼んでください。</strong>異常がなければ、次の範囲で試せます。</p>\n<ul><li>手の届く高さだけにする。はしごに乗って洗わない</li><li>ホースの水とやわらかいブラシで、上から下へ洗う</li><li>水を下から上へ当てない。板の重なりに入りやすくなります</li><li>家庭用の高圧洗浄機は、近づけすぎない</li></ul>\n<p>洗剤を使う時は、壁材に使えるかを製品の説明で確認し、目立たない所で試します。塩素系と酸性の洗剤は混ぜないでください。</p>\n<h2>業者による洗浄の様子</h2>\n<div class=\"kw-grid\" style=\"margin:0 0 12px;\"><div><img src=\"{{IMG:wash-wall-green-before.jpg}}\" alt=\"外壁の下の方に、緑色の筋状の汚れが付いている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄前。壁の下の方に緑の筋が出ています。</p></div><div><img src=\"{{IMG:wash-wall-green-now.jpg}}\" alt=\"緑がかった外壁に、高圧洗浄機の水を当てている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">洗浄中。同じ住宅の外壁を洗っています。</p></div><div><img src=\"{{IMG:wash-hood-green-before.jpg}}\" alt=\"外壁の白い換気口カバーに、緑色の汚れが付いている様子\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">換気口のカバーの洗浄前。</p></div><div><img src=\"{{IMG:wash-hood-green-after.jpg}}\" alt=\"洗浄した後の、白い換気口カバーと外壁\" width=\"1200\" height=\"900\" style=\"width:100%;height:auto;\" /><p style=\"font-size:15px;line-height:1.6;margin:6px 0 0;\">同じカバーの洗浄後。</p></div></div>\n<p>三鷹市の住宅で、外壁と換気口のカバーを洗った時の写真です（2022年）。緑の汚れの例で、北側の壁とは限りません。</p>\n<p><img class=\"aligncenter size-full\" src=\"https://seisou-labo.com/wash/wp-content/uploads/2018/11/img_results_780b1.jpg\" alt=\"緑がかった汚れの付いたサイディング外壁を高圧洗浄している様子\" width=\"670\" height=\"500\" style=\"width:100%;height:auto;\" /></p>\n<p>船橋市の戸建住宅で、サイディングの外壁を洗っているところです。左側に緑がかった汚れが残り、洗った右側は明るくなっています。この現場では、塗装工事の前の工程として洗いました。緑の汚れの例で、北側の壁とは限りません。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>北側の壁の写真を送って相談</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>洗浄だけか、塗装もするか</h2>\n<table style=\"width:100%;font-size:15px;line-height:1.6;border-collapse:collapse;margin:0 0 24px;\"><tr><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">壁の状態</th><th style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;background:#e3f0fa;\">考えたい方法</th></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">緑色なだけで、粉もひび割れもない</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗浄だけで相談</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">白い粉が付く、色あせている</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗浄と塗装を一緒に検討</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">ひび割れや目地の切れがある</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">補修を先に。塗装も検討</td></tr><tr><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">前回の塗装から10年ほどたつ</td><td style=\"font-size:15px;line-height:1.6;border:1px solid #b8c7d3;padding:8px;text-align:left;vertical-align:top;\">洗う前に、壁全体を点検</td></tr></table>\n<p>洗浄で緑色は落とせても、弱った塗膜は元に戻りません。塗装の時期が近いなら、足場を一度で済ませるために、まとめて考える方法もあります。1階の手の届く範囲なら、足場を組まずに洗えることもあります。</p>\n<h2>また緑にならないために</h2>\n<ul><li>壁の近くの枝を切り、すき間をあける</li><li>壁ぎわに物を積まない</li><li>雨樋のあふれや、エアコンの排水が壁にかかっていないか見る</li></ul>\n<h2>お見積りについて</h2>\n<p><img class=\"aligncenter size-full\" src=\"{{IMG:06_photo.svg}}\" alt=\"送る写真は3枚。全体、汚れのアップ、広さが分かるもの\" width=\"1500\" height=\"1360\" style=\"width:100%;height:auto;\" /></p>\n<p>この3枚がそろうと、汚れの種類と広さを判断しやすくなります。<br />（説明用のイラストです。実際の施工写真ではありません）</p>\n<p>お見積りは無料です。洗いたい場所の写真と、おおよその広さをお知らせいただければ、概算をお伝えできる場合があります。洗う範囲が10㎡以上の場合や、2階以上・大きな建物の場合は、現地を見てからお見積りします。</p>\n<p>壁の場合は、となりの建物とのすき間が分かる写真もあると、道具が入るかを判断しやすくなります。</p>\n<h2>よくある質問</h2>\n<h3>Q. 緑色の壁を放っておくと傷みますか？</h3>\n<p>A. すぐに壁が壊れるわけではありません。ただ、いつも湿っている目印なので、ひび割れや目地の傷みがないかを見ておくと安心です。</p>\n<h3>Q. 2階の壁も洗えますか？</h3>\n<p>A. 洗えますが、高さや場所によって足場が必要です。現地を見てご案内します。</p>\n<h3>Q. となりの家とのすき間が狭くても洗えますか？</h3>\n<p>A. 人と道具が入れる幅があるかで変わります。すき間の幅が分かる写真をお送りください。</p>\n<div style=\"border:2px solid #f39800;background:#fff8ec;padding:16px;margin:24px 0;\"><p style=\"margin:0 0 12px;text-align:center;\"><strong>外壁の苔・藻のご相談・お見積り</strong><br />お見積りは無料です</p><div class=\"kw-btns\"><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#c2410c;\" href=\"tel:0120162716\">電話 0120-162-716</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#04703a;\" href=\"https://page.line.me/okc5125e\">LINEで写真を送る</a></div><div><a style=\"color:#fff;text-align:center;font-weight:bold;font-size:18px;line-height:1.4;padding:14px 8px;background:#0b6fb8;\" href=\"https://seisou-labo.com/wash/contact/\">フォームで相談する</a></div></div></div>\n<h2>このページの案内元</h2><p>高圧洗浄ラボ（運営：株式会社丸巧）は、外壁・塀・土間などの高圧洗浄を行っています。事務局は東京都足立区舎人5-14-12です。運営者について詳しくは<a href=\"https://seisou-labo.com/wash/company/\">会社概要</a>をご覧ください。</p>\n<h2>関連する高圧洗浄のページ</h2><ul><li><a href=\"https://seisou-labo.com/wash/wallwash/\">外壁の高圧洗浄</a></li><li><a href=\"https://seisou-labo.com/wash/entrance-tile-wash/\">玄関タイル・土間の高圧洗浄（船橋市の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/concrete-wall-wash/\">コンクリート打ち放し外壁の高圧洗浄・薬品洗浄（世田谷区の事例）</a></li><li><a href=\"https://seisou-labo.com/wash/\">高圧洗浄ラボ トップ</a></li></ul>"
+}
