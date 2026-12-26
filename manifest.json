@@ -250,6 +250,11 @@
       "id": "kouatsu-20261227",
       "site": "kouatsu",
       "json": "articles/kouatsu-20261227/article.json"
+    },
+    {
+      "id": "yane-20261226",
+      "site": "yane",
+      "json": "articles/yane-20261226/article.json"
     }
   ]
 }
