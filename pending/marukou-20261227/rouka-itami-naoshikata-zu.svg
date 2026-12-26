@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 916" width="750" height="916" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="916" fill="#ffffff"/>
+<text x="375" y="46" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">傷み方と直し方</text>
+<text x="195" y="94" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">状態</text>
+<text x="570" y="94" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">直し方</text>
+<rect x="30" y="110" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="110" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="68" cy="185" r="26" fill="#14213d"/><text x="68" y="196" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<text x="106" y="175" font-size="30" fill="#14213d" text-anchor="start">色あせ・</text>
+<text x="106" y="217" font-size="30" fill="#14213d" text-anchor="start">点サビ</text>
+<text x="570" y="196" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">塗り替え</text>
+<line x1="366" y1="185" x2="388" y2="185" stroke="#14213d" stroke-width="6"/><polygon points="386,172 404,185 386,198" fill="#14213d"/>
+<rect x="30" y="284" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="284" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="68" cy="359" r="26" fill="#14213d"/><text x="68" y="370" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+<text x="106" y="349" font-size="30" fill="#14213d" text-anchor="start">サビがふくれ</text>
+<text x="106" y="391" font-size="30" fill="#14213d" text-anchor="start">層ではがれる</text>
+<text x="570" y="349" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">サビを落とし</text>
+<text x="570" y="391" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">腐食部を補強</text>
+<line x1="366" y1="359" x2="388" y2="359" stroke="#14213d" stroke-width="6"/><polygon points="386,346 404,359 386,372" fill="#14213d"/>
+<rect x="30" y="458" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="458" width="320" height="150" rx="12" fill="#ffd400" stroke="#e60012" stroke-width="8"/>
+<circle cx="68" cy="533" r="26" fill="#14213d"/><text x="68" y="544" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+<text x="106" y="523" font-size="30" fill="#14213d" text-anchor="start">鉄板の穴・</text>
+<text x="106" y="565" font-size="30" fill="#14213d" text-anchor="start">はがれ・落下</text>
+<text x="570" y="523" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">下を通行止め</text>
+<text x="570" y="565" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">補強・交換</text>
+<line x1="366" y1="533" x2="388" y2="533" stroke="#14213d" stroke-width="6"/><polygon points="386,520 404,533 386,546" fill="#14213d"/>
+<rect x="30" y="632" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<rect x="410" y="632" width="320" height="150" rx="12" fill="#ffd400" stroke="#e60012" stroke-width="8"/>
+<circle cx="68" cy="707" r="26" fill="#14213d"/><text x="68" y="718" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+<text x="106" y="697" font-size="30" fill="#14213d" text-anchor="start">床が傾く・</text>
+<text x="106" y="739" font-size="30" fill="#14213d" text-anchor="start">たわむ・揺れる</text>
+<text x="570" y="697" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">通るのを控え</text>
+<text x="570" y="739" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">すぐ点検</text>
+<line x1="366" y1="707" x2="388" y2="707" stroke="#14213d" stroke-width="6"/><polygon points="386,694 404,707 386,720" fill="#14213d"/>
+<rect x="30" y="816" width="70" height="44" rx="8" fill="#ffd400" stroke="#e60012" stroke-width="8"/><text x="118" y="849" font-size="30" fill="#14213d" text-anchor="start">赤い枠＝急いで対応</text>
+</svg>

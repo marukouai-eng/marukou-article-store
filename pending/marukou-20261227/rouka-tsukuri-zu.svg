@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1010" width="750" height="1010" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1010" fill="#ffffff"/>
+<text x="375" y="46" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">鉄骨の共用廊下のつくり</text>
+<rect x="20" y="720" width="710" height="10" fill="#9ca3af"/>
+<rect x="30" y="90" width="140" height="630" fill="#d1d5db" stroke="#14213d" stroke-width="3"/>
+<text x="100" y="400" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">建物</text>
+<text x="100" y="440" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">の壁</text>
+<rect x="170" y="290" width="480" height="14" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+<rect x="170" y="304" width="480" height="18" fill="#6b7280" stroke="#14213d" stroke-width="2"/>
+<rect x="170" y="322" width="480" height="48" fill="#14213d"/>
+<rect x="596" y="370" width="40" height="350" fill="#14213d"/>
+<rect x="618" y="140" width="14" height="150" fill="#14213d"/>
+<rect x="520" y="130" width="130" height="16" fill="#14213d"/>
+<rect x="526" y="146" width="10" height="144" fill="#14213d"/>
+<circle cx="260" cy="262" r="24" fill="#e60012"/><text x="260" y="273" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="700" cy="313" r="24" fill="#e60012"/><text x="700" y="324" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="300" cy="346" r="24" fill="#e60012"/><text x="300" y="357" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="560" cy="560" r="24" fill="#e60012"/><text x="560" y="571" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="700" cy="190" r="24" fill="#e60012"/><text x="700" y="201" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="380" cy="400" r="24" fill="#e60012"/><text x="380" y="411" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<line x1="700" y1="236" x2="655.0" y2="276.0" stroke="#1e88e5" stroke-width="7" stroke-linecap="round"/><polygon points="646,284 665.4,278.8 653.5,265.3" fill="#1e88e5"/>
+<line x1="236" y1="206" x2="185.3" y2="272.5" stroke="#1e88e5" stroke-width="7" stroke-linecap="round"/><polygon points="178,282 196.1,273.2 181.8,262.2" fill="#1e88e5"/>
+<line x1="668" y1="420" x2="668.0" y2="588.0" stroke="#1e88e5" stroke-width="7" stroke-linecap="round"/><polygon points="668,600 677.0,582.0 659.0,582.0" fill="#1e88e5"/>
+<circle cx="60" cy="790" r="24" fill="#e60012"/><text x="60" y="801" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="100" y="801" font-size="30" fill="#14213d" text-anchor="start">床の仕上げ</text>
+<circle cx="60" cy="846" r="24" fill="#e60012"/><text x="60" y="857" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="100" y="857" font-size="30" fill="#14213d" text-anchor="start">床の鉄板</text>
+<circle cx="60" cy="902" r="24" fill="#e60012"/><text x="60" y="913" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="100" y="913" font-size="30" fill="#14213d" text-anchor="start">梁（はり）</text>
+<circle cx="410" cy="790" r="24" fill="#e60012"/><text x="410" y="801" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="450" y="801" font-size="30" fill="#14213d" text-anchor="start">柱</text>
+<circle cx="410" cy="846" r="24" fill="#e60012"/><text x="410" y="857" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="450" y="857" font-size="30" fill="#14213d" text-anchor="start">手すり</text>
+<circle cx="410" cy="902" r="24" fill="#e60012"/><text x="410" y="913" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="450" y="913" font-size="30" fill="#14213d" text-anchor="start">上裏（うらがわ）</text>
+<line x1="40" y1="962" x2="98.0" y2="962.0" stroke="#1e88e5" stroke-width="7" stroke-linecap="round"/><polygon points="110,962 92.0,953.0 92.0,971.0" fill="#1e88e5"/>
+<text x="130" y="973" font-size="30" fill="#14213d" text-anchor="start">雨水が回りやすい所</text>
+</svg>
