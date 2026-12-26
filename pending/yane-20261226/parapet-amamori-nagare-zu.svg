@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1030" width="750" height="1030" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1030" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">笠木を外して直す流れ</text>
+<rect x="20" y="90" width="710" height="210" rx="12" fill="#f2f5f9"/>
+<rect x="110" y="175" width="90" height="115" fill="#d9c3a0"/>
+<rect x="92" y="145" width="126" height="22" fill="#1f3a5f"/><rect x="92" y="145" width="10" height="70" fill="#1f3a5f"/><rect x="208" y="145" width="10" height="70" fill="#1f3a5f"/>
+<rect x="232" y="110" width="40" height="16" rx="4" fill="#444444"/>
+<circle cx="217" cy="130" r="6" fill="#0080c9"/>
+<circle cx="197" cy="140" r="6" fill="#0080c9"/>
+<circle cx="177" cy="148" r="6" fill="#0080c9"/>
+<circle cx="207" cy="156" r="6" fill="#0080c9"/>
+<circle cx="187" cy="166" r="6" fill="#0080c9"/>
+<text x="310" y="180" font-size="32" font-weight="bold" fill="#1f3a5f">1 入り口を確かめる</text>
+<text x="310" y="240" font-size="30" fill="#333333">水をかけて調べる</text>
+<rect x="20" y="320" width="710" height="210" rx="12" fill="#f2f5f9"/>
+<rect x="110" y="405" width="90" height="115" fill="#d9c3a0"/>
+<rect x="92" y="325" width="126" height="22" fill="#1f3a5f"/><rect x="92" y="325" width="10" height="70" fill="#1f3a5f"/><rect x="208" y="325" width="10" height="70" fill="#1f3a5f"/>
+<text x="155" y="470" text-anchor="middle" font-size="30" fill="#1f3a5f">下地</text>
+<text x="310" y="410" font-size="32" font-weight="bold" fill="#1f3a5f">2 笠木を外す</text>
+<text x="310" y="470" font-size="30" fill="#333333">中の傷みを見る</text>
+<rect x="20" y="550" width="710" height="210" rx="12" fill="#f2f5f9"/>
+<rect x="110" y="635" width="90" height="115" fill="#d9c3a0"/>
+<rect x="102" y="627" width="106" height="8" fill="#0080c9"/><rect x="102" y="627" width="6" height="40" fill="#0080c9"/><rect x="202" y="627" width="6" height="40" fill="#0080c9"/>
+<text x="155" y="602" text-anchor="middle" font-size="30" fill="#0080c9">防水シート</text>
+<text x="310" y="640" font-size="32" font-weight="bold" fill="#1f3a5f">3 下地と防水シート</text>
+<text x="310" y="700" font-size="30" fill="#333333">傷みを直して張る</text>
+<rect x="20" y="780" width="710" height="210" rx="12" fill="#f2f5f9"/>
+<rect x="110" y="865" width="90" height="115" fill="#d9c3a0"/>
+<rect x="102" y="857" width="106" height="8" fill="#0080c9"/><rect x="102" y="857" width="6" height="40" fill="#0080c9"/><rect x="202" y="857" width="6" height="40" fill="#0080c9"/>
+<rect x="92" y="835" width="126" height="22" fill="#1f3a5f"/><rect x="92" y="835" width="10" height="70" fill="#1f3a5f"/><rect x="208" y="835" width="10" height="70" fill="#1f3a5f"/>
+<text x="310" y="870" font-size="32" font-weight="bold" fill="#1f3a5f">4 笠木を取り付ける</text>
+<text x="310" y="930" font-size="30" fill="#333333">継ぎ目も処理する</text>
+</svg>

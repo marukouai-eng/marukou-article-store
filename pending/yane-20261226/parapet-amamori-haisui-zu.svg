@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 900" width="750" height="900" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="900" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">排水口がつまると</text>
+<g transform="translate(0,80)">
+<rect x="20" y="0" width="710" height="60" rx="10" fill="#0080c9"/>
+<text x="375" y="42" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">1 流れている状態</text>
+<rect x="60" y="110" width="90" height="250" fill="#d9c3a0"/><text x="105" y="250" text-anchor="middle" font-size="30" fill="#1f3a5f">壁</text>
+<rect x="48" y="96" width="114" height="22" fill="#1f3a5f"/>
+<rect x="150" y="300" width="580" height="40" fill="#d9c3a0"/>
+<rect x="150" y="290" width="580" height="10" fill="#6aa9d8"/>
+<rect x="150" y="200" width="10" height="100" fill="#6aa9d8"/>
+<rect x="560" y="290" width="60" height="50" fill="#444444"/>
+<rect x="575" y="340" width="30" height="40" fill="#444444"/>
+<rect x="160" y="282" width="400" height="8" fill="#0080c9"/>
+<line x1="590" y1="250" x2="590" y2="278" stroke="#0080c9" stroke-width="6"/>
+<polygon points="578,272 602,272 590,290" fill="#0080c9"/>
+<line x1="162" y1="215" x2="178" y2="205" stroke="#1f3a5f" stroke-width="3"/><text x="182" y="212" font-size="30" fill="#1f3a5f">立ち上がり</text><text x="300" y="268" font-size="30" font-weight="bold" fill="#0080c9">水が流れる</text>
+<line x1="608" y1="360" x2="625" y2="360" stroke="#1f3a5f" stroke-width="3"/><text x="630" y="372" font-size="30" fill="#1f3a5f">排水口</text>
+</g>
+<g transform="translate(0,490)">
+<rect x="20" y="0" width="710" height="60" rx="10" fill="#ff6a00"/>
+<text x="375" y="42" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">2 つまった状態</text>
+<rect x="60" y="110" width="90" height="250" fill="#d9c3a0"/><text x="105" y="250" text-anchor="middle" font-size="30" fill="#1f3a5f">壁</text>
+<rect x="48" y="96" width="114" height="22" fill="#1f3a5f"/>
+<rect x="150" y="300" width="580" height="40" fill="#d9c3a0"/>
+<rect x="160" y="180" width="570" height="110" fill="#bfe0f5"/>
+<rect x="150" y="290" width="580" height="10" fill="#6aa9d8"/>
+<rect x="150" y="200" width="10" height="100" fill="#6aa9d8"/>
+<rect x="560" y="290" width="60" height="50" fill="#444444"/>
+<rect x="575" y="340" width="30" height="40" fill="#444444"/>
+<ellipse cx="575" cy="282" rx="22" ry="10" fill="#8a5a2b"/><ellipse cx="605" cy="278" rx="20" ry="12" fill="#8a5a2b"/>
+<line x1="200" y1="186" x2="140" y2="186" stroke="#0080c9" stroke-width="6"/>
+<polygon points="146,174 146,198 124,186" fill="#0080c9"/>
+<text x="220" y="160" font-size="30" font-weight="bold" fill="#0080c9">立ち上がりを越える</text>
+<line x1="600" y1="268" x2="615" y2="172" stroke="#1f3a5f" stroke-width="3"/>
+<text x="560" y="160" font-size="30" fill="#1f3a5f">落ち葉・泥</text>
+<text x="300" y="250" font-size="30" fill="#1f3a5f">たまった水</text>
+</g>
+</svg>
