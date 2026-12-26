@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 960" width="750" height="960">
+<rect width="750" height="960" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#12325b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">ALCとコンクリートの壁</text>
+<rect x="30" y="85" width="330" height="66" rx="12" fill="#12325b"/>
+<text x="195" y="130" text-anchor="middle" font-size="34" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">ALC</text>
+<rect x="390" y="85" width="330" height="66" rx="12" fill="#12325b"/>
+<text x="555" y="130" text-anchor="middle" font-size="34" font-weight="bold" fill="#fff" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">コンクリート</text>
+<rect x="95" y="180" width="200" height="118" fill="#e6eaef" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="125" cy="208" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="170" cy="232" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="222" cy="210" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="265" cy="250" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="140" cy="270" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="205" cy="275" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="248" cy="280" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<line x1="109" y1="239.0" x2="281" y2="239.0" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<rect x="95" y="298" width="200" height="16" fill="#f7931e"/>
+<rect x="95" y="314" width="200" height="118" fill="#e6eaef" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="125" cy="342" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="170" cy="366" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="222" cy="344" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="265" cy="384" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="140" cy="404" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="205" cy="409" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="248" cy="414" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<line x1="109" y1="373.0" x2="281" y2="373.0" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<rect x="95" y="432" width="200" height="16" fill="#f7931e"/>
+<rect x="95" y="448" width="200" height="118" fill="#e6eaef" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="125" cy="476" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="170" cy="500" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="222" cy="478" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="265" cy="518" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="140" cy="538" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="205" cy="543" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<circle cx="248" cy="548" r="9" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<line x1="109" y1="507.0" x2="281" y2="507.0" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<rect x="455" y="180" width="200" height="386" fill="#d3d8de" stroke="#8a96a6" stroke-width="2"/>
+<line x1="469" y1="240" x2="641" y2="240" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="469" y1="320" x2="641" y2="320" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="469" y1="400" x2="641" y2="400" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="469" y1="480" x2="641" y2="480" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="505" y1="194" x2="505" y2="552" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="605" y1="194" x2="605" y2="552" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="195" y="630" text-anchor="middle" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">工場で作った板</text>
+<text x="555" y="630" text-anchor="middle" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">現場で流し固める</text>
+<text x="195" y="682" text-anchor="middle" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">気泡が多く軽い</text>
+<text x="555" y="682" text-anchor="middle" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">重く硬い</text>
+<text x="195" y="734" text-anchor="middle" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">継ぎ目に目地</text>
+<text x="555" y="734" text-anchor="middle" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">継ぎ目が少ない</text>
+<line x1="375" y1="85" x2="375" y2="770" stroke="#c9d1db" stroke-width="2"/>
+<rect x="40" y="800" width="670" height="130" rx="12" fill="#f2f5f9" stroke="#12325b" stroke-width="2"/>
+<text x="70" y="845" text-anchor="start" font-size="30" font-weight="bold" fill="#12325b" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">凡例</text>
+<rect x="170" y="822" width="44" height="22" fill="#f7931e"/>
+<text x="226" y="845" text-anchor="start" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">目地（シーリング）</text>
+<circle cx="192" cy="890" r="11" fill="#fff" stroke="#8a96a6" stroke-width="2"/>
+<text x="226" y="901" text-anchor="start" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">気泡</text>
+<line x1="330" y1="890" x2="400" y2="890" stroke="#12325b" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="412" y="901" text-anchor="start" font-size="30" font-weight="bold" fill="#222" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">鉄筋</text>
+</svg>
