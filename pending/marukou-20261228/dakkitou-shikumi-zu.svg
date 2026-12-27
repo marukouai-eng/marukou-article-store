@@ -4,16 +4,25 @@
 <!-- cap -->
 <polygon points="300,200 375,150 450,200" fill="#14213d"/>
 <rect x="300" y="196" width="150" height="14" fill="#14213d"/>
-<!-- tube -->
-<rect x="350" y="230" width="50" height="232" fill="#d7dbe3" stroke="#14213d" stroke-width="4"/>
-<rect x="358" y="210" width="10" height="24" fill="#14213d"/>
-<rect x="382" y="210" width="10" height="24" fill="#14213d"/>
-<!-- flange -->
-<rect x="285" y="458" width="180" height="16" fill="#14213d"/>
+<!-- cap supports -->
+<rect x="347" y="208" width="6" height="26" fill="#14213d"/>
+<rect x="397" y="208" width="6" height="26" fill="#14213d"/>
 <!-- layers -->
-<rect x="30" y="474" width="690" height="56" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
-<rect x="30" y="530" width="690" height="80" fill="#e6ecf5" stroke="#14213d" stroke-width="3"/>
+<rect x="30" y="530" width="690" height="80" fill="#e6ecf5"/>
 <rect x="30" y="610" width="690" height="110" fill="#b9bec9" stroke="#14213d" stroke-width="3"/>
+<!-- waterproof layer: covers the flange and turns up at the tube -->
+<path d="M30 474 H292 Q336 470 338 424 H350 V530 H30 Z" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<path d="M720 474 H458 Q414 470 412 424 H400 V530 H720 Z" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<path d="M30 530 V610 M720 530 V610" stroke="#14213d" stroke-width="3" fill="none"/>
+<!-- tube (open at the bottom to the vent layer) -->
+<rect x="350" y="232" width="50" height="299" fill="#e6ecf5"/>
+<rect x="346" y="230" width="7" height="301" fill="#14213d"/>
+<rect x="397" y="230" width="7" height="301" fill="#14213d"/>
+<!-- flange under the waterproof layer -->
+<rect x="292" y="512" width="58" height="17" fill="#8a93a6" stroke="#14213d" stroke-width="3"/>
+<rect x="400" y="512" width="58" height="17" fill="#8a93a6" stroke="#14213d" stroke-width="3"/>
+<!-- leader for 6 -->
+<line x1="448" y1="412" x2="428" y2="488" stroke="#e60012" stroke-width="4"/>
 <!-- layer names -->
 <circle cx="70" cy="502" r="20" fill="#e60012"/><text x="70" y="513" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
 <text x="100" y="513" font-size="30" font-weight="bold" fill="#14213d">防水層</text>
@@ -24,23 +33,24 @@
 <!-- part names -->
 <circle cx="490" cy="178" r="20" fill="#e60012"/><text x="490" y="189" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
 <text x="520" y="189" font-size="30" font-weight="bold" fill="#14213d">笠（雨よけ）</text>
-<circle cx="450" cy="340" r="20" fill="#e60012"/><text x="450" y="351" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
-<text x="480" y="351" font-size="30" font-weight="bold" fill="#14213d">脱気筒</text>
-<circle cx="510" cy="434" r="20" fill="#e60012"/><text x="510" y="445" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
-<text x="540" y="445" font-size="30" font-weight="bold" fill="#14213d">根元</text>
+<circle cx="450" cy="300" r="20" fill="#e60012"/><text x="450" y="311" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="480" y="311" font-size="30" font-weight="bold" fill="#14213d">脱気筒</text>
+<circle cx="450" cy="400" r="20" fill="#e60012"/><text x="450" y="411" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="480" y="411" font-size="30" font-weight="bold" fill="#14213d">根元</text>
+<text x="480" y="452" font-size="30" fill="#14213d">防水層でおおう</text>
 <!-- vapor arrows (blue) -->
 <g stroke="#1d75a8" stroke-width="6" fill="none" stroke-linecap="round">
-<line x1="120" y1="595" x2="320" y2="595"/>
-<line x1="640" y1="595" x2="430" y2="595"/>
-<line x1="375" y1="450" x2="375" y2="250"/>
+<line x1="120" y1="585" x2="338" y2="585"/>
+<line x1="640" y1="585" x2="412" y2="585"/>
+<line x1="375" y1="585" x2="375" y2="250"/>
 <line x1="110" y1="705" x2="110" y2="625"/>
 <line x1="650" y1="705" x2="650" y2="625"/>
 <line x1="360" y1="222" x2="300" y2="236"/>
 <line x1="390" y1="222" x2="450" y2="236"/>
 </g>
 <g fill="#1d75a8">
-<polygon points="320,584 340,595 320,606"/>
-<polygon points="430,584 410,595 430,606"/>
+<polygon points="338,574 358,585 338,596"/>
+<polygon points="412,574 392,585 412,596"/>
 <polygon points="364,252 375,232 386,252"/>
 <polygon points="99,627 110,607 121,627"/>
 <polygon points="639,627 650,607 661,627"/>
