@@ -31,7 +31,7 @@
 <rect x="385" y="730" width="345" height="300" rx="12" fill="#eaf5fc" stroke="#0080c9" stroke-width="4"/>
 <text x="557" y="790" text-anchor="middle" font-size="32" font-weight="bold" fill="#0080c9">止まっている</text>
 <polygon points="537,815 577,815 557,845" fill="#0080c9"/>
-<text x="557" y="900" text-anchor="middle" font-size="30" fill="#1f3a5f">給水管の漏れは</text>
-<text x="557" y="945" text-anchor="middle" font-size="30" fill="#1f3a5f">少ない</text>
+<text x="557" y="900" text-anchor="middle" font-size="30" fill="#1f3a5f">わずかな漏れは</text>
+<text x="557" y="945" text-anchor="middle" font-size="30" fill="#1f3a5f">わからないことも</text>
 <text x="557" y="1010" text-anchor="middle" font-size="30" fill="#1f3a5f">排水管は別に確認</text>
 </svg>
