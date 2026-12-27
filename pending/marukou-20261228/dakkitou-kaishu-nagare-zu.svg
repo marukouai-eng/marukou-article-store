@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1080" width="750" height="1080" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1080" fill="#ffffff"/>
+<text x="375" y="48" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">防水改修の流れ</text>
+<text x="375" y="92" font-size="30" fill="#14213d" text-anchor="middle">（ウレタン防水・通気緩衝工法の例）</text>
+<rect x="40" y="120" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="95" cy="168" r="28" fill="#14213d"/><text x="95" y="179" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="145" y="179" font-size="32" font-weight="bold" fill="#14213d">屋上の状態を調べる</text>
+<line x1="375" y1="220" x2="375" y2="242" stroke="#14213d" stroke-width="6"/><polygon points="361,240 375,256 389,240" fill="#14213d"/>
+<rect x="40" y="260" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="95" cy="308" r="28" fill="#14213d"/><text x="95" y="319" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="145" y="319" font-size="32" font-weight="bold" fill="#14213d">洗浄し傷んだ所を撤去</text>
+<line x1="375" y1="360" x2="375" y2="382" stroke="#14213d" stroke-width="6"/><polygon points="361,380 375,396 389,380" fill="#14213d"/>
+<rect x="40" y="400" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="95" cy="448" r="28" fill="#14213d"/><text x="95" y="459" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="145" y="459" font-size="32" font-weight="bold" fill="#14213d">下地を整える</text>
+<line x1="375" y1="500" x2="375" y2="522" stroke="#14213d" stroke-width="6"/><polygon points="361,520 375,536 389,520" fill="#14213d"/>
+<rect x="40" y="540" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="95" cy="588" r="28" fill="#14213d"/><text x="95" y="599" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="145" y="599" font-size="32" font-weight="bold" fill="#14213d">通気緩衝シートを張る</text>
+<line x1="375" y1="640" x2="375" y2="662" stroke="#14213d" stroke-width="6"/><polygon points="361,660 375,676 389,660" fill="#14213d"/>
+<rect x="40" y="680" width="670" height="96" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
+<circle cx="95" cy="728" r="28" fill="#14213d"/><text x="95" y="739" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="145" y="739" font-size="32" font-weight="bold" fill="#14213d">脱気筒を取り付ける</text>
+<line x1="375" y1="780" x2="375" y2="802" stroke="#14213d" stroke-width="6"/><polygon points="361,800 375,816 389,800" fill="#14213d"/>
+<rect x="40" y="820" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+<circle cx="95" cy="868" r="28" fill="#14213d"/><text x="95" y="879" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="145" y="879" font-size="32" font-weight="bold" fill="#14213d">防水材・仕上げを塗る</text>
+<rect x="40" y="970" width="670" height="80" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<rect x="70" y="992" width="60" height="36" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<text x="150" y="1021" font-size="30" fill="#14213d">黄色＝脱気筒を取り付ける段</text>
+</svg>
