@@ -8,23 +8,24 @@
 <circle cx="68" cy="185" r="26" fill="#14213d"/><text x="68" y="196" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
 <text x="106" y="175" font-size="30" fill="#14213d" text-anchor="start">色あせ・</text>
 <text x="106" y="217" font-size="30" fill="#14213d" text-anchor="start">点サビ</text>
-<text x="570" y="196" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">塗り替え</text>
+<text x="570" y="175" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">点検で確かめて</text>
+<text x="570" y="217" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">塗り替え</text>
 <line x1="366" y1="185" x2="388" y2="185" stroke="#14213d" stroke-width="6"/><polygon points="386,172 404,185 386,198" fill="#14213d"/>
 <rect x="30" y="284" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <rect x="410" y="284" width="320" height="150" rx="12" fill="#ffd400" stroke="#14213d" stroke-width="4"/>
 <circle cx="68" cy="359" r="26" fill="#14213d"/><text x="68" y="370" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
 <text x="106" y="349" font-size="30" fill="#14213d" text-anchor="start">サビがふくれ</text>
 <text x="106" y="391" font-size="30" fill="#14213d" text-anchor="start">層ではがれる</text>
-<text x="570" y="349" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">サビを落とし</text>
-<text x="570" y="391" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">腐食部を補強</text>
+<text x="570" y="349" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">傷みを調査し</text>
+<text x="570" y="391" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">補強・交換を判断</text>
 <line x1="366" y1="359" x2="388" y2="359" stroke="#14213d" stroke-width="6"/><polygon points="386,346 404,359 386,372" fill="#14213d"/>
 <rect x="30" y="458" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <rect x="410" y="458" width="320" height="150" rx="12" fill="#ffd400" stroke="#e60012" stroke-width="8"/>
 <circle cx="68" cy="533" r="26" fill="#14213d"/><text x="68" y="544" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
 <text x="106" y="523" font-size="30" fill="#14213d" text-anchor="start">鉄板の穴・</text>
 <text x="106" y="565" font-size="30" fill="#14213d" text-anchor="start">はがれ・落下</text>
-<text x="570" y="523" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">下を通行止め</text>
-<text x="570" y="565" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">補強・交換</text>
+<text x="570" y="523" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">上も下も通行止め</text>
+<text x="570" y="565" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">点検し補強・交換</text>
 <line x1="366" y1="533" x2="388" y2="533" stroke="#14213d" stroke-width="6"/><polygon points="386,520 404,533 386,546" fill="#14213d"/>
 <rect x="30" y="632" width="330" height="150" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <rect x="410" y="632" width="320" height="150" rx="12" fill="#ffd400" stroke="#e60012" stroke-width="8"/>

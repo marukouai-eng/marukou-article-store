@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 930" width="750" height="930" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
-<rect x="0" y="0" width="750" height="930" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 990" width="750" height="990" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="990" fill="#ffffff"/>
 <text x="375" y="58" font-size="38" font-weight="bold" fill="#12325b" text-anchor="middle">ドアの素材と塗る前の準備</text>
 <g font-size="31">
 <text x="40" y="118" fill="#555" font-size="30">素材</text><text x="270" y="118" fill="#555" font-size="30">見分け方 ／ 塗る前の準備</text>
@@ -7,22 +7,23 @@
 <rect x="30" y="140" width="210" height="160" rx="10" fill="#12325b"/>
 <text x="135" y="210" fill="#fff" text-anchor="middle" font-weight="bold">1 鉄</text><text x="135" y="252" fill="#fff" text-anchor="middle" font-size="30">（スチール）</text>
 <rect x="250" y="140" width="470" height="160" rx="10" fill="#f2f5f9" stroke="#12325b" stroke-width="2"/>
-<text x="275" y="205" fill="#12325b">磁石がつく</text><text x="275" y="262" fill="#c45f00" font-weight="bold">サビ止めを塗る</text>
+<text x="275" y="205" fill="#12325b">磁石がつく（目安）</text><text x="275" y="262" fill="#c45f00" font-weight="bold">サビ止めを塗る</text>
 <!-- row2 -->
 <rect x="30" y="325" width="210" height="160" rx="10" fill="#12325b"/>
 <text x="135" y="415" fill="#fff" text-anchor="middle" font-weight="bold">2 アルミ</text>
 <rect x="250" y="325" width="470" height="160" rx="10" fill="#f2f5f9" stroke="#12325b" stroke-width="2"/>
-<text x="275" y="390" fill="#12325b">磁石がつかない</text><text x="275" y="447" fill="#c45f00" font-weight="bold">密着用の下塗り</text>
+<text x="275" y="390" fill="#12325b">磁石がつかない（目安）</text><text x="275" y="447" fill="#c45f00" font-weight="bold">密着用の下塗り</text>
 <!-- row3 -->
 <rect x="30" y="510" width="210" height="160" rx="10" fill="#12325b"/>
 <text x="135" y="600" fill="#fff" text-anchor="middle" font-weight="bold">3 木</text>
 <rect x="250" y="510" width="470" height="160" rx="10" fill="#f2f5f9" stroke="#12325b" stroke-width="2"/>
-<text x="275" y="575" fill="#12325b">木目・木の手ざわり</text><text x="275" y="632" fill="#c45f00" font-weight="bold">木部用の塗料</text>
+<text x="275" y="575" fill="#12325b">木目だけでは決められない</text><text x="275" y="632" fill="#c45f00" font-weight="bold">木部用の塗料</text>
 <!-- row4 -->
 <rect x="30" y="695" width="210" height="160" rx="10" fill="#12325b"/>
 <text x="135" y="765" fill="#fff" text-anchor="middle" font-weight="bold">4 化粧</text><text x="135" y="807" fill="#fff" text-anchor="middle" font-weight="bold">シート</text>
 <rect x="250" y="695" width="470" height="160" rx="10" fill="#f2f5f9" stroke="#12325b" stroke-width="2"/>
-<text x="275" y="760" fill="#12325b">端がめくれる</text><text x="275" y="817" fill="#c45f00" font-weight="bold">貼り替えも検討</text>
+<text x="275" y="760" fill="#12325b">端がめくれることがある</text><text x="275" y="817" fill="#c45f00" font-weight="bold">貼り替えも検討</text>
 </g>
 <text x="375" y="905" font-size="30" fill="#555" text-anchor="middle">橙色の文字＝塗る前の準備</text>
+<text x="375" y="955" font-size="30" font-weight="bold" fill="#12325b" text-anchor="middle">見分け方は目安。メーカー・品番で確認</text>
 </svg>

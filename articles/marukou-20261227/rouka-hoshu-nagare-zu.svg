@@ -3,7 +3,7 @@
 <text x="375" y="46" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">補修工事の流れ</text>
 <rect x="40" y="76" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="90" cy="124.0" r="28" fill="#14213d"/><text x="90" y="135.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
-<text x="140" y="135.0" font-size="32" font-weight="bold" fill="#14213d" text-anchor="start">下から見て写真を撮る</text>
+<text x="140" y="135.0" font-size="32" font-weight="bold" fill="#14213d" text-anchor="start">状態を調べて写真を撮る</text>
 <polygon points="355,178 395,178 375,204" fill="#14213d"/>
 <rect x="40" y="208" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="90" cy="256.0" r="28" fill="#14213d"/><text x="90" y="267.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
@@ -19,7 +19,7 @@
 <polygon points="355,574 395,574 375,600" fill="#14213d"/>
 <rect x="40" y="604" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="90" cy="652.0" r="28" fill="#14213d"/><text x="90" y="663.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
-<text x="140" y="663.0" font-size="32" font-weight="bold" fill="#14213d" text-anchor="start">腐食部を溶接で補強</text>
+<text x="140" y="663.0" font-size="32" font-weight="bold" fill="#14213d" text-anchor="start">必要な補強・交換を行う</text>
 <polygon points="355,706 395,706 375,732" fill="#14213d"/>
 <rect x="40" y="736" width="670" height="96" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
 <circle cx="90" cy="784.0" r="28" fill="#14213d"/><text x="90" y="795.0" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
