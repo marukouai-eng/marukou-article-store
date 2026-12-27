@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1010" width="750" height="1010" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1010" fill="#ffffff"/>
+<text x="375" y="58" font-size="38" font-weight="bold" fill="#12325b" text-anchor="middle">玄関ドアの塗装の流れ</text>
+<text x="375" y="104" font-size="30" fill="#555" text-anchor="middle">1から順に進めます</text>
+<g font-size="34">
+<g><rect x="90" y="130" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="180" r="32" fill="#f7931e"/><text x="150" y="192" fill="#fff" text-anchor="middle" font-weight="bold">1</text><text x="205" y="192" fill="#fff">素材と傷みを確認</text></g>
+<polygon points="360,240 390,240 375,262" fill="#9aa8b8"/>
+<g><rect x="90" y="272" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="322" r="32" fill="#f7931e"/><text x="150" y="334" fill="#fff" text-anchor="middle" font-weight="bold">2</text><text x="205" y="334" fill="#fff">取っ手・まわりの養生</text></g>
+<polygon points="360,382 390,382 375,404" fill="#9aa8b8"/>
+<g><rect x="90" y="414" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="464" r="32" fill="#f7931e"/><text x="150" y="476" fill="#fff" text-anchor="middle" font-weight="bold">3</text><text x="205" y="476" fill="#fff">古い塗膜・サビを落とす</text></g>
+<polygon points="360,524 390,524 375,546" fill="#9aa8b8"/>
+<g><rect x="90" y="556" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="606" r="32" fill="#f7931e"/><text x="150" y="618" fill="#fff" text-anchor="middle" font-weight="bold">4</text><text x="205" y="618" fill="#fff">素材に合う下塗り</text></g>
+<polygon points="360,666 390,666 375,688" fill="#9aa8b8"/>
+<g><rect x="90" y="698" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="748" r="32" fill="#f7931e"/><text x="150" y="760" fill="#fff" text-anchor="middle" font-weight="bold">5</text><text x="205" y="760" fill="#fff">上塗り（2回）</text></g>
+<polygon points="360,808 390,808 375,830" fill="#9aa8b8"/>
+<g><rect x="90" y="840" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="890" r="32" fill="#f7931e"/><text x="150" y="902" fill="#fff" text-anchor="middle" font-weight="bold">6</text><text x="205" y="902" fill="#fff">乾かして仕上がり確認</text></g>
+</g>
+</svg>
