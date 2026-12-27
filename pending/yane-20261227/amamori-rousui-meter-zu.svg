@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1060" width="750" height="1060" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1060" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">水道メーターで確かめる</text>
+<!-- step 1 -->
+<rect x="20" y="90" width="710" height="70" rx="10" fill="#1f3a5f"/>
+<text x="375" y="137" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">1 家の蛇口をすべて閉める</text>
+<polygon points="355,172 395,172 375,200" fill="#1f3a5f"/>
+<!-- step 2 -->
+<rect x="20" y="210" width="710" height="70" rx="10" fill="#1f3a5f"/>
+<text x="375" y="257" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">2 メーターのふたを開ける</text>
+<polygon points="355,292 395,292 375,320" fill="#1f3a5f"/>
+<!-- step 3 -->
+<rect x="20" y="330" width="710" height="70" rx="10" fill="#1f3a5f"/>
+<text x="375" y="377" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">3 パイロットを見る</text>
+<!-- meter -->
+<circle cx="300" cy="560" r="130" fill="#e7f1f8" stroke="#1f3a5f" stroke-width="5"/>
+<rect x="210" y="480" width="180" height="56" rx="6" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+<text x="300" y="520" text-anchor="middle" font-size="32" font-weight="bold" fill="#1f3a5f">0123</text>
+<circle cx="300" cy="620" r="30" fill="#c0c7d0" stroke="#1f3a5f" stroke-width="3"/>
+<polygon points="300,596 307,613 324,620 307,627 300,644 293,627 276,620 293,613" fill="#1f3a5f"/>
+<line x1="332" y1="620" x2="470" y2="620" stroke="#1f3a5f" stroke-width="3"/>
+<text x="478" y="631" font-size="30" font-weight="bold" fill="#1f3a5f">パイロット</text>
+<text x="478" y="525" font-size="30" fill="#1f3a5f">メーター</text>
+<line x1="430" y1="515" x2="470" y2="515" stroke="#1f3a5f" stroke-width="3"/>
+<!-- results -->
+<rect x="20" y="730" width="345" height="300" rx="12" fill="#fff1e6" stroke="#ff6a00" stroke-width="4"/>
+<text x="192" y="790" text-anchor="middle" font-size="32" font-weight="bold" fill="#ff6a00">回っている</text>
+<polygon points="172,815 212,815 192,845" fill="#ff6a00"/>
+<text x="192" y="900" text-anchor="middle" font-size="30" fill="#1f3a5f">給水管などの</text>
+<text x="192" y="945" text-anchor="middle" font-size="30" fill="#1f3a5f">漏水の疑い</text>
+<rect x="385" y="730" width="345" height="300" rx="12" fill="#eaf5fc" stroke="#0080c9" stroke-width="4"/>
+<text x="557" y="790" text-anchor="middle" font-size="32" font-weight="bold" fill="#0080c9">止まっている</text>
+<polygon points="537,815 577,815 557,845" fill="#0080c9"/>
+<text x="557" y="900" text-anchor="middle" font-size="30" fill="#1f3a5f">給水管の漏れは</text>
+<text x="557" y="945" text-anchor="middle" font-size="30" fill="#1f3a5f">少ない</text>
+<text x="557" y="1010" text-anchor="middle" font-size="30" fill="#1f3a5f">排水管は別に確認</text>
+</svg>
