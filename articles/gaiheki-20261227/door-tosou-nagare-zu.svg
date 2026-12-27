@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1187" width="750" height="1187" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1187" fill="#ffffff"/>
+<text x="375" y="58" font-size="38" fill="#12325b" text-anchor="middle" font-weight="bold">玄関ドアの塗装の流れ</text>
+<text x="375" y="104" font-size="30" fill="#555" text-anchor="middle">下塗りと上塗りで仕上げる場合の例</text>
+<rect x="90" y="130" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="180" r="32" fill="#f7931e"/>
+<text x="150" y="192" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="205" y="192" font-size="34" fill="#fff" >素材と傷みを確認</text>
+<polygon points="360,240 390,240 375,262" fill="#9aa8b8"/>
+<rect x="90" y="272" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="322" r="32" fill="#f7931e"/>
+<text x="150" y="334" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="205" y="334" font-size="34" fill="#fff" >取っ手・まわりの養生</text>
+<polygon points="360,382 390,382 375,404" fill="#9aa8b8"/>
+<rect x="90" y="414" width="570" height="150" rx="12" fill="#12325b"/><circle cx="150" cy="489" r="32" fill="#f7931e"/>
+<text x="150" y="501" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="205" y="476" font-size="34" fill="#fff" >古い塗膜・サビを落とす</text>
+<text x="205" y="530" font-size="30" fill="#ffe08a" >油分や粉も取り、乾かす</text>
+<polygon points="360,574 390,574 375,596" fill="#9aa8b8"/>
+<rect x="90" y="606" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="656" r="32" fill="#f7931e"/>
+<text x="150" y="668" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="205" y="668" font-size="34" fill="#fff" >素材に合う下塗り</text>
+<rect x="150" y="716" width="450" height="52" rx="26" fill="#fff3e0" stroke="#f7931e" stroke-width="3"/>
+<text x="375" y="753" font-size="30" fill="#c45f00" text-anchor="middle" font-weight="bold">指定の乾燥時間をおく</text>
+<polygon points="360,778 390,778 375,800" fill="#9aa8b8"/>
+<rect x="90" y="810" width="570" height="150" rx="12" fill="#12325b"/><circle cx="150" cy="885" r="32" fill="#f7931e"/>
+<text x="150" y="897" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<text x="205" y="872" font-size="34" fill="#fff" >上塗り（2回）</text>
+<text x="205" y="926" font-size="30" fill="#ffe08a" >1回目と2回目の間も乾かす</text>
+<polygon points="360,970 390,970 375,992" fill="#9aa8b8"/>
+<rect x="90" y="1002" width="570" height="100" rx="12" fill="#12325b"/><circle cx="150" cy="1052" r="32" fill="#f7931e"/>
+<text x="150" y="1064" font-size="34" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<text x="205" y="1064" font-size="34" fill="#fff" >乾かして仕上がり確認</text>
+<text x="375" y="1152" font-size="30" fill="#333" text-anchor="middle">乾燥時間は、使う塗料の指定を守ります</text>
+</svg>
