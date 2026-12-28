@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1170" width="750" height="1170" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect width="750" height="1170" fill="#ffffff"/>
+<text x="375" y="60" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d">シャッター塗装の流れ（例）</text>
+<rect x="60" y="95" width="630" height="86" rx="12" fill="#eef1f6" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="138" r="29" fill="#14213d"/><text x="116" y="150" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">1</text>
+<text x="164" y="149" font-size="32" fill="#14213d">開け閉めと傷みを調べる</text>
+<polygon points="361,187 389,187 375,209" fill="#14213d"/>
+<rect x="60" y="215" width="630" height="86" rx="12" fill="#eef1f6" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="258" r="29" fill="#14213d"/><text x="116" y="270" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">2</text>
+<text x="164" y="269" font-size="32" fill="#14213d">工事の日を決める</text>
+<polygon points="361,307 389,307 375,329" fill="#14213d"/>
+<rect x="60" y="335" width="630" height="86" rx="12" fill="#fff6c2" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="378" r="29" fill="#14213d"/><text x="116" y="390" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">3</text>
+<text x="164" y="389" font-size="32" fill="#14213d">洗浄・シート文字をはがす</text>
+<polygon points="361,427 389,427 375,449" fill="#14213d"/>
+<rect x="60" y="455" width="630" height="86" rx="12" fill="#fff6c2" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="498" r="29" fill="#14213d"/><text x="116" y="510" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">4</text>
+<text x="164" y="509" font-size="32" fill="#14213d">ケレン（サビを落とす）</text>
+<polygon points="361,547 389,547 375,569" fill="#14213d"/>
+<rect x="60" y="575" width="630" height="86" rx="12" fill="#fff6c2" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="618" r="29" fill="#14213d"/><text x="116" y="630" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">5</text>
+<text x="164" y="629" font-size="32" fill="#14213d">サビ止めを塗る</text>
+<polygon points="361,667 389,667 375,689" fill="#14213d"/>
+<rect x="60" y="695" width="630" height="86" rx="12" fill="#fff6c2" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="738" r="29" fill="#14213d"/><text x="116" y="750" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">6</text>
+<text x="164" y="749" font-size="32" fill="#14213d">上塗りを塗る</text>
+<polygon points="361,787 389,787 375,809" fill="#14213d"/>
+<rect x="60" y="815" width="630" height="86" rx="12" fill="#fff6c2" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="858" r="29" fill="#14213d"/><text x="116" y="870" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">7</text>
+<text x="164" y="869" font-size="32" fill="#14213d">塗料を乾かす</text>
+<polygon points="361,907 389,907 375,929" fill="#14213d"/>
+<rect x="60" y="935" width="630" height="86" rx="12" fill="#eef1f6" stroke="#14213d" stroke-width="3"/>
+<circle cx="116" cy="978" r="29" fill="#14213d"/><text x="116" y="990" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">8</text>
+<text x="164" y="989" font-size="32" fill="#14213d">開け閉めを確かめる</text>
+<rect x="60" y="1065" width="52" height="38" rx="6" fill="#fff6c2" stroke="#14213d" stroke-width="3"/>
+<text x="126" y="1095" font-size="30" fill="#14213d">黄色の段＝開け閉めできない間</text>
+<polygon points="70,1127 102,1127 86,1151" fill="#14213d"/>
+<text x="126" y="1151" font-size="30" fill="#14213d">＝次の段へ進む</text>
+</svg>
