@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 760" width="750" height="760">
+<rect width="750" height="760" fill="#ffffff"/>
+<text x="375" y="54" font-size="36" font-weight="bold" fill="#12325b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塩ビ鋼板のつくり（断面）</text>
+<rect x="30" y="90" width="690" height="56" rx="10" fill="#12325b"/>
+<text x="375" y="129" font-size="32" font-weight="bold" fill="#fff" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塩ビ鋼板</text>
+<rect x="50" y="180" width="280" height="70" fill="#fde3c2" stroke="#f7931e" stroke-width="4"/>
+<rect x="50" y="250" width="280" height="44" fill="#8a96a6"/>
+<rect x="50" y="294" width="280" height="14" fill="#d5dbe3"/>
+<line x1="330" y1="215" x2="400" y2="215" stroke="#555" stroke-width="2"/>
+<circle cx="428" cy="215" r="22" fill="#12325b"/><text x="428" y="226" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">1</text>
+<text x="462" y="226" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塩ビの膜（厚い）</text>
+<line x1="330" y1="272" x2="400" y2="282" stroke="#555" stroke-width="2"/>
+<circle cx="428" cy="282" r="22" fill="#12325b"/><text x="428" y="293" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">2</text>
+<text x="462" y="293" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">鋼板</text>
+<line x1="330" y1="301" x2="400" y2="345" stroke="#555" stroke-width="2"/>
+<circle cx="428" cy="345" r="22" fill="#12325b"/><text x="428" y="356" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">3</text>
+<text x="462" y="356" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">裏面の塗装</text>
+<rect x="30" y="410" width="690" height="56" rx="10" fill="#e9edf2"/>
+<text x="375" y="449" font-size="32" font-weight="bold" fill="#12325b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">くらべる：ふつうの塗装鋼板</text>
+<rect x="50" y="510" width="280" height="14" fill="#9fc3e6" stroke="#12325b" stroke-width="2"/>
+<rect x="50" y="524" width="280" height="44" fill="#8a96a6"/>
+<rect x="50" y="568" width="280" height="14" fill="#d5dbe3"/>
+<line x1="330" y1="517" x2="400" y2="505" stroke="#555" stroke-width="2"/>
+<text x="420" y="516" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塗膜（うすい）</text>
+<line x1="330" y1="546" x2="400" y2="562" stroke="#555" stroke-width="2"/>
+<text x="420" y="573" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">鋼板</text>
+<rect x="30" y="625" width="690" height="110" rx="10" fill="#fff8f0" stroke="#f7931e" stroke-width="2"/>
+<rect x="56" y="650" width="40" height="26" fill="#fde3c2" stroke="#f7931e" stroke-width="3"/>
+<text x="112" y="673" font-size="30" font-weight="normal" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">＝塩ビの膜</text>
+<text x="56" y="716" font-size="30" font-weight="normal" fill="#555" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">厚さは見やすく大きく描いています</text>
+</svg>

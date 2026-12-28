@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 860" width="750" height="860">
+<rect width="750" height="860" fill="#ffffff"/>
+<text x="375" y="54" font-size="36" font-weight="bold" fill="#12325b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">下塗りで変わる仕上がり</text>
+<rect x="45" y="85" width="300" height="60" rx="10" fill="#7a7a7a"/>
+<text x="195" y="126" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">合わない下塗り</text>
+<rect x="45" y="175" width="300" height="70" fill="#cfe0f1" stroke="#8a96a6" stroke-width="2"/>
+<text x="57" y="221.0" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">上塗り</text>
+<rect x="45" y="245" width="300" height="60" fill="#ffffff" stroke="#8a96a6" stroke-width="2"/>
+<text x="57" y="286.0" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">下塗り</text>
+<rect x="45" y="305" width="300" height="70" fill="#fde3c2" stroke="#f7931e" stroke-width="3"/>
+<text x="57" y="351.0" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塩ビの膜</text>
+<rect x="45" y="375" width="300" height="50" fill="#8a96a6" stroke="#8a96a6" stroke-width="2"/>
+<text x="57" y="411.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">鋼板</text>
+<line x1="245" y1="363" x2="245" y2="203" stroke="#f7931e" stroke-width="6"/>
+<polygon points="233,205 257,205 245,189" fill="#f7931e"/>
+<line x1="300" y1="363" x2="300" y2="203" stroke="#f7931e" stroke-width="6"/>
+<polygon points="288,205 312,205 300,189" fill="#f7931e"/>
+<rect x="45" y="455" width="300" height="150" rx="10" fill="#f4f4f4" stroke="#7a7a7a" stroke-width="3"/>
+<text x="195" y="513" font-size="44" font-weight="bold" fill="#c0392b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">×</text>
+<text x="195" y="555" font-size="30" font-weight="bold" fill="#c0392b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">べたつき</text>
+<text x="195" y="591" font-size="30" font-weight="bold" fill="#c0392b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">はがれ</text>
+<rect x="405" y="85" width="300" height="60" rx="10" fill="#12325b"/>
+<text x="555" y="126" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">対応した下塗り</text>
+<rect x="405" y="175" width="300" height="70" fill="#cfe0f1" stroke="#8a96a6" stroke-width="2"/>
+<text x="417" y="221.0" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">上塗り</text>
+<rect x="405" y="245" width="300" height="60" fill="#b8c9dc" stroke="#8a96a6" stroke-width="2"/>
+<text x="417" y="286.0" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">下塗り</text>
+<rect x="405" y="305" width="300" height="70" fill="#fde3c2" stroke="#f7931e" stroke-width="3"/>
+<text x="417" y="351.0" font-size="30" font-weight="bold" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">塩ビの膜</text>
+<rect x="405" y="375" width="300" height="50" fill="#8a96a6" stroke="#8a96a6" stroke-width="2"/>
+<text x="417" y="411.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">鋼板</text>
+<line x1="605" y1="363" x2="605" y2="281" stroke="#f7931e" stroke-width="6"/>
+<polygon points="593,283 617,283 605,267" fill="#f7931e"/>
+<line x1="660" y1="363" x2="660" y2="281" stroke="#f7931e" stroke-width="6"/>
+<polygon points="648,283 672,283 660,267" fill="#f7931e"/>
+<line x1="585" y1="251" x2="685" y2="251" stroke="#12325b" stroke-width="8"/>
+<rect x="405" y="455" width="300" height="150" rx="10" fill="#eef4fa" stroke="#12325b" stroke-width="3"/>
+<text x="555" y="513" font-size="44" font-weight="bold" fill="#12325b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">○</text>
+<text x="555" y="567" font-size="32" font-weight="bold" fill="#12325b" text-anchor="middle" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">密着しやすい</text>
+<rect x="30" y="680" width="690" height="150" rx="10" fill="#fff8f0" stroke="#f7931e" stroke-width="2"/>
+<line x1="60" y1="728" x2="110" y2="728" stroke="#f7931e" stroke-width="6"/>
+<polygon points="110,716 110,740 130,728" fill="#f7931e"/>
+<text x="146" y="739" font-size="30" font-weight="normal" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">＝可塑剤が移る向き</text>
+<line x1="60" y1="788" x2="130" y2="788" stroke="#12325b" stroke-width="8"/>
+<text x="146" y="799" font-size="30" font-weight="normal" fill="#222" text-anchor="start" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">＝下塗りが移りを抑える</text>
+</svg>
