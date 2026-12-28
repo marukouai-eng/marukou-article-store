@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 860" width="750" height="860" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="860" fill="#ffffff"/>
+<text x="375" y="50" font-size="34" font-weight="bold" fill="#14213d" text-anchor="middle">脱気筒のしくみ（屋上の断面）</text>
+<!-- cap -->
+<polygon points="300,200 375,150 450,200" fill="#14213d"/>
+<rect x="300" y="196" width="150" height="14" fill="#14213d"/>
+<!-- cap supports -->
+
+<!-- layers -->
+<rect x="30" y="530" width="690" height="80" fill="#e6ecf5"/>
+<rect x="30" y="610" width="690" height="110" fill="#b9bec9" stroke="#14213d" stroke-width="3"/>
+<!-- waterproof layer: covers the flange and turns up at the tube -->
+<path d="M30 474 H292 Q336 470 338 424 H350 V530 H30 Z" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<path d="M720 474 H458 Q414 470 412 424 H400 V530 H720 Z" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<path d="M30 530 V610 M720 530 V610" stroke="#14213d" stroke-width="3" fill="none"/>
+<!-- tube (open at the bottom to the vent layer) -->
+<rect x="350" y="266" width="50" height="265" fill="#e6ecf5"/>
+<path d="M349 210 V266 M401 210 V266" fill="none" stroke="#8a93a6" stroke-width="4" stroke-dasharray="6 8"/>
+<rect x="346" y="266" width="7" height="265" fill="#14213d"/>
+<rect x="397" y="266" width="7" height="265" fill="#14213d"/>
+<text x="265" y="258" font-size="30" font-weight="bold" fill="#1d75a8" text-anchor="end">湿気の出口</text>
+<!-- flange under the waterproof layer -->
+<rect x="292" y="512" width="58" height="17" fill="#8a93a6" stroke="#14213d" stroke-width="3"/>
+<rect x="400" y="512" width="58" height="17" fill="#8a93a6" stroke="#14213d" stroke-width="3"/>
+<!-- leader for 6 -->
+<line x1="448" y1="412" x2="428" y2="488" stroke="#e60012" stroke-width="4"/>
+<!-- layer names -->
+<circle cx="70" cy="502" r="20" fill="#e60012"/><text x="70" y="513" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="100" y="513" font-size="30" font-weight="bold" fill="#14213d">防水層</text>
+<circle cx="70" cy="555" r="20" fill="#e60012"/><text x="70" y="566" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="100" y="566" font-size="30" font-weight="bold" fill="#14213d">通気層</text>
+<circle cx="230" cy="655" r="20" fill="#e60012"/><text x="230" y="666" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="260" y="666" font-size="30" font-weight="bold" fill="#14213d">下地（コンクリート）</text>
+<!-- part names -->
+<circle cx="490" cy="178" r="20" fill="#e60012"/><text x="490" y="189" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="520" y="189" font-size="30" font-weight="bold" fill="#14213d">笠（雨よけ）</text>
+<circle cx="450" cy="300" r="20" fill="#e60012"/><text x="450" y="311" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="480" y="311" font-size="30" font-weight="bold" fill="#14213d">脱気筒</text>
+<circle cx="450" cy="400" r="20" fill="#e60012"/><text x="450" y="411" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="480" y="411" font-size="30" font-weight="bold" fill="#14213d">根元</text>
+<text x="480" y="452" font-size="30" fill="#14213d">防水層でおおう</text>
+<!-- vapor arrows (blue) -->
+<g stroke="#1d75a8" stroke-width="6" fill="none" stroke-linecap="round">
+<line x1="120" y1="585" x2="338" y2="585"/>
+<line x1="640" y1="585" x2="412" y2="585"/>
+<line x1="375" y1="585" x2="375" y2="262"/>
+<line x1="110" y1="705" x2="110" y2="625"/>
+<line x1="650" y1="705" x2="650" y2="625"/>
+<line x1="364" y1="236" x2="298" y2="246"/>
+<line x1="386" y1="236" x2="452" y2="246"/>
+</g>
+<g fill="#1d75a8">
+<polygon points="338,574 358,585 338,596"/>
+<polygon points="412,574 392,585 412,596"/>
+<polygon points="365,262 375,242 385,262"/>
+<polygon points="99,627 110,607 121,627"/>
+<polygon points="639,627 650,607 661,627"/>
+<polygon points="298,235 278,249 301,257"/>
+<polygon points="452,235 472,249 449,257"/>
+</g>
+<!-- legend -->
+<rect x="30" y="760" width="690" height="74" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<line x1="60" y1="797" x2="140" y2="797" stroke="#1d75a8" stroke-width="6" stroke-linecap="round"/>
+<polygon points="140,786 160,797 140,808" fill="#1d75a8"/>
+<text x="180" y="808" font-size="30" fill="#14213d">青い矢印＝湿気（水蒸気）の通り道</text>
+</svg>
