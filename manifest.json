@@ -295,6 +295,11 @@
       "id": "kouatsu-20261229",
       "site": "kouatsu",
       "json": "articles/kouatsu-20261229/article.json"
+    },
+    {
+      "id": "marukou-20261229",
+      "site": "marukou",
+      "json": "articles/marukou-20261229/article.json"
     }
   ]
 }

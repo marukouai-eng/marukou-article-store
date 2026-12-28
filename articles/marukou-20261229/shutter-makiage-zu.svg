@@ -34,6 +34,6 @@
 <text x="126" y="1024" text-anchor="start" font-size="30" fill="#14213d">重なった羽根（こすれる所）</text>
 <circle cx="86" cy="1071" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="86" y="1082" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">C</text>
 <text x="126" y="1082" text-anchor="start" font-size="30" fill="#14213d">羽根の出入り口</text>
-<rect x="60" y="1124" width="52" height="14" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+<path d="M60 1124 H88 V1115 L112 1131 L88 1147 V1138 H60 Z" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
 <text x="126" y="1141" text-anchor="start" font-size="30" fill="#14213d">黄色の矢印＝巻き上げる向き</text>
 </svg>
