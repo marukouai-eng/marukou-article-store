@@ -23,7 +23,7 @@
 </g>
 <g transform="translate(20,420)">
 <rect x="0" y="0" width="710" height="220" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
-<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">1 表面だけ</text>
+<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">1 天井板は傷んでいない</text>
 <rect x="24" y="78" width="300" height="44" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
 <rect x="44" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
 <rect x="124" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
@@ -31,7 +31,8 @@
 <rect x="284" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
 <rect x="24" y="156" width="300" height="26" fill="#e3e6ea" stroke="#8d96a0" stroke-width="2"/>
 <rect x="24" y="182" width="300" height="8" fill="#0080c9"/>
-<rect x="114" y="182" width="120" height="8" fill="#b07a3c"/>
+<rect x="114" y="182" width="120" height="8" fill="#e8d2b4"/>
+<rect x="124" y="170" width="100" height="12" fill="#e8d2b4"/>
 <polygon points="345,135 375,120 375,150" fill="#ff6a00" transform="rotate(180 360 135)"/>
 <rect x="390" y="89" width="300" height="92" rx="12" fill="#ff6a00"/>
 <text x="540" y="124" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">シミ止めして塗る</text>
@@ -39,7 +40,7 @@
 </g>
 <g transform="translate(20,660)">
 <rect x="0" y="0" width="710" height="220" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
-<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">2 天井板まで</text>
+<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">2 天井板まで傷んでいる</text>
 <rect x="24" y="78" width="300" height="44" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
 <rect x="44" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
 <rect x="124" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
@@ -55,7 +56,7 @@
 </g>
 <g transform="translate(20,900)">
 <rect x="0" y="0" width="710" height="220" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
-<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">3 下地・断熱材まで</text>
+<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">3 下地や断熱材まで傷んでいる</text>
 <rect x="24" y="78" width="300" height="44" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
 <rect x="44" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
 <rect x="124" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
@@ -72,8 +73,10 @@
 <text x="540" y="146" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">下地から直す</text>
 </g>
 <g transform="translate(0,1150)">
-<rect x="40" y="10" width="50" height="30" fill="#b07a3c"/>
-<text x="105" y="37" text-anchor="start" font-size="30" font-weight="normal" fill="#1f3a5f">シミ・濡れた所</text>
+<rect x="40" y="10" width="50" height="30" fill="#e8d2b4" stroke="#b07a3c" stroke-width="2"/>
+<text x="105" y="37" text-anchor="start" font-size="30" font-weight="normal" fill="#1f3a5f">シミの色だけ</text>
+<rect x="370" y="10" width="50" height="30" fill="#b07a3c"/>
+<text x="435" y="37" text-anchor="start" font-size="30" font-weight="normal" fill="#1f3a5f">傷んだ所</text>
 </g>
 
 </svg>

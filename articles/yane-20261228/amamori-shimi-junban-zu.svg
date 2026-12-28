@@ -9,20 +9,20 @@
 <rect x="40" y="265" width="670" height="110" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
 <circle cx="100" cy="320" r="34" fill="#0080c9"/>
 <text x="100" y="332" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">2</text>
-<text x="150" y="331" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">止まったか・乾いたか確かめる</text>
+<text x="150" y="331" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">雨漏りが止まったか確かめる</text>
 <polygon points="350,387 400,387 375,420" fill="#1f3a5f"/>
 <rect x="40" y="435" width="670" height="110" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
 <circle cx="100" cy="490" r="34" fill="#0080c9"/>
 <text x="100" y="502" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">3</text>
-<text x="150" y="501" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">傷んだ天井板・下地を直す</text>
+<text x="150" y="501" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">傷んだ所を外し、乾かして直す</text>
 <polygon points="350,557 400,557 375,590" fill="#1f3a5f"/>
 <rect x="40" y="605" width="670" height="110" rx="14" fill="#ffffff" stroke="#ff6a00" stroke-width="4"/>
 <circle cx="100" cy="660" r="34" fill="#ff6a00"/>
 <text x="100" y="672" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">4</text>
 <text x="150" y="671" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">シミ止め・張り替え</text>
 <rect x="40" y="755" width="670" height="170" rx="14" fill="#fdecec" stroke="#c0392b" stroke-width="4"/>
-<text x="375" y="810" text-anchor="middle" font-size="32" font-weight="bold" fill="#c0392b">先に4だけ行うと</text>
-<text x="375" y="860" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">また同じ所にシミが出る</text>
-<text x="375" y="903" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">天井の中で傷みが進む</text>
+<text x="375" y="810" text-anchor="middle" font-size="32" font-weight="bold" fill="#c0392b">雨漏りが続いたまま4だけ行うと</text>
+<text x="375" y="860" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">また同じ所にシミが出たり</text>
+<text x="375" y="903" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">天井の中で傷みが進むことがある</text>
 
 </svg>
