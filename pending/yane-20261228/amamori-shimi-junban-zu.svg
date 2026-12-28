@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 955" width="750" height="955" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="955" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">直す順番</text>
+<rect x="40" y="95" width="670" height="110" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
+<circle cx="100" cy="150" r="34" fill="#0080c9"/>
+<text x="100" y="162" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">1</text>
+<text x="150" y="161" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">雨の入り口を直す</text>
+<polygon points="350,217 400,217 375,250" fill="#1f3a5f"/>
+<rect x="40" y="265" width="670" height="110" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
+<circle cx="100" cy="320" r="34" fill="#0080c9"/>
+<text x="100" y="332" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">2</text>
+<text x="150" y="331" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">止まったか・乾いたか確かめる</text>
+<polygon points="350,387 400,387 375,420" fill="#1f3a5f"/>
+<rect x="40" y="435" width="670" height="110" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
+<circle cx="100" cy="490" r="34" fill="#0080c9"/>
+<text x="100" y="502" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">3</text>
+<text x="150" y="501" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">傷んだ天井板・下地を直す</text>
+<polygon points="350,557 400,557 375,590" fill="#1f3a5f"/>
+<rect x="40" y="605" width="670" height="110" rx="14" fill="#ffffff" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="100" cy="660" r="34" fill="#ff6a00"/>
+<text x="100" y="672" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">4</text>
+<text x="150" y="671" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">シミ止め・張り替え</text>
+<rect x="40" y="755" width="670" height="170" rx="14" fill="#fdecec" stroke="#c0392b" stroke-width="4"/>
+<text x="375" y="810" text-anchor="middle" font-size="32" font-weight="bold" fill="#c0392b">先に4だけ行うと</text>
+<text x="375" y="860" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">また同じ所にシミが出る</text>
+<text x="375" y="903" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">天井の中で傷みが進む</text>
+
+</svg>

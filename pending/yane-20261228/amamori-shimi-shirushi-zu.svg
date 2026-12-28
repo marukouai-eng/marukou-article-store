@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1110" width="750" height="1110" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1110" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">シミが広がるか確かめる</text>
+<g transform="translate(0,90)">
+<rect x="20" y="0" width="710" height="300" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
+<text x="375" y="52" text-anchor="middle" font-size="32" font-weight="bold" fill="#1f3a5f">1 シミの縁に印をつける</text>
+<rect x="135" y="80" width="480" height="190" fill="#ffffff" stroke="#9aa7b5" stroke-width="3"/>
+<text x="155" y="118" text-anchor="start" font-size="30" font-weight="normal" fill="#5b6b7c">天井</text>
+<ellipse cx="375" cy="180" rx="95" ry="55" fill="#e8d2b4" stroke="#b07a3c" stroke-width="5"/>
+<ellipse cx="375" cy="180" rx="112" ry="70" fill="none" stroke="#1f3a5f" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="560" y="250" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">日付</text>
+</g>
+<polygon points="350,402 400,402 375,432" fill="#1f3a5f"/>
+<g transform="translate(0,445)">
+<rect x="20" y="0" width="710" height="130" rx="12" fill="#eaf5fc" stroke="#0080c9" stroke-width="3"/>
+<text x="375" y="58" text-anchor="middle" font-size="32" font-weight="bold" fill="#1f3a5f">2 雨のあとに、もう一度見る</text>
+<text x="375" y="104" text-anchor="middle" font-size="30" font-weight="normal" fill="#1f3a5f">同じ位置から写真も撮る</text>
+</g>
+<polygon points="350,587 400,587 375,617" fill="#1f3a5f"/>
+<g transform="translate(20,630)">
+<rect x="0" y="0" width="345" height="400" rx="12" fill="#fff1e6" stroke="#ff6a00" stroke-width="4"/>
+<text x="172" y="52" text-anchor="middle" font-size="32" font-weight="bold" fill="#1f3a5f">3 広がった</text>
+<rect x="32" y="80" width="280" height="150" fill="#ffffff" stroke="#9aa7b5" stroke-width="3"/>
+<ellipse cx="172" cy="155" rx="122" ry="64" fill="#e8d2b4" stroke="#b07a3c" stroke-width="5"/>
+<ellipse cx="172" cy="155" rx="80" ry="48" fill="none" stroke="#1f3a5f" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="20" y="262" width="305" height="110" rx="14" fill="#ff6a00"/>
+<text x="172" y="306" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">今も漏れている</text>
+<text x="172" y="350" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">疑いがある</text>
+</g>
+<g transform="translate(385,630)">
+<rect x="0" y="0" width="345" height="400" rx="12" fill="#eaf5fc" stroke="#0080c9" stroke-width="4"/>
+<text x="172" y="52" text-anchor="middle" font-size="32" font-weight="bold" fill="#1f3a5f">3 変わらない</text>
+<rect x="32" y="80" width="280" height="150" fill="#ffffff" stroke="#9aa7b5" stroke-width="3"/>
+<ellipse cx="172" cy="155" rx="66" ry="36" fill="#e8d2b4" stroke="#b07a3c" stroke-width="5"/>
+<ellipse cx="172" cy="155" rx="80" ry="48" fill="none" stroke="#1f3a5f" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="20" y="262" width="305" height="110" rx="14" fill="#0080c9"/>
+<text x="172" y="306" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">一度では</text>
+<text x="172" y="350" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">判断しない</text>
+</g>
+<g transform="translate(0,1060)">
+<ellipse cx="70" cy="30" rx="30" ry="18" fill="#e8d2b4" stroke="#b07a3c" stroke-width="5"/>
+<text x="115" y="41" text-anchor="start" font-size="30" font-weight="normal" fill="#1f3a5f">シミ</text>
+<line x1="270" y1="30" x2="340" y2="30" stroke="#1f3a5f" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="355" y="41" text-anchor="start" font-size="30" font-weight="normal" fill="#1f3a5f">つけた印</text>
+</g>
+
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1200" width="750" height="1200" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1200" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">天井のつくりと、傷みの深さ</text>
+<g transform="translate(40,95)">
+<text x="0" y="34" text-anchor="start" font-size="30" font-weight="bold" fill="#5b6b7c">屋根裏</text>
+<rect x="0" y="60" width="430" height="70" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
+<rect x="20" y="130" width="50" height="50" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="110" y="130" width="50" height="50" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="200" y="130" width="50" height="50" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="290" y="130" width="50" height="50" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="380" y="130" width="50" height="50" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="0" y="180" width="430" height="34" fill="#e3e6ea" stroke="#8d96a0" stroke-width="2"/>
+<rect x="0" y="214" width="430" height="10" fill="#0080c9"/>
+<text x="0" y="270" text-anchor="start" font-size="30" font-weight="bold" fill="#5b6b7c">部屋</text>
+<line x1="440" y1="95" x2="490" y2="75" stroke="#1f3a5f" stroke-width="2"/>
+<text x="500" y="85" text-anchor="start" font-size="30" font-weight="bold" fill="#1f3a5f">断熱材</text>
+<line x1="440" y1="155" x2="490" y2="145" stroke="#1f3a5f" stroke-width="2"/>
+<text x="500" y="155" text-anchor="start" font-size="30" font-weight="bold" fill="#1f3a5f">下地の木材</text>
+<line x1="440" y1="197" x2="490" y2="205" stroke="#1f3a5f" stroke-width="2"/>
+<text x="500" y="215" text-anchor="start" font-size="30" font-weight="bold" fill="#1f3a5f">天井板</text>
+<line x1="440" y1="219" x2="490" y2="265" stroke="#1f3a5f" stroke-width="2"/>
+<text x="500" y="275" text-anchor="start" font-size="30" font-weight="bold" fill="#1f3a5f">クロス</text>
+</g>
+<g transform="translate(20,420)">
+<rect x="0" y="0" width="710" height="220" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
+<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">1 表面だけ</text>
+<rect x="24" y="78" width="300" height="44" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
+<rect x="44" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="124" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="204" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="284" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="24" y="156" width="300" height="26" fill="#e3e6ea" stroke="#8d96a0" stroke-width="2"/>
+<rect x="24" y="182" width="300" height="8" fill="#0080c9"/>
+<rect x="114" y="182" width="120" height="8" fill="#b07a3c"/>
+<polygon points="345,135 375,120 375,150" fill="#ff6a00" transform="rotate(180 360 135)"/>
+<rect x="390" y="89" width="300" height="92" rx="12" fill="#ff6a00"/>
+<text x="540" y="124" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">シミ止めして塗る</text>
+<text x="540" y="168" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">クロスの張り替え</text>
+</g>
+<g transform="translate(20,660)">
+<rect x="0" y="0" width="710" height="220" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
+<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">2 天井板まで</text>
+<rect x="24" y="78" width="300" height="44" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
+<rect x="44" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="124" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="204" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="284" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="24" y="156" width="300" height="26" fill="#e3e6ea" stroke="#8d96a0" stroke-width="2"/>
+<rect x="24" y="182" width="300" height="8" fill="#0080c9"/>
+<rect x="114" y="182" width="120" height="8" fill="#b07a3c"/>
+<rect x="114" y="156" width="120" height="26" fill="#b07a3c" opacity="0.85"/>
+<polygon points="345,135 375,120 375,150" fill="#ff6a00" transform="rotate(180 360 135)"/>
+<rect x="390" y="111" width="300" height="48" rx="12" fill="#ff6a00"/>
+<text x="540" y="146" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">天井板の交換</text>
+</g>
+<g transform="translate(20,900)">
+<rect x="0" y="0" width="710" height="220" rx="12" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="3"/>
+<text x="24" y="50" text-anchor="start" font-size="32" font-weight="bold" fill="#1f3a5f">3 下地・断熱材まで</text>
+<rect x="24" y="78" width="300" height="44" fill="#f6e7a8" stroke="#c9a93a" stroke-width="2"/>
+<rect x="44" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="124" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="204" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="284" y="122" width="36" height="34" fill="#d9a46b" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="24" y="156" width="300" height="26" fill="#e3e6ea" stroke="#8d96a0" stroke-width="2"/>
+<rect x="24" y="182" width="300" height="8" fill="#0080c9"/>
+<rect x="114" y="182" width="120" height="8" fill="#b07a3c"/>
+<rect x="114" y="156" width="120" height="26" fill="#b07a3c" opacity="0.85"/>
+<rect x="124" y="122" width="36" height="34" fill="#b07a3c" opacity="0.85"/>
+<rect x="104" y="78" width="140" height="44" fill="#b07a3c" opacity="0.7"/>
+<polygon points="345,135 375,120 375,150" fill="#ff6a00" transform="rotate(180 360 135)"/>
+<rect x="390" y="111" width="300" height="48" rx="12" fill="#ff6a00"/>
+<text x="540" y="146" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">下地から直す</text>
+</g>
+<g transform="translate(0,1150)">
+<rect x="40" y="10" width="50" height="30" fill="#b07a3c"/>
+<text x="105" y="37" text-anchor="start" font-size="30" font-weight="normal" fill="#1f3a5f">シミ・濡れた所</text>
+</g>
+
+</svg>
