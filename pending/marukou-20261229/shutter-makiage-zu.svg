@@ -1,33 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1160" width="750" height="1160" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
 <rect width="750" height="1160" fill="#ffffff"/>
-<text x="375" y="60" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d">巻き上げたときの中のようす</text>
-<text x="375" y="108" text-anchor="middle" font-size="30" fill="#14213d">（シャッターボックスを横から見た図）</text>
-<rect x="60" y="140" width="50" height="700" fill="#d9c7a8" stroke="#14213d" stroke-width="3"/>
-<text x="130" y="830" font-size="30" fill="#14213d">かべ</text>
-<path d="M110 160 H600 V470 H515 M455 470 H110 V160" fill="none" stroke="#14213d" stroke-width="5"/>
-<rect x="112" y="162" width="486" height="306" fill="#f4f5f8"/>
-<path d="M110 160 H600 V470 H515 M455 470 H110 V160" fill="none" stroke="#14213d" stroke-width="5"/>
+<text x="375" y="60" text-anchor="middle" font-size="36" font-weight="bold" fill="#14213d">巻き上げている途中のようす</text>
+<text x="375" y="108" text-anchor="middle" font-size="30" fill="#14213d">（シャッターを横から見た図）</text>
+<rect x="130" y="140" width="50" height="340" fill="#d9c7a8" stroke="#14213d" stroke-width="3"/>
+<text x="60" y="320" text-anchor="start" font-size="30" fill="#14213d">かべ</text>
+<rect x="182" y="162" width="366" height="306" fill="#f4f5f8"/>
+<path d="M195 470 H180 V160 H550 V470 H255" fill="none" stroke="#14213d" stroke-width="5"/>
+<rect x="206" y="482" width="38" height="382" fill="#bfe0f2" stroke="#14213d" stroke-width="3"/>
 <circle cx="355" cy="315" r="130" fill="none" stroke="#8a93a3" stroke-width="14"/>
 <circle cx="355" cy="315" r="112" fill="none" stroke="#8a93a3" stroke-width="14"/>
 <circle cx="355" cy="315" r="94" fill="none" stroke="#8a93a3" stroke-width="14"/>
 <circle cx="355" cy="315" r="76" fill="none" stroke="#8a93a3" stroke-width="14"/>
 <circle cx="355" cy="315" r="52" fill="#14213d"/>
-<rect x="478" y="315" width="14" height="525" fill="#8a93a3"/>
-<rect x="468" y="840" width="34" height="24" fill="#14213d"/>
+<rect x="218" y="315" width="14" height="337" fill="#8a93a3"/>
+<rect x="211" y="650" width="28" height="26" fill="#14213d"/>
 <line x1="40" y1="866" x2="710" y2="866" stroke="#14213d" stroke-width="4"/>
 <text x="700" y="905" text-anchor="end" font-size="30" fill="#14213d">地面</text>
-<line x1="600" y1="800" x2="600" y2="600" stroke="#14213d" stroke-width="16"/><line x1="600" y1="802" x2="600" y2="598" stroke="#ffd400" stroke-width="10"/>
+<text x="190" y="700" text-anchor="end" font-size="30" fill="#14213d">人や車が</text>
+<text x="190" y="740" text-anchor="end" font-size="30" fill="#14213d">通る所</text>
+<line x1="241" y1="663" x2="292" y2="663" stroke="#14213d" stroke-width="3"/>
+<text x="302" y="674" text-anchor="start" font-size="30" fill="#14213d">座板</text>
+<line x1="246" y1="780" x2="292" y2="780" stroke="#14213d" stroke-width="3"/>
+<text x="302" y="791" text-anchor="start" font-size="30" fill="#14213d">ガイドレール</text>
+<rect x="593" y="600" width="14" height="200" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
 <polygon points="600,545 566,605 634,605" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
 <circle cx="355" cy="315" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="355" y="326" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">A</text>
-<circle cx="243" cy="265" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="243" y="276" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">B</text>
-<circle cx="425" cy="520" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="425" y="531" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">C</text>
-<line x1="448" y1="508" x2="476" y2="490" stroke="#e60012" stroke-width="4"/>
+<circle cx="467" cy="265" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="467" y="276" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">B</text>
+<line x1="312" y1="532" x2="238" y2="478" stroke="#e60012" stroke-width="4"/>
+<circle cx="330" cy="545" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="330" y="556" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">C</text>
 <circle cx="86" cy="955" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="86" y="966" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">A</text>
-<text x="126" y="966" font-size="30" fill="#14213d">巻き取りの軸</text>
+<text x="126" y="966" text-anchor="start" font-size="30" fill="#14213d">巻き取りの軸</text>
 <circle cx="86" cy="1013" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="86" y="1024" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">B</text>
-<text x="126" y="1024" font-size="30" fill="#14213d">重なった羽根（こすれる所）</text>
+<text x="126" y="1024" text-anchor="start" font-size="30" fill="#14213d">重なった羽根（こすれる所）</text>
 <circle cx="86" cy="1071" r="26" fill="#e60012" stroke="#fff" stroke-width="4"/><text x="86" y="1082" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">C</text>
-<text x="126" y="1082" font-size="30" fill="#14213d">羽根の出入り口</text>
+<text x="126" y="1082" text-anchor="start" font-size="30" fill="#14213d">羽根の出入り口</text>
 <rect x="60" y="1124" width="52" height="14" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
-<text x="126" y="1141" font-size="30" fill="#14213d">黄色の矢印＝巻き上げる向き</text>
+<text x="126" y="1141" text-anchor="start" font-size="30" fill="#14213d">黄色の矢印＝巻き上げる向き</text>
 </svg>
