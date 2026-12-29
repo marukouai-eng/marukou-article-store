@@ -310,6 +310,11 @@
       "id": "yane-20261229",
       "site": "yane",
       "json": "articles/yane-20261229/article.json"
+    },
+    {
+      "id": "kouatsu-20261230",
+      "site": "kouatsu",
+      "json": "articles/kouatsu-20261230/article.json"
     }
   ]
 }

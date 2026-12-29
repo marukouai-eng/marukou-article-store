@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1040" width="750" height="1040" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
-<rect x="0" y="0" width="750" height="1040" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1080" width="750" height="1080" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1080" fill="#ffffff"/>
 <text x="375" y="58" font-size="36" font-weight="bold" fill="#14213d" text-anchor="middle">壁の状態と進め方</text>
 <text x="175" y="125" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">状態</text>
 <text x="555" y="125" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">進め方</text>
@@ -17,13 +17,13 @@
 <text x="575" y="406" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">ひびを埋めて塗る</text>
 <rect x="30" y="500" width="300" height="140" rx="14" fill="#eef0f5" stroke="#14213d" stroke-width="3"/>
 <circle cx="72" cy="570" r="24" fill="#14213d"/><text x="72" y="581" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
-<text x="102" y="581" font-size="30" font-weight="bold" fill="#14213d">はがれ・ふくれ</text>
+<text x="102" y="581" font-size="30" font-weight="bold" fill="#14213d">小さなはがれ</text>
 <polygon points="342,550 380,550 380,530 420,570 380,610 380,590 342,590" fill="#14213d"/>
 <rect x="430" y="500" width="290" height="140" rx="14" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
-<text x="575" y="581" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">古い塗膜を落とす</text>
+<text x="575" y="561" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">浮いた塗膜を</text><text x="575" y="603" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">落として塗る</text>
 <rect x="30" y="675" width="300" height="140" rx="14" fill="#eef0f5" stroke="#14213d" stroke-width="3"/>
 <circle cx="72" cy="745" r="24" fill="#14213d"/><text x="72" y="756" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
-<text x="102" y="756" font-size="30" font-weight="bold" fill="#14213d">雨じみ・カビ</text>
+<text x="102" y="736" font-size="30" font-weight="bold" fill="#14213d">雨じみ・カビ</text><text x="102" y="778" font-size="30" font-weight="bold" fill="#14213d">大きなふくれ</text>
 <polygon points="342,725 380,725 380,705 420,745 380,785 380,765 342,765" fill="#14213d"/>
 <rect x="430" y="675" width="290" height="140" rx="14" fill="#e60012" stroke="#14213d" stroke-width="3"/>
 <text x="575" y="756" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">先に原因を調べる</text>

@@ -30,6 +30,7 @@
 <g font-size="32" font-weight="bold" fill="#14213d">
 <circle cx="110" cy="300" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="110" y="311" text-anchor="middle">1</text>
 <text x="148" y="311">壁</text>
+<line x1="110" y1="174" x2="110" y2="120" stroke="#14213d" stroke-width="4"/><circle cx="110" cy="120" r="7" fill="#14213d"/>
 <circle cx="110" cy="200" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="110" y="211" text-anchor="middle">2</text>
 <text x="148" y="211">天井</text>
 <circle cx="250" cy="815" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="250" y="826" text-anchor="middle">3</text>
