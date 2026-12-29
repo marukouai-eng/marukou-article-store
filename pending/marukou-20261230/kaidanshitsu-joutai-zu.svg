@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1040" width="750" height="1040" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1040" fill="#ffffff"/>
+<text x="375" y="58" font-size="36" font-weight="bold" fill="#14213d" text-anchor="middle">壁の状態と進め方</text>
+<text x="175" y="125" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">状態</text>
+<text x="555" y="125" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">進め方</text>
+<rect x="30" y="150" width="300" height="140" rx="14" fill="#eef0f5" stroke="#14213d" stroke-width="3"/>
+<circle cx="72" cy="220" r="24" fill="#14213d"/><text x="72" y="231" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="102" y="231" font-size="30" font-weight="bold" fill="#14213d">汚れ・色あせ</text>
+<polygon points="342,200 380,200 380,180 420,220 380,260 380,240 342,240" fill="#14213d"/>
+<rect x="430" y="150" width="290" height="140" rx="14" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<text x="575" y="231" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">洗ってから塗る</text>
+<rect x="30" y="325" width="300" height="140" rx="14" fill="#eef0f5" stroke="#14213d" stroke-width="3"/>
+<circle cx="72" cy="395" r="24" fill="#14213d"/><text x="72" y="406" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="102" y="406" font-size="30" font-weight="bold" fill="#14213d">細いひび</text>
+<polygon points="342,375 380,375 380,355 420,395 380,435 380,415 342,415" fill="#14213d"/>
+<rect x="430" y="325" width="290" height="140" rx="14" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<text x="575" y="406" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">ひびを埋めて塗る</text>
+<rect x="30" y="500" width="300" height="140" rx="14" fill="#eef0f5" stroke="#14213d" stroke-width="3"/>
+<circle cx="72" cy="570" r="24" fill="#14213d"/><text x="72" y="581" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="102" y="581" font-size="30" font-weight="bold" fill="#14213d">はがれ・ふくれ</text>
+<polygon points="342,550 380,550 380,530 420,570 380,610 380,590 342,590" fill="#14213d"/>
+<rect x="430" y="500" width="290" height="140" rx="14" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<text x="575" y="581" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">古い塗膜を落とす</text>
+<rect x="30" y="675" width="300" height="140" rx="14" fill="#eef0f5" stroke="#14213d" stroke-width="3"/>
+<circle cx="72" cy="745" r="24" fill="#14213d"/><text x="72" y="756" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="102" y="756" font-size="30" font-weight="bold" fill="#14213d">雨じみ・カビ</text>
+<polygon points="342,725 380,725 380,705 420,745 380,785 380,765 342,765" fill="#14213d"/>
+<rect x="430" y="675" width="290" height="140" rx="14" fill="#e60012" stroke="#14213d" stroke-width="3"/>
+<text x="575" y="756" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">先に原因を調べる</text>
+<polygon points="40,872 70,872 70,862 92,882 70,902 70,892 40,892" fill="#14213d"/><text x="110" y="893" font-size="30" fill="#14213d">＝状態に合う進め方</text>
+<rect x="40" y="930" width="52" height="40" rx="6" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="110" y="961" font-size="30" fill="#14213d">＝塗り替えで整える</text>
+<rect x="40" y="1000" width="52" height="40" rx="6" fill="#e60012" stroke="#14213d" stroke-width="3"/><text x="110" y="1031" font-size="30" fill="#14213d">＝塗る前に別の工事が要ることも</text>
+</svg>

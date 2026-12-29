@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1120" width="750" height="1120" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1120" fill="#ffffff"/>
+<text x="375" y="58" font-size="36" font-weight="bold" fill="#14213d" text-anchor="middle">建物の中の階段室</text>
+<!-- room -->
+<rect x="50" y="100" width="650" height="800" fill="#f3efe4" stroke="#14213d" stroke-width="5"/>
+<!-- ceiling band -->
+<rect x="52" y="102" width="646" height="36" fill="#d8dce6"/>
+<!-- light A -->
+<rect x="250" y="138" width="90" height="22" rx="6" fill="#fff4b0" stroke="#14213d" stroke-width="3"/>
+<!-- detector B -->
+<ellipse cx="520" cy="146" rx="30" ry="12" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<!-- door with frame -->
+<rect x="520" y="370" width="150" height="250" fill="#14213d"/>
+<rect x="536" y="384" width="118" height="236" fill="#8b9bbd"/>
+<circle cx="640" cy="505" r="7" fill="#14213d"/>
+<!-- exit sign C -->
+<rect x="537" y="314" width="116" height="42" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<text x="595" y="346" font-size="30" fill="#14213d" text-anchor="middle">非常口</text>
+<!-- landing -->
+<rect x="400" y="620" width="298" height="34" fill="#9aa3b5" stroke="#14213d" stroke-width="3"/>
+<!-- stair flight (steps) -->
+<polygon points="52,898 52,858 102,858 102,818 152,818 152,778 202,778 202,738 252,738 252,698 302,698 302,658 352,658 352,620 400,620 400,654 52,898" fill="#9aa3b5" stroke="#14213d" stroke-width="3"/>
+<!-- handrail -->
+<polyline points="72,760 380,538 495,538" fill="none" stroke="#14213d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="127" y1="720" x2="127" y2="818" stroke="#14213d" stroke-width="4"/>
+<line x1="227" y1="648" x2="227" y2="738" stroke="#14213d" stroke-width="4"/>
+<line x1="327" y1="576" x2="327" y2="658" stroke="#14213d" stroke-width="4"/>
+<line x1="450" y1="538" x2="450" y2="620" stroke="#14213d" stroke-width="4"/>
+<!-- labels: paint parts (yellow) -->
+<g font-size="32" font-weight="bold" fill="#14213d">
+<circle cx="110" cy="300" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="110" y="311" text-anchor="middle">1</text>
+<text x="148" y="311">壁</text>
+<circle cx="110" cy="200" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="110" y="211" text-anchor="middle">2</text>
+<text x="148" y="211">天井</text>
+<circle cx="250" cy="815" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="250" y="826" text-anchor="middle">3</text>
+<text x="288" y="826">階段の裏</text>
+<circle cx="250" cy="490" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="250" y="501" text-anchor="middle">4</text>
+<text x="288" y="501">手すり</text>
+<circle cx="488" cy="440" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="488" y="451" text-anchor="middle">5</text>
+<text x="452" y="451" text-anchor="end">扉と枠</text>
+</g>
+<!-- labels: covered (red) -->
+<g font-size="32" font-weight="bold">
+<circle cx="295" cy="205" r="26" fill="#e60012"/><text x="295" y="216" text-anchor="middle" fill="#ffffff">A</text>
+<text x="330" y="216" fill="#14213d">照明</text>
+<circle cx="520" cy="205" r="26" fill="#e60012"/><text x="520" y="216" text-anchor="middle" fill="#ffffff">B</text>
+<text x="555" y="216" fill="#14213d">感知器</text>
+<circle cx="505" cy="336" r="26" fill="#e60012"/><text x="505" y="347" text-anchor="middle" fill="#ffffff">C</text>
+<text x="468" y="347" fill="#14213d" text-anchor="end">誘導灯</text>
+</g>
+<!-- legend -->
+<g font-size="32" fill="#14213d">
+<circle cx="90" cy="970" r="24" fill="#ffd400" stroke="#14213d" stroke-width="3"/><text x="90" y="981" text-anchor="middle" font-weight="bold">1</text>
+<text x="130" y="981">数字＝塗る所</text>
+<circle cx="90" cy="1050" r="24" fill="#e60012"/><text x="90" y="1061" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+<text x="130" y="1061">英字＝覆って塗らない所</text>
+</g>
+</svg>
