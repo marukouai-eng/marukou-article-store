@@ -11,22 +11,27 @@
 <!-- concrete wall -->
 <rect x="290" y="150" width="140" height="640" fill="#d9dee4" stroke="#1f3a5f" stroke-width="4"/>
 <!-- interior finish -->
-<rect x="430" y="150" width="22" height="640" fill="#f3e9d8" stroke="#1f3a5f" stroke-width="3"/>
+<rect x="430" y="150" width="28" height="640" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+<rect x="458" y="150" width="24" height="640" fill="#f3e9d8" stroke="#1f3a5f" stroke-width="3"/>
 <!-- crack -->
-<polyline points="290,280 320,330 340,400 370,460 400,520 430,580" fill="none" stroke="#ff6a00" stroke-width="5"/>
+<polyline points="290,280 320,330 340,400 370,460 400,520 430,580" fill="none" stroke="#ff6a00" stroke-width="26"/>
+<polyline points="288,277 290,280 320,330 340,400 370,460 400,520 430,580 432,583" fill="none" stroke="#ffffff" stroke-width="16"/>
 <!-- water path dotted -->
-<polyline points="210,280 286,280" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="10 8"/>
-<polygon points="286,268 306,280 286,292" fill="#0080c9"/>
-<polyline points="314,345 334,415 364,475 394,535 420,590" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="10 8"/>
+<polyline points="190,280 262,280" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="10 8"/>
+<polygon points="262,268 284,280 262,292" fill="#0080c9"/>
+<polyline points="290,280 320,330 340,400 370,460 400,520 430,580 444,600 444,640" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="10 8"/>
 <!-- stain -->
-<ellipse cx="452" cy="640" rx="14" ry="60" fill="#b07a3c" opacity="0.8"/>
+<rect x="459" y="575" width="22" height="130" fill="#b07a3c"/>
+<polygon points="432,634 456,634 444,658" fill="#0080c9"/>
 <!-- markers -->
 <circle cx="230" cy="335" r="26" fill="#0080c9"/><text x="230" y="346" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">1</text>
 <circle cx="530" cy="640" r="26" fill="#0080c9"/><text x="530" y="651" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">2</text>
-<line x1="470" y1="640" x2="502" y2="640" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="484" y1="640" x2="504" y2="640" stroke="#1f3a5f" stroke-width="3"/>
 <text x="360" y="830" text-anchor="middle" font-size="30" fill="#1f3a5f">コンクリートの壁</text>
 <text x="600" y="185" text-anchor="middle" font-size="30" fill="#1f3a5f">内装</text>
-<line x1="555" y1="175" x2="460" y2="200" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="560" y1="175" x2="472" y2="200" stroke="#1f3a5f" stroke-width="3"/>
+<text x="600" y="285" text-anchor="middle" font-size="30" fill="#1f3a5f">すき間</text>
+<line x1="548" y1="275" x2="444" y2="300" stroke="#1f3a5f" stroke-width="3"/>
 <!-- list -->
 <line x1="40" y1="862" x2="710" y2="862" stroke="#c8d0da" stroke-width="2"/>
 <circle cx="70" cy="903" r="20" fill="#0080c9"/><text x="70" y="913" text-anchor="middle" font-size="26" font-weight="bold" fill="#fff">1</text>
@@ -35,6 +40,7 @@
 <text x="442" y="914" font-size="30" fill="#1f3a5f">シミが出る所</text>
 <line x1="60" y1="962" x2="120" y2="962" stroke="#0080c9" stroke-width="5" stroke-dasharray="10 8"/>
 <text x="132" y="972" font-size="30" fill="#1f3a5f">水の通り道</text>
-<line x1="400" y1="962" x2="450" y2="962" stroke="#ff6a00" stroke-width="5"/>
+<line x1="400" y1="962" x2="450" y2="962" stroke="#ff6a00" stroke-width="26"/>
+<line x1="400" y1="962" x2="450" y2="962" stroke="#ffffff" stroke-width="16"/>
 <text x="462" y="972" font-size="30" fill="#1f3a5f">ひび割れ</text>
 </svg>

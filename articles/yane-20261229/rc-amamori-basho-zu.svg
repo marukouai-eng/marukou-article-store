@@ -19,8 +19,7 @@
 <!-- crack -->
 <polyline points="250,560 262,590 252,615 268,650 258,690" fill="none" stroke="#ff6a00" stroke-width="5"/>
 <!-- pipe penetration -->
-<rect x="580" y="600" width="80" height="22" fill="#9aa5b1" stroke="#1f3a5f" stroke-width="3"/>
-<line x1="660" y1="611" x2="660" y2="760" stroke="#9aa5b1" stroke-width="18"/>
+<polygon points="580,600 671,600 671,760 649,760 649,622 580,622" fill="#9aa5b1" stroke="#1f3a5f" stroke-width="3"/>
 <!-- number markers -->
 <circle cx="375" cy="235" r="26" fill="#0080c9"/><text x="375" y="246" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">1</text>
 <circle cx="120" cy="146" r="26" fill="#0080c9"/><text x="120" y="157" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">2</text>
