@@ -14,21 +14,21 @@
 <!-- nails -->
 <g fill="#a0461e"><circle cx="140" cy="200" r="7"/><circle cx="220" cy="200" r="7"/><circle cx="490" cy="150" r="7"/><circle cx="140" cy="500" r="7"/><circle cx="300" cy="500" r="7"/><circle cx="460" cy="500" r="7"/></g>
 <!-- rust at lap and bottom -->
-<path d="M100 374 q30 18 60 0 q30 18 60 0 l0 10 q-30 16 -60 0 q-30 16 -60 0 Z" fill="#a0461e"/>
+<path d="M390 374 q30 18 60 0 q30 18 60 0 l0 10 q-30 16 -60 0 q-30 16 -60 0 Z" fill="#a0461e"/>
 <path d="M90 600 q40 -16 80 0 q40 -16 80 0 q40 -16 80 0 q40 -16 80 0 q40 -16 90 0 L520 630 L90 630 Z" fill="#a0461e"/>
 <!-- rust under window corner -->
-<path d="M300 300 l0 30 q10 8 20 0 l0 -30 Z" fill="#a0461e"/>
+<path d="M440 303 l0 30 q10 8 20 0 l0 -30 Z" fill="#a0461e"/>
 <!-- flashing / ground -->
 <rect x="80" y="630" width="450" height="16" fill="#12325b"/>
 <text x="540" y="660" font-size="30" fill="#12325b">水切り</text>
-<rect x="60" y="680" width="490" height="30" fill="#c8c8c8"/>
-<text x="305" y="705" font-size="30" fill="#333" text-anchor="middle">基礎</text>
+<rect x="100" y="646" width="410" height="60" fill="#c8c8c8"/>
+<text x="305" y="687" font-size="30" fill="#333" text-anchor="middle">基礎</text>
 <!-- markers -->
 <g stroke="#f7931e" stroke-width="4" fill="none">
 <line x1="498" y1="150" x2="568" y2="150"/>
-<line x1="160" y1="380" x2="560" y2="395"/>
-<line x1="330" y1="320" x2="560" y2="270"/>
-<line x1="470" y1="612" x2="560" y2="520"/>
+<line x1="492" y1="386" x2="570" y2="395"/>
+<line x1="452" y1="324" x2="572" y2="280"/>
+<line x1="470" y1="612" x2="578" y2="543"/>
 </g>
 <g font-size="34" font-weight="bold" text-anchor="middle">
 <circle cx="600" cy="150" r="32" fill="#f7931e"/><text x="600" y="162" fill="#fff">1</text>
