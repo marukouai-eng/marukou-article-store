@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1080" width="750" height="1080" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1080" fill="#ffffff"/>
+<text x="375" y="58" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">トタン外壁の傷みの進み方</text>
+<!-- stage boxes -->
+<g>
+<rect x="30" y="100" width="690" height="190" rx="14" fill="#f2f5f9" stroke="#12325b" stroke-width="4"/>
+<circle cx="88" cy="195" r="36" fill="#12325b"/><text x="88" y="207" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<rect x="150" y="135" width="190" height="120" fill="#7d93ad"/>
+<rect x="150" y="135" width="190" height="120" fill="#ffffff" opacity="0.35"/>
+<g stroke="#5c728c" stroke-width="3"><line x1="175" y1="135" x2="175" y2="255"/><line x1="210" y1="135" x2="210" y2="255"/><line x1="245" y1="135" x2="245" y2="255"/><line x1="280" y1="135" x2="280" y2="255"/><line x1="315" y1="135" x2="315" y2="255"/></g>
+<text x="370" y="185" font-size="34" font-weight="bold" fill="#12325b">色あせ</text>
+<text x="370" y="232" font-size="30" fill="#333">白い粉がつく</text>
+</g>
+<g>
+<rect x="30" y="320" width="690" height="190" rx="14" fill="#f2f5f9" stroke="#12325b" stroke-width="4"/>
+<circle cx="88" cy="415" r="36" fill="#12325b"/><text x="88" y="427" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<rect x="150" y="355" width="190" height="120" fill="#7d93ad"/>
+<g stroke="#5c728c" stroke-width="3"><line x1="175" y1="355" x2="175" y2="475"/><line x1="210" y1="355" x2="210" y2="475"/><line x1="245" y1="355" x2="245" y2="475"/><line x1="280" y1="355" x2="280" y2="475"/><line x1="315" y1="355" x2="315" y2="475"/></g>
+<circle cx="192" cy="385" r="7" fill="#a0461e"/><circle cx="262" cy="385" r="7" fill="#a0461e"/><circle cx="300" cy="440" r="6" fill="#a0461e"/><circle cx="228" cy="452" r="5" fill="#a0461e"/>
+<text x="370" y="405" font-size="34" font-weight="bold" fill="#12325b">点のようなサビ</text>
+<text x="370" y="452" font-size="30" fill="#333">釘・ビスの頭のサビ</text>
+</g>
+<g>
+<rect x="30" y="540" width="690" height="190" rx="14" fill="#f2f5f9" stroke="#12325b" stroke-width="4"/>
+<circle cx="88" cy="635" r="36" fill="#12325b"/><text x="88" y="647" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<rect x="150" y="575" width="190" height="120" fill="#7d93ad"/>
+<g stroke="#5c728c" stroke-width="3"><line x1="175" y1="575" x2="175" y2="695"/><line x1="210" y1="575" x2="210" y2="695"/><line x1="245" y1="575" x2="245" y2="695"/><line x1="280" y1="575" x2="280" y2="695"/><line x1="315" y1="575" x2="315" y2="695"/></g>
+<path d="M150 650 Q190 630 230 655 T340 645 L340 695 L150 695 Z" fill="#a0461e"/>
+<text x="370" y="625" font-size="34" font-weight="bold" fill="#12325b">赤いサビが広がる</text>
+<text x="370" y="672" font-size="30" fill="#333">塗膜がはがれる</text>
+</g>
+<g>
+<rect x="30" y="760" width="690" height="190" rx="14" fill="#fff4e6" stroke="#f7931e" stroke-width="6"/>
+<circle cx="88" cy="855" r="36" fill="#f7931e"/><text x="88" y="867" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<rect x="150" y="795" width="190" height="120" fill="#a0461e"/>
+<g stroke="#7a3214" stroke-width="3"><line x1="175" y1="795" x2="175" y2="915"/><line x1="210" y1="795" x2="210" y2="915"/><line x1="245" y1="795" x2="245" y2="915"/><line x1="280" y1="795" x2="280" y2="915"/><line x1="315" y1="795" x2="315" y2="915"/></g>
+<ellipse cx="238" cy="868" rx="30" ry="20" fill="#222"/>
+<text x="370" y="845" font-size="34" font-weight="bold" fill="#12325b">サビで穴があく</text>
+<text x="370" y="892" font-size="30" fill="#333">板がうすくなる</text>
+</g>
+<!-- legend -->
+<rect x="40" y="985" width="44" height="34" rx="6" fill="#f2f5f9" stroke="#12325b" stroke-width="4"/>
+<text x="96" y="1013" font-size="30" fill="#333">＝塗装を考える段階</text>
+<rect x="40" y="1032" width="44" height="34" rx="6" fill="#fff4e6" stroke="#f7931e" stroke-width="6"/>
+<text x="96" y="1060" font-size="30" fill="#333">＝張り替え・カバー工法も考える段階</text>
+</svg>
