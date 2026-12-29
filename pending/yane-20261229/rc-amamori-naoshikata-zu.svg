@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 960" width="750" height="960" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="960" fill="#ffffff"/>
+<text x="375" y="54" text-anchor="middle" font-size="34" font-weight="bold" fill="#1f3a5f">傷みの状態と主な直し方</text>
+<!-- row1 -->
+<rect x="30" y="90" width="690" height="220" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
+<rect x="60" y="120" width="180" height="160" fill="#d9dee4" stroke="#1f3a5f" stroke-width="3"/>
+<polyline points="120,125 135,165 125,200 142,240 132,275" fill="none" stroke="#ff6a00" stroke-width="3"/>
+<circle cx="300" cy="150" r="26" fill="#0080c9"/><text x="300" y="161" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">1</text>
+<text x="340" y="162" font-size="32" font-weight="bold" fill="#1f3a5f">細いひび</text>
+<text x="280" y="225" font-size="30" fill="#1f3a5f">→ 表面から</text>
+<text x="330" y="270" font-size="30" fill="#1f3a5f">すり込んでふさぐ</text>
+<!-- row2 -->
+<rect x="30" y="340" width="690" height="220" rx="14" fill="#ffffff" stroke="#0080c9" stroke-width="4"/>
+<rect x="60" y="370" width="180" height="160" fill="#d9dee4" stroke="#1f3a5f" stroke-width="3"/>
+<polygon points="128,375 146,375 150,415 140,450 156,490 146,525 128,525 136,490 122,450 132,415" fill="#ff6a00"/>
+<circle cx="300" cy="400" r="26" fill="#0080c9"/><text x="300" y="411" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">2</text>
+<text x="340" y="412" font-size="32" font-weight="bold" fill="#1f3a5f">幅のあるひび</text>
+<text x="280" y="475" font-size="30" fill="#1f3a5f">→ 溝を広げて詰める</text>
+<text x="330" y="520" font-size="30" fill="#1f3a5f">樹脂を注入する</text>
+<!-- row3 -->
+<rect x="30" y="590" width="690" height="220" rx="14" fill="#ffffff" stroke="#ff6a00" stroke-width="4"/>
+<rect x="60" y="620" width="180" height="160" fill="#d9dee4" stroke="#1f3a5f" stroke-width="3"/>
+<polygon points="90,680 200,665 215,725 100,745" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="70" y1="705" x2="230" y2="705" stroke="#a0522d" stroke-width="10"/>
+<circle cx="300" cy="650" r="26" fill="#ff6a00"/><text x="300" y="661" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">3</text>
+<text x="340" y="662" font-size="32" font-weight="bold" fill="#1f3a5f">鉄筋のサビ・爆裂</text>
+<text x="280" y="725" font-size="30" fill="#1f3a5f">→ サビを落とし</text>
+<text x="330" y="770" font-size="30" fill="#1f3a5f">埋め戻す</text>
+<!-- legend -->
+<line x1="60" y1="858" x2="110" y2="858" stroke="#ff6a00" stroke-width="5"/>
+<text x="122" y="868" font-size="30" fill="#1f3a5f">ひび割れ</text>
+<line x1="320" y1="858" x2="370" y2="858" stroke="#a0522d" stroke-width="10"/>
+<text x="382" y="868" font-size="30" fill="#1f3a5f">サビた鉄筋</text>
+<rect x="60" y="895" width="50" height="34" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+<text x="122" y="922" font-size="30" fill="#1f3a5f">コンクリートがはがれた所</text>
+</svg>
