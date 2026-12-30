@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1000" fill="#ffffff"/>
+<text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">トップコート塗り替えの流れ</text>
+<line x1="110" y1="150" x2="110" y2="900" stroke="#12325b" stroke-width="6"/>
+<g font-size="34" font-weight="bold">
+<circle cx="110" cy="150" r="40" fill="#12325b"/><text x="110" y="162" fill="#fff" text-anchor="middle">1</text>
+<text x="180" y="162" fill="#12325b">点検</text>
+<circle cx="110" cy="275" r="40" fill="#12325b"/><text x="110" y="287" fill="#fff" text-anchor="middle">2</text>
+<text x="180" y="287" fill="#12325b">片付け・清掃</text>
+<circle cx="110" cy="400" r="40" fill="#12325b"/><text x="110" y="412" fill="#fff" text-anchor="middle">3</text>
+<text x="180" y="412" fill="#12325b">乾燥</text>
+<circle cx="110" cy="525" r="40" fill="#f7931e"/><text x="110" y="537" fill="#fff" text-anchor="middle">4</text>
+<text x="180" y="537" fill="#12325b">目荒らし・ほこり取り</text>
+<circle cx="110" cy="650" r="40" fill="#f7931e"/><text x="110" y="662" fill="#fff" text-anchor="middle">5</text>
+<text x="180" y="662" fill="#12325b">プライマー（必要な時）</text>
+<circle cx="110" cy="775" r="40" fill="#12325b"/><text x="110" y="787" fill="#fff" text-anchor="middle">6</text>
+<text x="180" y="787" fill="#12325b">トップコートを塗る</text>
+<circle cx="110" cy="900" r="40" fill="#12325b"/><text x="110" y="912" fill="#fff" text-anchor="middle">7</text>
+<text x="180" y="912" fill="#12325b">乾かす（上を歩かない）</text>
+</g>
+<circle cx="70" cy="972" r="16" fill="#f7931e"/>
+<text x="100" y="983" font-size="30" fill="#12325b">＝はがれを防ぐための大切な工程</text>
+</svg>
