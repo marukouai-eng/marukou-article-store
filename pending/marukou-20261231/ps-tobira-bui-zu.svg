@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1200" width="750" height="1200" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+  <rect x="0" y="0" width="750" height="1200" fill="#ffffff"/>
+  <text x="375" y="62" font-size="36" font-weight="bold" fill="#14213d" text-anchor="middle">PS扉の塗る所・覆う所</text>
+
+  <!-- 共用廊下の壁と床 -->
+  <rect x="40" y="100" width="670" height="660" fill="#e6e6e6"/>
+  <rect x="40" y="760" width="670" height="40" fill="#b5b5b5"/>
+
+  <!-- 枠まわりのすき間（シーリング） -->
+  <rect x="218" y="138" width="314" height="622" fill="#7a7a7a"/>
+  <!-- 枠 -->
+  <rect x="230" y="150" width="290" height="610" fill="#14213d"/>
+  <!-- 扉 -->
+  <rect x="252" y="172" width="246" height="588" fill="#c9d3e0"/>
+
+  <!-- ガラリ -->
+  <rect x="300" y="205" width="150" height="95" fill="#ffffff" stroke="#14213d" stroke-width="4"/>
+  <line x1="305" y1="224" x2="445" y2="224" stroke="#14213d" stroke-width="4"/>
+  <line x1="305" y1="243" x2="445" y2="243" stroke="#14213d" stroke-width="4"/>
+  <line x1="305" y1="262" x2="445" y2="262" stroke="#14213d" stroke-width="4"/>
+  <line x1="305" y1="281" x2="445" y2="281" stroke="#14213d" stroke-width="4"/>
+
+  <!-- 部屋番号の表示 -->
+  <rect x="325" y="330" width="100" height="44" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+  <line x1="340" y1="352" x2="410" y2="352" stroke="#9a9a9a" stroke-width="6"/>
+
+  <!-- 鍵・取っ手 -->
+  <rect x="458" y="440" width="18" height="80" rx="4" fill="#444444"/>
+  <circle cx="467" cy="540" r="7" fill="#444444"/>
+
+  <!-- 扉の下の端（サビ） -->
+  <circle cx="290" cy="738" r="9" fill="#a0522d"/>
+  <circle cx="330" cy="745" r="6" fill="#a0522d"/>
+  <circle cx="395" cy="740" r="8" fill="#a0522d"/>
+  <circle cx="455" cy="746" r="6" fill="#a0522d"/>
+
+  <!-- 引き出し線（左） -->
+  <line x1="126" y1="250" x2="236" y2="250" stroke="#14213d" stroke-width="3"/>
+  <line x1="126" y1="560" x2="222" y2="560" stroke="#14213d" stroke-width="3"/>
+  <line x1="126" y1="700" x2="300" y2="736" stroke="#14213d" stroke-width="3"/>
+  <!-- 引き出し線（右） -->
+  <line x1="450" y1="252" x2="624" y2="252" stroke="#14213d" stroke-width="3"/>
+  <line x1="425" y1="352" x2="624" y2="352" stroke="#14213d" stroke-width="3"/>
+  <line x1="476" y1="480" x2="624" y2="480" stroke="#14213d" stroke-width="3"/>
+  <line x1="440" y1="620" x2="624" y2="620" stroke="#14213d" stroke-width="3"/>
+
+  <!-- 番号（黄＝塗る・直す所） -->
+  <circle cx="100" cy="250" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+  <text x="100" y="261" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">3</text>
+  <circle cx="100" cy="560" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+  <text x="100" y="571" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">4</text>
+  <circle cx="100" cy="700" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+  <text x="100" y="711" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">2</text>
+  <circle cx="650" cy="252" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+  <text x="650" y="263" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">5</text>
+  <circle cx="650" cy="620" r="26" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+  <text x="650" y="631" font-size="30" font-weight="bold" fill="#14213d" text-anchor="middle">1</text>
+  <!-- 英字（赤＝覆って塗らない所） -->
+  <circle cx="650" cy="352" r="26" fill="#e60012"/>
+  <text x="650" y="363" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+  <circle cx="650" cy="480" r="26" fill="#e60012"/>
+  <text x="650" y="491" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+
+  <!-- 名前の一覧 -->
+  <line x1="40" y1="830" x2="710" y2="830" stroke="#14213d" stroke-width="2"/>
+  <g font-size="30" fill="#14213d">
+    <circle cx="66" cy="868" r="20" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+    <text x="66" y="878" font-size="30" font-weight="bold" text-anchor="middle">1</text>
+    <text x="98" y="879">扉の表面</text>
+    <circle cx="66" cy="914" r="20" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+    <text x="66" y="924" font-size="30" font-weight="bold" text-anchor="middle">2</text>
+    <text x="98" y="925">扉の下の端</text>
+    <circle cx="66" cy="960" r="20" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+    <text x="66" y="970" font-size="30" font-weight="bold" text-anchor="middle">3</text>
+    <text x="98" y="971">枠</text>
+    <circle cx="66" cy="1006" r="20" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+    <text x="66" y="1016" font-size="30" font-weight="bold" text-anchor="middle">4</text>
+    <text x="98" y="1017">枠まわりのすき間</text>
+    <circle cx="66" cy="1052" r="20" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+    <text x="66" y="1062" font-size="30" font-weight="bold" text-anchor="middle">5</text>
+    <text x="98" y="1063">ガラリ</text>
+
+    <circle cx="420" cy="868" r="20" fill="#e60012"/>
+    <text x="420" y="878" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+    <text x="452" y="879">鍵・取っ手</text>
+    <circle cx="420" cy="914" r="20" fill="#e60012"/>
+    <text x="420" y="924" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+    <text x="452" y="925">部屋番号の表示</text>
+  </g>
+  <!-- 凡例 -->
+  <rect x="400" y="976" width="310" height="196" fill="#f4f4f4" stroke="#14213d" stroke-width="2"/>
+  <circle cx="430" cy="1018" r="16" fill="#ffd400" stroke="#14213d" stroke-width="2"/>
+  <text x="456" y="1029" font-size="30" fill="#14213d">塗る・直す所</text>
+  <circle cx="430" cy="1080" r="16" fill="#e60012"/>
+  <text x="456" y="1091" font-size="30" fill="#14213d">覆って塗らない</text>
+  <circle cx="430" cy="1140" r="10" fill="#a0522d"/>
+  <text x="456" y="1151" font-size="30" fill="#14213d">サビ</text>
+</svg>
