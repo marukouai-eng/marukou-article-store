@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1120" width="750" height="1120" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
-<rect x="0" y="0" width="750" height="1120" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1180" width="750" height="1180" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1180" fill="#ffffff"/>
 <text x="375" y="62" font-size="36" font-weight="bold" fill="#14213d" text-anchor="middle">PS扉の状態と直し方</text>
 <text x="200" y="125" font-size="30" fill="#14213d" text-anchor="middle">いまの状態</text>
 <text x="567" y="125" font-size="30" fill="#14213d" text-anchor="middle">直し方</text>
@@ -42,17 +42,19 @@
 <rect x="30" y="750" width="350" height="160" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
 <rect x="50" y="775" width="64" height="110" fill="#14213d"/>
 <rect x="57" y="782" width="50" height="103" fill="#c9d3e0"/>
-<rect x="42" y="769" width="80" height="122" fill="none" stroke="#7a7a7a" stroke-width="8"/>
-<circle cx="150" cy="795" r="22" fill="#14213d"/>
-<text x="150" y="806" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<path d="M45 885 V770 H119 V885" fill="none" stroke="#7a7a7a" stroke-width="10"/><polygon points="40,800 50,805 50,815 40,810" fill="#ffffff"/><polygon points="40,845 50,850 50,860 40,855" fill="#ffffff"/><polygon points="114,825 124,830 124,840 114,835" fill="#ffffff"/><polygon points="114,860 124,865 124,875 114,870" fill="#ffffff"/>
+<circle cx="160" cy="795" r="22" fill="#14213d"/>
+<text x="160" y="806" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
 <text x="138" y="868" font-size="30" font-weight="bold" fill="#14213d">枠のすき間</text>
 <line x1="384" y1="830" x2="404" y2="830" stroke="#14213d" stroke-width="6"/>
 <polygon points="402,816 418,830 402,844" fill="#14213d"/>
 <rect x="418" y="750" width="310" height="160" rx="10" fill="#e60012"/>
 <text x="573" y="842" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">シーリング打ち替え</text>
-<rect x="30" y="960" width="690" height="150" fill="#f4f4f4" stroke="#14213d" stroke-width="2"/>
+<rect x="30" y="960" width="690" height="205" fill="#f4f4f4" stroke="#14213d" stroke-width="2"/>
 <rect x="52" y="982" width="40" height="34" fill="#ffd400"/><text x="104" y="1010" font-size="30" fill="#14213d">塗り替えで整える</text>
 <rect x="392" y="982" width="40" height="34" fill="#e60012"/><text x="444" y="1010" font-size="30" fill="#14213d">塗る前に別の工事</text>
 <line x1="52" y1="1070" x2="78" y2="1070" stroke="#14213d" stroke-width="6"/><polygon points="76,1056 92,1070 76,1084" fill="#14213d"/><text x="104" y="1081" font-size="30" fill="#14213d">状態に合う直し方</text>
 <circle cx="420" cy="1070" r="10" fill="#a0522d"/><text x="444" y="1081" font-size="30" fill="#14213d">サビ</text>
+<rect x="52" y="1114" width="40" height="34" fill="#7a7a7a"/><text x="104" y="1142" font-size="30" fill="#14213d">シーリング材</text>
+<ellipse cx="420" cy="1131" rx="16" ry="11" fill="#222222"/><text x="444" y="1142" font-size="30" fill="#14213d">穴</text>
 </svg>
