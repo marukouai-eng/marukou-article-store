@@ -24,18 +24,21 @@
 <polyline points="654.8,602.5 657.2,585.4" fill="none" stroke="#1f3a5f" stroke-width="2" stroke-linejoin="round"/>
 <polyline points="150.1,529.0 259.0,544.3 276.1,422.7" fill="none" stroke="#ff6a00" stroke-width="6" stroke-linejoin="round"/>
 <polyline points="494.0,453.3 479.5,556.7 548.8,566.5" fill="none" stroke="#ff6a00" stroke-width="6" stroke-linejoin="round"/>
-<polygon points="269.5,412.5 503.2,445.3 505.8,427.1 272.1,394.2" fill="#4a5a70" stroke="#1f3a5f" stroke-width="2"/>
+<polygon points="269.5,412.5 305.1,417.5 307.7,399.2 272.1,394.2" fill="#4a5a70" stroke="#1f3a5f" stroke-width="2"/>
+<polygon points="467.6,440.3 503.2,445.3 505.8,427.1 470.2,422.1" fill="#4a5a70" stroke="#1f3a5f" stroke-width="2"/>
 <polygon points="291.9,397.0 485.9,424.3 487.6,412.9 293.5,385.6" fill="#bfe3f5" stroke="#1f3a5f" stroke-width="2"/>
+<polygon points="291.9,397.0 299.8,398.1 301.4,386.7 293.5,385.6" fill="#111111"/>
+<polygon points="478.0,423.2 485.9,424.3 487.6,412.9 479.7,411.8" fill="#111111"/>
 <polygon points="272.1,394.2 291.9,397.0 294.4,378.8 274.6,376.0" fill="#4a5a70" stroke="#1f3a5f" stroke-width="1"/>
 <polygon points="485.9,424.3 505.8,427.1 508.3,408.9 488.5,406.1" fill="#4a5a70" stroke="#1f3a5f" stroke-width="1"/>
 <polygon points="219.5,523.9 259.1,529.5 263.9,495.3 250.7,502.7 227.0,513.3" fill="#8a6d3b" stroke="#1f3a5f" stroke-width="2"/>
-<line x1="293.5" y1="385.6" x2="250" y2="215" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="297" y1="390" x2="250" y2="215" stroke="#1f3a5f" stroke-width="3"/>
 <circle cx="250" cy="215" r="28" fill="#0080c9"/><text x="250" y="226" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">1</text>
 <line x1="519.1" y1="562.3" x2="640" y2="330" stroke="#1f3a5f" stroke-width="3"/>
 <circle cx="640" cy="330" r="28" fill="#0080c9"/><text x="640" y="341" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">2</text>
 <line x1="250.1" y1="507.3" x2="120" y2="250" stroke="#1f3a5f" stroke-width="3"/>
 <circle cx="120" cy="250" r="28" fill="#0080c9"/><text x="120" y="261" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">3</text>
-<line x1="270.1" y1="486.9" x2="200" y2="680" stroke="#1f3a5f" stroke-width="3"/>
+<line x1="264.6" y1="526" x2="200" y2="680" stroke="#1f3a5f" stroke-width="3"/>
 <circle cx="200" cy="680" r="28" fill="#0080c9"/><text x="200" y="691" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">4</text>
 <line x1="410.3" y1="402.1" x2="430" y2="215" stroke="#1f3a5f" stroke-width="3"/>
 <text x="445" y="225" text-anchor="start" font-size="30" fill="#1f3a5f">ガラス</text>
@@ -45,10 +48,10 @@
 <text x="20" y="657" text-anchor="start" font-size="30" fill="#1f3a5f">水切り板金</text>
 <line x1="686.9" y1="589.6" x2="680" y2="553" stroke="#1f3a5f" stroke-width="3"/>
 <text x="680" y="545" text-anchor="middle" font-size="30" fill="#1f3a5f">屋根材</text>
-<line x1="604.6" y1="600.1" x2="560" y2="708" stroke="#1f3a5f" stroke-width="3"/>
-<text x="560" y="742" text-anchor="middle" font-size="30" fill="#1f3a5f">防水シート</text>
-<line x1="107.1" y1="547.6" x2="60" y2="742" stroke="#1f3a5f" stroke-width="3"/>
-<text x="20" y="777" text-anchor="start" font-size="30" fill="#1f3a5f">野地板</text>
+<line x1="604.6" y1="600.1" x2="550" y2="708" stroke="#1f3a5f" stroke-width="3"/>
+<text x="540" y="742" text-anchor="middle" font-size="30" fill="#1f3a5f">防水シート</text>
+<line x1="690" y1="630" x2="684" y2="708" stroke="#1f3a5f" stroke-width="3"/>
+<text x="680" y="742" text-anchor="middle" font-size="30" fill="#1f3a5f">野地板</text>
 <text x="345" y="690" text-anchor="middle" font-size="30" fill="#1f3a5f">室内</text>
 <text x="20" y="390" text-anchor="start" font-size="30" fill="#1f3a5f">屋根の上側</text>
 <text x="735" y="470" text-anchor="end" font-size="30" fill="#1f3a5f">屋根の下側</text>

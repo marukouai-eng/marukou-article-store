@@ -40,6 +40,17 @@
 <circle cx="536" cy="337" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
 <circle cx="569" cy="382" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
 <circle cx="582" cy="385" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="469.5" cy="270" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="469.5" cy="330" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="469.5" cy="385" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="644.5" cy="290" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="644.5" cy="350" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="644.5" cy="400" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="505" cy="412.5" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="560" cy="412.5" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="610" cy="412.5" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="530" cy="237.5" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
+<circle cx="590" cy="237.5" r="6" fill="#ffffff" stroke="#0080c9" stroke-width="2"/>
 <rect x="20" y="522" width="710" height="96" fill="#f2f5f9"/>
 <text x="375" y="560" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">いつ</text>
 <text x="192" y="604" text-anchor="middle" font-size="30" fill="#1f3a5f">雨の日・雨のあと</text>
