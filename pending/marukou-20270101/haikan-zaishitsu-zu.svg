@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1030" width="750" height="1030" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1030" fill="#ffffff"/>
+<text x="375" y="60" font-size="36" fill="#14213d" text-anchor="middle" font-weight="bold">管の材質と塗り方</text>
+<rect x="30" y="100" width="330" height="70" rx="10" fill="#14213d"/><text x="195.0" y="147" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="bold">塩ビ管</text>
+<rect x="75.0" y="200" width="240" height="56" rx="6" fill="#8d939c" stroke="#14213d" stroke-width="3"/>
+<rect x="30" y="300" width="330" height="110" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="70" cy="355" r="22" fill="#14213d"/><text x="70" y="366" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="102" y="366" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">汚れ・油分を取る</text>
+<polygon points="173.0,422 217.0,422 195.0,448" fill="#14213d"/>
+<rect x="30" y="460" width="330" height="110" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="70" cy="515" r="22" fill="#14213d"/><text x="70" y="526" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="102" y="526" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">表面を軽く荒らす</text>
+<polygon points="173.0,582 217.0,582 195.0,608" fill="#14213d"/>
+<rect x="30" y="620" width="330" height="110" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="70" cy="675" r="22" fill="#14213d"/><text x="70" y="686" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="102" y="686" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">上塗り</text>
+<rect x="390" y="100" width="330" height="70" rx="10" fill="#14213d"/><text x="555.0" y="147" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="bold">鉄の管</text>
+<rect x="435.0" y="200" width="240" height="56" rx="6" fill="#5b6470" stroke="#14213d" stroke-width="3"/>
+<circle cx="475.0" cy="222" r="8" fill="#a0522d"/><circle cx="515.0" cy="240" r="6" fill="#a0522d"/><circle cx="585.0" cy="218" r="9" fill="#a0522d"/><circle cx="640.0" cy="238" r="7" fill="#a0522d"/><rect x="390" y="300" width="330" height="110" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="430" cy="355" r="22" fill="#14213d"/><text x="430" y="366" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="462" y="366" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">サビを落とす</text>
+<polygon points="533.0,422 577.0,422 555.0,448" fill="#14213d"/>
+<rect x="390" y="460" width="330" height="110" rx="10" fill="#ffd400" stroke="#14213d" stroke-width="3"/>
+<circle cx="430" cy="515" r="22" fill="#14213d"/><text x="430" y="526" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="462" y="526" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">サビ止めを塗る</text>
+<polygon points="533.0,582 577.0,582 555.0,608" fill="#14213d"/>
+<rect x="390" y="620" width="330" height="110" rx="10" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="430" cy="675" r="22" fill="#14213d"/><text x="430" y="686" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="462" y="686" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">上塗り</text>
+<rect x="30" y="800" width="690" height="200" fill="#f4f4f4" stroke="#14213d" stroke-width="2"/>
+<rect x="58" y="828" width="44" height="34" fill="#ffd400" stroke="#14213d" stroke-width="2"/><text x="118" y="856" font-size="30" fill="#14213d" text-anchor="start">鉄の管だけの工程</text>
+<polygon points="58,898 102,898 80,924" fill="#14213d"/><text x="118" y="922" font-size="30" fill="#14213d" text-anchor="start">次の作業</text>
+<circle cx="80" cy="964" r="10" fill="#a0522d"/><text x="118" y="975" font-size="30" fill="#14213d" text-anchor="start">サビ</text>
+
+</svg>
