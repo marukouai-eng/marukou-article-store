@@ -28,7 +28,7 @@
 <circle cx="430" cy="675" r="22" fill="#14213d"/><text x="430" y="686" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
 <text x="462" y="686" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">上塗り</text>
 <rect x="30" y="800" width="690" height="200" fill="#f4f4f4" stroke="#14213d" stroke-width="2"/>
-<rect x="58" y="828" width="44" height="34" fill="#ffd400" stroke="#14213d" stroke-width="2"/><text x="118" y="856" font-size="30" fill="#14213d" text-anchor="start">鉄の管だけの工程</text>
+<rect x="58" y="828" width="44" height="34" fill="#ffd400" stroke="#14213d" stroke-width="2"/><text x="118" y="856" font-size="30" fill="#14213d" text-anchor="start">サビ止めの工程（鉄の管だけ）</text>
 <polygon points="58,898 102,898 80,924" fill="#14213d"/><text x="118" y="922" font-size="30" fill="#14213d" text-anchor="start">次の作業</text>
 <circle cx="80" cy="964" r="10" fill="#a0522d"/><text x="118" y="975" font-size="30" fill="#14213d" text-anchor="start">サビ</text>
 

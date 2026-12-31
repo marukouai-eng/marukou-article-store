@@ -9,7 +9,7 @@
 <circle cx="220" cy="400" r="24" fill="#14213d"/><text x="220" y="411" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
 <circle cx="220" cy="620" r="24" fill="#14213d"/><text x="220" y="631" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
 <text x="300" y="180" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">A 固定金具のサビ</text>
-<polygon points="300,225 330,240 300,255" fill="#14213d"/><rect x="345" y="205" width="375" height="80" rx="10" fill="#e60012" stroke="#14213d" stroke-width="3"/><text x="532" y="256" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">交換</text>
+<polygon points="300,225 330,240 300,255" fill="#14213d"/><rect x="345" y="205" width="375" height="80" rx="10" fill="#e60012" stroke="#14213d" stroke-width="3"/><text x="532" y="256" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">傷んだ金具は交換</text>
 
 <text x="300" y="400" font-size="30" fill="#14213d" text-anchor="start" font-weight="bold">B 割れ・水漏れ</text>
 <polygon points="300,445 330,460 300,475" fill="#14213d"/><rect x="345" y="425" width="375" height="80" rx="10" fill="#e60012" stroke="#14213d" stroke-width="3"/><text x="532" y="476" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">補修か交換</text>
@@ -22,6 +22,6 @@
 <rect x="58" y="968" width="44" height="34" fill="#ffffff" stroke="#14213d" stroke-width="3"/><text x="118" y="996" font-size="30" fill="#14213d" text-anchor="start">塗らずに覆う</text>
 <circle cx="80" cy="1040" r="10" fill="#a0522d"/><text x="118" y="1051" font-size="30" fill="#14213d" text-anchor="start">サビ</text>
 <path d="M420 1022 q-10 17 0 26 q10 -9 0 -26z" fill="#2f80ed"/><text x="450" y="1051" font-size="30" fill="#14213d" text-anchor="start">水漏れ</text>
-<polygon points="64,1080 94,1095 64,1110" fill="#14213d"/><text x="118" y="1106" font-size="30" fill="#14213d" text-anchor="start">直し方</text>
+<polygon points="64,1080 94,1095 64,1110" fill="#14213d"/><text x="118" y="1106" font-size="30" fill="#14213d" text-anchor="start">対応</text>
 
 </svg>
