@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 900" width="750" height="900" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="900" fill="#ffffff"/>
+<text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">見本と壁で見え方が変わる</text>
+<rect x="30" y="100" width="690" height="370" rx="16" fill="#f2f5f9" stroke="#12325b" stroke-width="4"/>
+<text x="60" y="155" font-size="34" font-weight="bold" fill="#12325b">A　明るい色</text>
+<rect x="70" y="215" width="110" height="110" fill="#e3d3b0" stroke="#12325b" stroke-width="3"/>
+<text x="125" y="380" font-size="30" fill="#12325b" text-anchor="middle">小さい見本</text>
+<text x="275" y="235" font-size="30" fill="#12325b" text-anchor="middle">大きく</text>
+<text x="275" y="272" font-size="30" fill="#12325b" text-anchor="middle">塗ると</text>
+<line x1="215" y1="300" x2="318" y2="300" stroke="#f7931e" stroke-width="8"/>
+<polygon points="318,284 345,300 318,316" fill="#f7931e"/>
+<rect x="370" y="180" width="320" height="200" fill="#f4ecdb" stroke="#12325b" stroke-width="3"/>
+<text x="530" y="435" font-size="30" font-weight="bold" fill="#12325b" text-anchor="middle">より明るく見える</text>
+<rect x="30" y="500" width="690" height="370" rx="16" fill="#fff4e6" stroke="#f7931e" stroke-width="4"/>
+<text x="60" y="555" font-size="34" font-weight="bold" fill="#12325b">B　暗い色</text>
+<rect x="70" y="615" width="110" height="110" fill="#6b7178" stroke="#12325b" stroke-width="3"/>
+<text x="125" y="780" font-size="30" fill="#12325b" text-anchor="middle">小さい見本</text>
+<text x="275" y="635" font-size="30" fill="#12325b" text-anchor="middle">大きく</text>
+<text x="275" y="672" font-size="30" fill="#12325b" text-anchor="middle">塗ると</text>
+<line x1="215" y1="700" x2="318" y2="700" stroke="#f7931e" stroke-width="8"/>
+<polygon points="318,684 345,700 318,716" fill="#f7931e"/>
+<rect x="370" y="580" width="320" height="200" fill="#4a4f55" stroke="#12325b" stroke-width="3"/>
+<text x="530" y="835" font-size="30" font-weight="bold" fill="#12325b" text-anchor="middle">より暗く見える</text>
+</svg>

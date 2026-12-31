@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 920" width="750" height="920" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="920" fill="#ffffff"/>
+<text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">色を決めるまでの流れ</text>
+<line x1="90" y1="160" x2="90" y2="760" stroke="#12325b" stroke-width="6"/>
+<g font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">
+<circle cx="90" cy="160" r="40" fill="#12325b"/><text x="90" y="172">1</text>
+<circle cx="90" cy="310" r="40" fill="#12325b"/><text x="90" y="322">2</text>
+<circle cx="90" cy="460" r="40" fill="#f7931e"/><text x="90" y="472">3</text>
+<circle cx="90" cy="610" r="40" fill="#12325b"/><text x="90" y="622">4</text>
+<circle cx="90" cy="760" r="40" fill="#12325b"/><text x="90" y="772">5</text>
+</g>
+<g font-size="32" fill="#12325b">
+<text x="160" y="150" font-weight="bold">色見本帳で候補を絞る</text>
+<text x="160" y="190" font-size="30">（2〜3色まで）</text>
+<text x="160" y="300" font-weight="bold">大きな見本板を用意</text>
+<text x="160" y="340" font-size="30">（塗装会社に相談）</text>
+<text x="160" y="450" font-weight="bold">外で壁に当てて見る</text>
+<text x="160" y="490" font-size="30">（晴れ・くもり、朝と昼）</text>
+<text x="160" y="600" font-weight="bold">つやの具合を決める</text>
+<text x="160" y="750" font-weight="bold">色番号を書面で確かめる</text>
+<text x="160" y="790" font-size="30">（見積書・契約書）</text>
+</g>
+<rect x="160" y="830" width="430" height="66" rx="10" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
+<circle cx="200" cy="863" r="16" fill="#f7931e"/>
+<text x="230" y="874" font-size="30" fill="#12325b">＝色のずれを防ぐ要</text>
+</svg>
