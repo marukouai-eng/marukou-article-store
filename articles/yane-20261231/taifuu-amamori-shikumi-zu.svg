@@ -22,9 +22,9 @@
 <rect x="330" y="46" width="380" height="18" fill="#9aa9bb" stroke="#1f3a5f" stroke-width="3"/>
 <rect x="40" y="10" width="440" height="18" fill="#1f3a5f"/>
 <path d="M 640 37 L 340 37 Q 318 39 316 60 L 316 96" fill="none" stroke="#0080c9" stroke-width="6" marker-end="url(#aw)"/>
-<line x1="720" y1="-50" x2="560" y2="10" stroke="#1f3a5f" stroke-width="8" marker-end="url(#an)"/>
+<line x1="685" y1="-37" x2="560" y2="10" stroke="#1f3a5f" stroke-width="8" marker-end="url(#an)"/>
 </g>
-<text x="620" y="640" font-size="30" font-weight="bold" fill="#1f3a5f">風</text>
+<text x="640" y="692" font-size="30" font-weight="bold" fill="#1f3a5f">風</text>
 <text x="80" y="698" font-size="30" fill="#1f3a5f">上の板</text>
 <text x="520" y="870" font-size="30" fill="#1f3a5f">下の板</text>
 <text x="200" y="800" font-size="30" fill="#ff6a00" font-weight="bold">中へ</text>
