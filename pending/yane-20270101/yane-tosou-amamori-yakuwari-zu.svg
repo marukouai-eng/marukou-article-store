@@ -8,30 +8,30 @@
 </g>
 <!-- layers -->
 <rect x="40" y="250" width="420" height="16" fill="#ff6a00"/>
-<rect x="40" y="266" width="420" height="74" fill="#9aabbd"/>
-<rect x="40" y="340" width="420" height="24" fill="#1f3a5f"/>
-<rect x="40" y="364" width="420" height="66" fill="#dcc196"/>
+<rect x="40" y="266" width="420" height="62" fill="#9aabbd"/>
+<rect x="40" y="352" width="420" height="24" fill="#1f3a5f"/>
+<rect x="40" y="376" width="420" height="62" fill="#dcc196"/>
 <!-- crack -->
-<polygon points="236,250 258,250 250,300 262,340 244,340 234,300" fill="#ffffff"/>
+<polygon points="236,250 258,250 250,290 262,328 240,328 232,290" fill="#ffffff"/>
 <!-- water path through crack, stops on sheet and runs along -->
-<path d="M248 200 L248 328" stroke="#0080c9" stroke-width="7" fill="none"/>
-<polygon points="236,318 260,318 248,336" fill="#0080c9"/>
-<path d="M262 332 L330 332" stroke="#0080c9" stroke-width="7" fill="none" stroke-dasharray="12 8"/>
-<polygon points="328,321 328,343 346,332" fill="#0080c9"/>
+<path d="M248 200 L248 322" stroke="#0080c9" stroke-width="7" fill="none"/>
+<polygon points="236,320 260,320 248,338" fill="#0080c9"/>
+<path d="M268 340 L432 340" stroke="#0080c9" stroke-width="7" fill="none" stroke-dasharray="12 8"/>
+<polygon points="430,329 430,351 450,340" fill="#0080c9"/>
 <!-- labels -->
 <line x1="462" y1="258" x2="488" y2="258" stroke="#1f3a5f" stroke-width="3"/>
-<text x="496" y="236" font-size="30" font-weight="bold" fill="#ff6a00">塗膜（塗装）</text>
+<text x="496" y="268" font-size="30" font-weight="bold" fill="#ff6a00">塗膜（塗装）</text>
 <line x1="462" y1="300" x2="488" y2="300" stroke="#1f3a5f" stroke-width="3"/>
 <text x="496" y="311" font-size="30" font-weight="bold" fill="#1f3a5f">屋根材</text>
-<line x1="462" y1="352" x2="488" y2="366" stroke="#1f3a5f" stroke-width="3"/>
-<text x="496" y="378" font-size="30" font-weight="bold" fill="#1f3a5f">防水シート</text>
-<line x1="462" y1="412" x2="488" y2="432" stroke="#1f3a5f" stroke-width="3"/>
-<text x="496" y="446" font-size="30" font-weight="bold" fill="#1f3a5f">野地板（下地）</text>
-<text x="60" y="490" font-size="30" fill="#1f3a5f">割れから入った水を</text>
-<text x="60" y="532" font-size="30" fill="#1f3a5f">防水シートが受け止める</text>
+<line x1="462" y1="364" x2="488" y2="364" stroke="#1f3a5f" stroke-width="3"/>
+<text x="496" y="375" font-size="30" font-weight="bold" fill="#1f3a5f">防水シート</text>
+<line x1="462" y1="412" x2="488" y2="424" stroke="#1f3a5f" stroke-width="3"/>
+<text x="496" y="436" font-size="30" font-weight="bold" fill="#1f3a5f">野地板（下地）</text>
+<text x="60" y="490" font-size="30" fill="#1f3a5f">割れから入った水は、防水シートの</text>
+<text x="60" y="532" font-size="30" fill="#1f3a5f">上を流れて外へ出る</text>
 <!-- legend -->
-<line x1="470" y1="505" x2="530" y2="505" stroke="#0080c9" stroke-width="7"/>
-<text x="542" y="516" font-size="30" fill="#1f3a5f">雨水</text>
+<line x1="500" y1="180" x2="560" y2="180" stroke="#0080c9" stroke-width="7"/>
+<text x="572" y="191" font-size="30" fill="#1f3a5f">雨水</text>
 <!-- boxes -->
 <rect x="30" y="590" width="690" height="170" rx="14" fill="#fff1e6" stroke="#ff6a00" stroke-width="4"/>
 <text x="60" y="640" font-size="32" font-weight="bold" fill="#ff6a00">塗装が守る所</text>

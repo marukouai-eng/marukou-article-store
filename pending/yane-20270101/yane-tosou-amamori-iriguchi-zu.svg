@@ -2,39 +2,43 @@
 <rect x="0" y="0" width="750" height="1160" fill="#ffffff"/>
 <text x="375" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">塗装だけでは直せない入り口</text>
 <!-- 1F body -->
-<polygon points="60,650 270,575 270,640 620,640 620,890 60,890" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="110,653 270,583 270,640 620,640 620,890 110,890" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
 <!-- 2F body -->
-<rect x="270" y="390" width="350" height="250" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="4"/>
+<polygon points="270,640 270,415 445,269 620,415 620,640" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
 <!-- windows -->
 <rect x="390" y="460" width="110" height="100" fill="#cfe3f2" stroke="#1f3a5f" stroke-width="3"/>
 <rect x="390" y="720" width="110" height="100" fill="#cfe3f2" stroke="#1f3a5f" stroke-width="3"/>
 <!-- upper roof -->
-<polygon points="235,400 445,225 655,400 625,400 445,258 265,400" fill="#9aabbd" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="205,425 445,225 685,425 656,425 445,249 234,425" fill="#9aabbd" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
 <!-- sheet under upper roof (dashed) -->
-<polyline points="282,400 445,266 608,400" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/>
+<polyline points="242,428 445,259 648,428" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/>
 <!-- ridge cap -->
 <polygon points="420,235 445,214 470,235 445,246" fill="#5b6b7c" stroke="#1f3a5f" stroke-width="3"/>
 <!-- crack on right slope -->
-<polyline points="540,306 556,322 546,334 562,350 554,360" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+<polyline points="546,310 556,320 547,324 551,330" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
 <!-- lower roof (shed, attached to 2F wall) -->
-<polygon points="30,650 270,545 270,575 60,650" fill="#9aabbd" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="30,650 258,550 258,570 76,650" fill="#9aabbd" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/>
+<!-- sheet under lower roof, turned up behind flashing -->
+<polyline points="88,654 264,577 264,498" fill="none" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/>
+<!-- flashing -->
+<polygon points="256,496 244,496 244,540 200,560 200,575 256,551" fill="#5b6b7c" stroke="#1f3a5f" stroke-width="3" stroke-linejoin="round"/>
 <!-- number markers -->
 <line x1="445" y1="212" x2="445" y2="168" stroke="#ff6a00" stroke-width="4"/>
 <circle cx="445" cy="140" r="28" fill="#ff6a00"/><text x="445" y="151" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">1</text>
-<line x1="562" y1="338" x2="642" y2="298" stroke="#ff6a00" stroke-width="4"/>
+<line x1="562" y1="328" x2="642" y2="298" stroke="#ff6a00" stroke-width="4"/>
 <circle cx="666" cy="286" r="28" fill="#ff6a00"/><text x="666" y="297" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">2</text>
-<line x1="266" y1="556" x2="198" y2="500" stroke="#ff6a00" stroke-width="4"/>
+<line x1="250" y1="526" x2="200" y2="496" stroke="#ff6a00" stroke-width="4"/>
 <circle cx="180" cy="480" r="28" fill="#ff6a00"/><text x="180" y="491" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">3</text>
-<line x1="322" y1="367" x2="268" y2="302" stroke="#ff6a00" stroke-width="4"/>
+<line x1="322" y1="361" x2="268" y2="302" stroke="#ff6a00" stroke-width="4"/>
 <circle cx="250" cy="282" r="28" fill="#ff6a00"/><text x="250" y="293" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">4</text>
 <!-- list -->
 <g font-size="30" fill="#1f3a5f">
 <circle cx="66" cy="950" r="22" fill="#ff6a00"/><text x="66" y="960" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text><text x="104" y="961">棟板金の浮き・釘抜け</text>
 <circle cx="66" cy="1000" r="22" fill="#ff6a00"/><text x="66" y="1010" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text><text x="104" y="1011">屋根材の割れ・ずれ</text>
-<circle cx="66" cy="1050" r="22" fill="#ff6a00"/><text x="66" y="1060" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text><text x="104" y="1061">屋根と外壁の境目</text>
+<circle cx="66" cy="1050" r="22" fill="#ff6a00"/><text x="66" y="1060" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text><text x="104" y="1061">屋根と外壁の境目（雨押え）</text>
 <circle cx="66" cy="1100" r="22" fill="#ff6a00"/><text x="66" y="1110" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text><text x="104" y="1111">防水シートの傷み</text>
 </g>
-<line x1="440" y1="1050" x2="500" y2="1050" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/>
-<text x="512" y="1040" font-size="30" fill="#1f3a5f">防水シート</text>
-<text x="512" y="1078" font-size="30" fill="#1f3a5f">（屋根材の下）</text>
+<line x1="440" y1="1098" x2="500" y2="1098" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/>
+<text x="512" y="1100" font-size="30" fill="#1f3a5f">防水シート</text>
+<text x="512" y="1138" font-size="30" fill="#1f3a5f">（屋根材の下）</text>
 </svg>

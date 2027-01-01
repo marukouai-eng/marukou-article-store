@@ -360,6 +360,11 @@
       "id": "gaiheki-20270101",
       "site": "gaiheki",
       "json": "articles/gaiheki-20270101/article.json"
+    },
+    {
+      "id": "kouatsu-20270101",
+      "site": "kouatsu",
+      "json": "articles/kouatsu-20270101/article.json"
     }
   ]
 }
