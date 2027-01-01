@@ -365,6 +365,11 @@
       "id": "kouatsu-20270101",
       "site": "kouatsu",
       "json": "articles/kouatsu-20270101/article.json"
+    },
+    {
+      "id": "yane-20270101",
+      "site": "yane",
+      "json": "articles/yane-20270101/article.json"
     }
   ]
 }
