@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 960" width="750" height="960" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
-<rect x="0" y="0" width="750" height="960" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1000" fill="#ffffff"/>
 <text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">洗浄から上塗りまでと雨</text>
 <line x1="90" y1="160" x2="90" y2="760" stroke="#12325b" stroke-width="6"/>
 <g font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">
@@ -21,9 +21,10 @@
 <text x="160" y="750" font-weight="bold">上塗り</text>
 <text x="160" y="790" font-size="30">（中塗りが乾いてから）</text>
 </g>
-<rect x="40" y="835" width="670" height="105" rx="10" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
+<rect x="40" y="835" width="670" height="145" rx="10" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
 <circle cx="80" cy="865" r="16" fill="#f7931e"/>
-<text x="110" y="876" font-size="30" fill="#12325b">＝雨の日・雨の予報の日は行わない</text>
-<circle cx="80" cy="910" r="16" fill="#12325b"/>
-<text x="110" y="921" font-size="30" fill="#12325b">＝天気を見て進める工程</text>
+<text x="110" y="876" font-size="30" fill="#12325b">＝雨の日や、乾く前に雨が</text>
+<text x="140" y="916" font-size="30" fill="#12325b">降りそうな日は行わない</text>
+<circle cx="80" cy="950" r="16" fill="#12325b"/>
+<text x="110" y="961" font-size="30" fill="#12325b">＝天気を見て進める工程</text>
 </svg>

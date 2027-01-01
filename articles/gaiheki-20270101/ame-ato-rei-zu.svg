@@ -14,8 +14,8 @@
 </g>
 <path d="M110 480 Q190 450 260 490 Q320 530 260 600 Q180 650 120 610 Q80 560 110 480 Z" fill="#f7f3ea"/>
 <g stroke="#12325b" stroke-width="3">
-<line x1="215" y1="230" x2="560" y2="230"/>
-<line x1="428" y1="360" x2="560" y2="360"/>
+<line x1="203" y1="230" x2="560" y2="230"/>
+<line x1="429" y1="333" x2="564" y2="360"/>
 <line x1="275" y1="560" x2="560" y2="560"/>
 </g>
 <g font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">
