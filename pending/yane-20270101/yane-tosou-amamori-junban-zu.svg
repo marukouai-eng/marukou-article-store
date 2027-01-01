@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1120" width="750" height="1120" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1120" fill="#ffffff"/>
+<text x="375" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">雨漏りしている屋根を直す順番</text>
+<!-- step1 -->
+<rect x="30" y="100" width="690" height="140" rx="14" fill="#e6f2fa" stroke="#0080c9" stroke-width="4"/>
+<circle cx="90" cy="170" r="34" fill="#1f3a5f"/><text x="90" y="182" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">1</text>
+<text x="150" y="160" font-size="32" font-weight="bold" fill="#1f3a5f">入り口を調べる</text>
+<text x="150" y="206" font-size="30" fill="#1f3a5f">雨漏り調査</text>
+<polygon points="345,258 405,258 375,300" fill="#1f3a5f"/>
+<!-- step2 -->
+<rect x="30" y="318" width="690" height="140" rx="14" fill="#e6f2fa" stroke="#0080c9" stroke-width="4"/>
+<circle cx="90" cy="388" r="34" fill="#1f3a5f"/><text x="90" y="400" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">2</text>
+<text x="150" y="378" font-size="32" font-weight="bold" fill="#1f3a5f">入り口を直す</text>
+<text x="150" y="424" font-size="30" fill="#1f3a5f">板金・屋根材・防水シートなど</text>
+<polygon points="345,476 405,476 375,518" fill="#1f3a5f"/>
+<!-- step3 -->
+<rect x="30" y="536" width="690" height="140" rx="14" fill="#e6f2fa" stroke="#0080c9" stroke-width="4"/>
+<circle cx="90" cy="606" r="34" fill="#1f3a5f"/><text x="90" y="618" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">3</text>
+<text x="150" y="596" font-size="32" font-weight="bold" fill="#1f3a5f">屋根全体の工事を選ぶ</text>
+<text x="150" y="642" font-size="30" fill="#1f3a5f">屋根材と下地の状態を見て</text>
+<!-- branches -->
+<line x1="375" y1="676" x2="375" y2="712" stroke="#1f3a5f" stroke-width="5"/>
+<line x1="190" y1="712" x2="560" y2="712" stroke="#1f3a5f" stroke-width="5"/>
+<polygon points="168,712 212,712 190,746" fill="#1f3a5f"/>
+<polygon points="538,712 582,712 560,746" fill="#1f3a5f"/>
+<rect x="30" y="756" width="330" height="300" rx="14" fill="#fff1e6" stroke="#ff6a00" stroke-width="4"/>
+<text x="195" y="812" text-anchor="middle" font-size="30" font-weight="bold" fill="#ff6a00">屋根材が</text>
+<text x="195" y="854" text-anchor="middle" font-size="30" font-weight="bold" fill="#ff6a00">まだ使える</text>
+<line x1="60" y1="880" x2="330" y2="880" stroke="#ff6a00" stroke-width="3"/>
+<text x="195" y="934" text-anchor="middle" font-size="30" fill="#1f3a5f">塗装で</text>
+<text x="195" y="976" text-anchor="middle" font-size="30" fill="#1f3a5f">表面を守る</text>
+<rect x="390" y="756" width="330" height="300" rx="14" fill="#eef1f5" stroke="#1f3a5f" stroke-width="4"/>
+<text x="555" y="812" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">傷みが</text>
+<text x="555" y="854" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f3a5f">下地まで広い</text>
+<line x1="420" y1="880" x2="690" y2="880" stroke="#1f3a5f" stroke-width="3"/>
+<text x="555" y="934" text-anchor="middle" font-size="30" fill="#1f3a5f">カバー工法</text>
+<text x="555" y="976" text-anchor="middle" font-size="30" fill="#1f3a5f">または葺き替え</text>
+</svg>
