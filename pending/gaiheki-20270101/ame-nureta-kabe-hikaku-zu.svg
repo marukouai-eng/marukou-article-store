@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 700" width="750" height="700" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="700" fill="#ffffff"/>
+<text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">乾いた壁と濡れた壁の違い</text>
+<rect x="25" y="95" width="340" height="580" rx="14" fill="#f2f5f9" stroke="#12325b" stroke-width="3"/>
+<rect x="385" y="95" width="340" height="580" rx="14" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
+<text x="195" y="150" font-size="34" font-weight="bold" fill="#12325b" text-anchor="middle">A 乾いた壁に塗る</text>
+<text x="195" y="192" font-size="30" fill="#12325b" text-anchor="middle">（良い例）</text>
+<text x="555" y="150" font-size="34" font-weight="bold" fill="#12325b" text-anchor="middle">B 濡れた壁に塗る</text>
+<text x="555" y="192" font-size="30" fill="#12325b" text-anchor="middle">（避ける例）</text>
+<rect x="55" y="230" width="280" height="60" fill="#12325b"/>
+<text x="195" y="271" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">塗膜</text>
+<rect x="55" y="290" width="280" height="200" fill="#c9ced6"/>
+<text x="195" y="400" font-size="32" font-weight="bold" fill="#12325b" text-anchor="middle">外壁</text>
+<rect x="415" y="220" width="280" height="60" fill="#12325b"/>
+<text x="555" y="261" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">塗膜</text>
+<rect x="415" y="280" width="280" height="55" fill="#bfe3f5"/>
+<text x="555" y="319" font-size="30" font-weight="bold" fill="#12325b" text-anchor="middle">水分</text>
+<rect x="415" y="335" width="280" height="155" fill="#c9ced6"/>
+<text x="555" y="422" font-size="32" font-weight="bold" fill="#12325b" text-anchor="middle">外壁</text>
+<text x="195" y="560" font-size="30" fill="#12325b" text-anchor="middle">塗膜が壁に</text>
+<text x="195" y="600" font-size="30" fill="#12325b" text-anchor="middle">付きやすい</text>
+<text x="555" y="560" font-size="30" fill="#12325b" text-anchor="middle">塗膜が付きにくく</text>
+<text x="555" y="600" font-size="30" fill="#12325b" text-anchor="middle">はがれ・ふくれの</text>
+<text x="555" y="640" font-size="30" fill="#12325b" text-anchor="middle">原因になることも</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 820" width="750" height="820" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="820" fill="#ffffff"/>
+<text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">乾く前に雨がかかった跡の例</text>
+<rect x="60" y="100" width="420" height="600" fill="#e9e3d6" stroke="#12325b" stroke-width="4"/>
+<text x="270" y="745" font-size="30" fill="#12325b" text-anchor="middle">外壁の一部</text>
+<g stroke="#a89c84" stroke-width="6" stroke-linecap="round" fill="none">
+<path d="M120 140 Q124 220 118 300"/>
+<path d="M160 140 Q156 250 162 360"/>
+<path d="M200 140 Q204 210 198 270"/>
+</g>
+<g fill="#b9ad95">
+<circle cx="330" cy="300" r="9"/><circle cx="380" cy="270" r="7"/><circle cx="420" cy="330" r="10"/>
+<circle cx="350" cy="360" r="8"/><circle cx="400" cy="395" r="7"/><circle cx="320" cy="420" r="9"/>
+</g>
+<path d="M110 480 Q190 450 260 490 Q320 530 260 600 Q180 650 120 610 Q80 560 110 480 Z" fill="#f7f3ea"/>
+<g stroke="#12325b" stroke-width="3">
+<line x1="215" y1="230" x2="560" y2="230"/>
+<line x1="428" y1="360" x2="560" y2="360"/>
+<line x1="275" y1="560" x2="560" y2="560"/>
+</g>
+<g font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">
+<circle cx="600" cy="230" r="36" fill="#f7931e"/><text x="600" y="242">1</text>
+<circle cx="600" cy="360" r="36" fill="#f7931e"/><text x="600" y="372">2</text>
+<circle cx="600" cy="560" r="36" fill="#f7931e"/><text x="600" y="572">3</text>
+</g>
+<g font-size="30" fill="#12325b" text-anchor="middle">
+<text x="600" y="304">流れたすじ</text>
+<text x="600" y="434">雨粒の跡</text>
+<text x="600" y="634">つやのむら</text>
+</g>
+</svg>
