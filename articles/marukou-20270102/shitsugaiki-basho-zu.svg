@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1110" width="750" height="1110" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
-<rect width="750" height="1110" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1120" width="750" height="1120" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect width="750" height="1120" fill="#ffffff"/>
 <text x="375" y="58" font-size="38" font-weight="bold" fill="#14213d" text-anchor="middle">室外機の上げ下げが要る場所</text>
 <!-- panel 1 roof -->
 <rect x="30" y="90" width="690" height="300" rx="14" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
@@ -7,9 +7,9 @@
 <text x="122" y="150" font-size="34" font-weight="bold" fill="#14213d">屋上</text>
 <text x="230" y="150" font-size="30" fill="#14213d">防水工事</text>
 <rect x="60" y="300" width="630" height="40" fill="#9aa3ad"/>
-<rect x="60" y="284" width="630" height="16" fill="#ffd400"/>
-<rect x="60" y="230" width="22" height="54" fill="#9aa3ad"/>
-<rect x="668" y="230" width="22" height="54" fill="#9aa3ad"/>
+<rect x="82" y="284" width="586" height="16" fill="#ffd400"/><rect x="82" y="248" width="10" height="36" fill="#ffd400"/><rect x="658" y="248" width="10" height="36" fill="#ffd400"/>
+<rect x="60" y="230" width="22" height="72" fill="#9aa3ad"/>
+<rect x="668" y="230" width="22" height="72" fill="#9aa3ad"/>
 <rect x="300" y="196" width="170" height="82" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
 <circle cx="345" cy="237" r="28" fill="none" stroke="#14213d" stroke-width="3"/>
 <rect x="312" y="278" width="30" height="8" fill="#14213d"/><rect x="428" y="278" width="30" height="8" fill="#14213d"/>
@@ -23,26 +23,29 @@
 <rect x="60" y="510" width="26" height="170" fill="#9aa3ad"/>
 <text x="96" y="515" font-size="30" fill="#14213d">外壁</text>
 <rect x="86" y="640" width="600" height="40" fill="#9aa3ad"/>
-<rect x="86" y="624" width="600" height="16" fill="#ffd400"/>
-<rect x="640" y="530" width="46" height="94" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<rect x="86" y="624" width="564" height="16" fill="#ffd400"/><rect x="86" y="588" width="10" height="36" fill="#ffd400"/><rect x="640" y="588" width="10" height="36" fill="#ffd400"/>
+<rect x="650" y="530" width="36" height="112" fill="#9aa3ad"/>
 <text x="560" y="520" font-size="30" fill="#14213d">手すり壁</text>
 <rect x="130" y="536" width="170" height="82" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
 <circle cx="175" cy="577" r="28" fill="none" stroke="#14213d" stroke-width="3"/>
 <rect x="142" y="618" width="30" height="8" fill="#14213d"/><rect x="258" y="618" width="30" height="8" fill="#14213d"/>
 <text x="330" y="600" font-size="30" fill="#14213d">室外機</text>
 <!-- panel 3 corridor -->
-<rect x="30" y="740" width="690" height="340" rx="14" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="30" y="740" width="690" height="350" rx="14" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
 <circle cx="78" cy="788" r="28" fill="#14213d"/><text x="78" y="799" font-size="32" font-weight="bold" fill="#ffd400" text-anchor="middle">3</text>
 <text x="122" y="800" font-size="34" font-weight="bold" fill="#14213d">共用廊下</text>
 <text x="122" y="846" font-size="30" fill="#14213d">長尺シート・側溝の防水</text>
-<rect x="60" y="870" width="26" height="160" fill="#9aa3ad"/>
-<rect x="86" y="990" width="600" height="40" fill="#9aa3ad"/>
-<rect x="86" y="976" width="600" height="14" fill="#e60012"/>
-<rect x="110" y="892" width="160" height="82" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
-<circle cx="152" cy="933" r="28" fill="none" stroke="#14213d" stroke-width="3"/>
-<text x="284" y="945" font-size="30" fill="#14213d">室外機</text>
-<rect x="420" y="880" width="110" height="96" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
-<circle cx="475" cy="928" r="26" fill="none" stroke="#14213d" stroke-width="3"/>
-<text x="548" y="940" font-size="30" fill="#14213d">洗濯機</text>
-<text x="100" y="1066" font-size="30" fill="#14213d">赤＝長尺シート</text>
+<rect x="60" y="870" width="26" height="166" fill="#9aa3ad"/>
+<path d="M86 990 L590 990 L590 1016 L656 1016 L656 890 L686 890 L686 1036 L86 1036 Z" fill="#9aa3ad"/>
+<rect x="86" y="976" width="504" height="14" fill="#e60012"/>
+<path d="M590 990 L600 990 L600 1006 L646 1006 L646 976 L656 976 L656 1016 L590 1016 Z" fill="#ffd400"/>
+<rect x="100" y="892" width="140" height="82" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="140" cy="933" r="28" fill="none" stroke="#14213d" stroke-width="3"/>
+<text x="250" y="945" font-size="30" fill="#14213d">室外機</text>
+<rect x="364" y="880" width="96" height="95" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="412" cy="930" r="26" fill="none" stroke="#14213d" stroke-width="3"/>
+<text x="468" y="945" font-size="30" fill="#14213d">洗濯機</text>
+<text x="586" y="926" font-size="30" fill="#14213d">側溝</text>
+<line x1="622" y1="936" x2="622" y2="1000" stroke="#14213d" stroke-width="3"/>
+<text x="100" y="1074" font-size="30" fill="#14213d">赤＝長尺シート　黄＝防水の層</text>
 </svg>
