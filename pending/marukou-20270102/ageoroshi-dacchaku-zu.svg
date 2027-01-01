@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1190" width="750" height="1190" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect width="750" height="1190" fill="#ffffff"/>
+<text x="375" y="58" font-size="38" font-weight="bold" fill="#14213d" text-anchor="middle">上げ下げと脱着の違い</text>
+<!-- A -->
+<rect x="30" y="90" width="690" height="470" rx="14" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="30" y="90" width="690" height="66" rx="14" fill="#14213d"/>
+<text x="60" y="136" font-size="34" font-weight="bold" fill="#ffd400">A 上げ下げ（移動）</text>
+<rect x="60" y="180" width="26" height="230" fill="#9aa3ad"/>
+<text x="100" y="212" font-size="30" fill="#14213d">外壁</text>
+<rect x="86" y="380" width="610" height="30" fill="#9aa3ad"/>
+<rect x="86" y="366" width="610" height="14" fill="#ffd400"/>
+<!-- original position dashed -->
+<rect x="130" y="262" width="160" height="82" rx="6" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="10 8"/>
+<!-- moved unit -->
+<rect x="420" y="262" width="160" height="82" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="462" cy="303" r="28" fill="none" stroke="#14213d" stroke-width="3"/>
+<rect x="310" y="298" width="45" height="10" fill="#14213d"/>
+<polygon points="400,303 350,283 350,323" fill="#14213d"/>
+<!-- pipe connected -->
+<path d="M86 240 C 250 240, 440 220, 470 262" fill="none" stroke="#e60012" stroke-width="8"/>
+<text x="60" y="462" font-size="30" fill="#14213d">配管はつないだまま、</text>
+<text x="60" y="504" font-size="30" fill="#14213d">少し持ち上げる・ずらす</text>
+<text x="60" y="546" font-size="30" fill="#14213d">塗装・防水の工事の中で行う</text>
+<!-- B -->
+<rect x="30" y="590" width="690" height="470" rx="14" fill="#f4f6fa" stroke="#14213d" stroke-width="3"/>
+<rect x="30" y="590" width="690" height="66" rx="14" fill="#14213d"/>
+<text x="60" y="636" font-size="34" font-weight="bold" fill="#ffd400">B 脱着（取り外し）</text>
+<rect x="60" y="680" width="26" height="230" fill="#9aa3ad"/>
+<text x="100" y="712" font-size="30" fill="#14213d">外壁</text>
+<rect x="86" y="880" width="610" height="30" fill="#9aa3ad"/>
+<rect x="86" y="866" width="610" height="14" fill="#ffd400"/>
+<path d="M86 750 L 230 750" fill="none" stroke="#e60012" stroke-width="8"/>
+<path d="M430 750 L 520 750 L 520 770" fill="none" stroke="#e60012" stroke-width="8"/>
+<text x="262" y="762" font-size="30" fill="#14213d">外す</text>
+<rect x="450" y="780" width="160" height="82" rx="6" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<circle cx="492" cy="821" r="28" fill="none" stroke="#14213d" stroke-width="3"/>
+<text x="60" y="962" font-size="30" fill="#14213d">配管を外して取り外す</text>
+<text x="60" y="1004" font-size="30" fill="#14213d">エアコンの業者の作業に</text>
+<text x="60" y="1046" font-size="30" fill="#14213d">なることが多い</text>
+<rect x="30" y="1080" width="690" height="90" rx="12" fill="#ffffff" stroke="#14213d" stroke-width="2"/>
+<rect x="56" y="1102" width="40" height="14" fill="#e60012"/><text x="106" y="1120" font-size="30" fill="#14213d">配管</text>
+<rect x="206" y="1102" width="40" height="14" fill="#ffd400"/><text x="256" y="1120" font-size="30" fill="#14213d">防水の層</text>
+<rect x="436" y="1102" width="40" height="14" fill="#9aa3ad"/><text x="486" y="1120" font-size="30" fill="#14213d">床・壁</text>
+<rect x="56" y="1134" width="40" height="24" fill="none" stroke="#14213d" stroke-width="3" stroke-dasharray="8 6"/><text x="106" y="1158" font-size="30" fill="#14213d">元の位置</text>
+<polygon points="316,1146 286,1134 286,1158" fill="#14213d"/><text x="330" y="1158" font-size="30" fill="#14213d">動かす向き</text>
+</svg>
