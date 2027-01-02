@@ -22,5 +22,5 @@
 <line x1="46" y1="948" x2="96" y2="948" stroke="#0b6fb8" stroke-width="4" stroke-dasharray="12 10"/>
 <text x="110" y="959" font-size="30" fill="#12325b">青の点線＝屋根から落ちる雨</text>
 <rect x="46" y="1012" width="50" height="12" fill="#4d8b31"/>
-<text x="110" y="1029" font-size="30" fill="#12325b">緑＝苔が出やすい所</text>
+<text x="110" y="1029" font-size="30" fill="#12325b">緑＝黒い線・苔が出やすい所</text>
 </svg>

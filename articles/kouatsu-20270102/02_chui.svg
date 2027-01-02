@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 870" width="750" height="870" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="870" fill="#ffffff"/>
+<text x="375" y="62" font-size="38" font-weight="bold" fill="#12325b" text-anchor="middle">洗う時の5つの注意</text>
+<rect x="40" y="100" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="158" r="32" fill="#f59e0b"/><text x="100" y="171" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="155" y="170" font-size="34" font-weight="bold" fill="#12325b">屋根に乗らない</text>
+<polygon points="520,178 680,192 680,204 520,190" fill="#cfe6f6" stroke="#0b6fb8" stroke-width="3"/><circle cx="585" cy="127" r="11" fill="#12325b"/><path d="M585 138V162M585 162L573 182M585 162L597 183M568 148H602" stroke="#12325b" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M632 122L672 162M672 122L632 162" stroke="#d0021b" stroke-width="9" stroke-linecap="round"/>
+<rect x="40" y="240" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="298" r="32" fill="#f59e0b"/><text x="100" y="311" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="155" y="310" font-size="34" font-weight="bold" fill="#12325b">水は離して弱めに</text>
+<rect x="520" y="286" width="52" height="14" fill="#12325b"/><path d="M526 300L520 324H534L540 300Z" fill="#12325b"/><path d="M584 290L640 276M584 294H640M584 298L640 312" stroke="#0b6fb8" stroke-width="4" stroke-dasharray="9 8"/><rect x="664" y="258" width="14" height="80" fill="#cfe6f6" stroke="#0b6fb8" stroke-width="3"/>
+<rect x="40" y="380" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="438" r="32" fill="#f59e0b"/><text x="100" y="451" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="155" y="430" font-size="34" font-weight="bold" fill="#12325b">強くこすらない</text>
+<text x="155" y="474" font-size="34" font-weight="bold" fill="#12325b">溶剤を使わない</text>
+<rect x="530" y="414" width="84" height="20" fill="#12325b"/><path d="M537 434V456" stroke="#12325b" stroke-width="5"/><path d="M551 434V456" stroke="#12325b" stroke-width="5"/><path d="M565 434V456" stroke="#12325b" stroke-width="5"/><path d="M579 434V456" stroke="#12325b" stroke-width="5"/><path d="M593 434V456" stroke="#12325b" stroke-width="5"/><path d="M607 434V456" stroke="#12325b" stroke-width="5"/><polygon points="520,458 680,472 680,484 520,470" fill="#cfe6f6" stroke="#0b6fb8" stroke-width="3"/><path d="M632 402L672 442M672 402L632 442" stroke="#d0021b" stroke-width="9" stroke-linecap="round"/>
+<rect x="40" y="520" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="578" r="32" fill="#f59e0b"/><text x="100" y="591" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="155" y="570" font-size="34" font-weight="bold" fill="#12325b">電気の部品に</text>
+<text x="155" y="614" font-size="34" font-weight="bold" fill="#12325b">水をかけない</text>
+<path d="M505 540C517 556 515 568 505 568C495 568 493 556 505 540Z" fill="#0b6fb8"/><path d="M528 564C540 580 538 592 528 592C518 592 516 580 528 564Z" fill="#0b6fb8"/><path d="M505 592C517 608 515 620 505 620C495 620 493 608 505 592Z" fill="#0b6fb8"/><rect x="548" y="538" width="56" height="80" rx="6" fill="#ffffff" stroke="#12325b" stroke-width="4"/><path d="M566 552V568M586 552V568" stroke="#12325b" stroke-width="5"/><path d="M566 586V602M586 586V602" stroke="#12325b" stroke-width="5"/><path d="M632 558L672 598M672 558L632 598" stroke="#d0021b" stroke-width="9" stroke-linecap="round"/>
+<rect x="40" y="660" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="718" r="32" fill="#f59e0b"/><text x="100" y="731" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="155" y="730" font-size="34" font-weight="bold" fill="#12325b">車と物をどかす</text>
+<path d="M524 738V718L544 714L558 694H594L610 714L626 718V738Z" fill="#cfe6f6" stroke="#12325b" stroke-width="4" stroke-linejoin="round"/><circle cx="548" cy="740" r="11" fill="#12325b"/><circle cx="602" cy="740" r="11" fill="#12325b"/><path d="M640 722H672" stroke="#0b6fb8" stroke-width="6"/><polygon points="670,710 690,722 670,734" fill="#0b6fb8"/>
+<path d="M52 810L80 838M80 810L52 838" stroke="#d0021b" stroke-width="9" stroke-linecap="round"/>
+<text x="100" y="835" font-size="30" fill="#12325b">＝してはいけないこと</text>
+</svg>
