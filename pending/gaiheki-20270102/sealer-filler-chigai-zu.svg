@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1040" width="750" height="1040" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1040" fill="#ffffff"/>
+<text x="375" y="60" font-size="40" font-weight="bold" fill="#12325b" text-anchor="middle">シーラーとフィラーの違い</text>
+<text x="40" y="135" font-size="34" font-weight="bold" fill="#12325b">A シーラー</text>
+<rect x="40" y="160" width="670" height="16" fill="#f7931e"/>
+<rect x="40" y="176" width="670" height="30" fill="#f9c98a"/>
+<rect x="40" y="206" width="670" height="140" fill="#8a94a3"/>
+<g font-size="30" fill="#12325b">
+<text x="40" y="400">薄く塗り、壁に浸み込んで</text>
+<text x="40" y="440">表面を固める</text>
+</g>
+<text x="40" y="530" font-size="34" font-weight="bold" fill="#12325b">B フィラー</text>
+<rect x="40" y="560" width="670" height="60" fill="#f7931e"/>
+<rect x="40" y="620" width="670" height="140" fill="#8a94a3"/>
+<polygon points="200,620 215,620 208,690" fill="#f7931e"/>
+<polygon points="470,620 485,620 478,680" fill="#f7931e"/>
+<g font-size="30" fill="#12325b">
+<text x="40" y="815">厚く塗り、細かいひびや</text>
+<text x="40" y="855">凹凸を埋めてならす</text>
+</g>
+<rect x="40" y="890" width="670" height="120" rx="10" fill="#f2f5f9" stroke="#12325b" stroke-width="3"/>
+<rect x="65" y="915" width="40" height="30" fill="#f7931e"/>
+<text x="115" y="941" font-size="30" fill="#12325b">＝下塗り</text>
+<rect x="385" y="915" width="40" height="30" fill="#8a94a3"/>
+<text x="435" y="941" font-size="30" fill="#12325b">＝外壁</text>
+<rect x="65" y="960" width="40" height="30" fill="#f9c98a"/>
+<text x="115" y="986" font-size="30" fill="#12325b">＝シーラーが浸み込んだ所</text>
+</svg>
