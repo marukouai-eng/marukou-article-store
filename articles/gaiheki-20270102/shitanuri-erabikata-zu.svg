@@ -7,9 +7,9 @@
 <rect x="40" y="330" width="300" height="180" rx="10" fill="#12325b"/>
 <text x="190" y="410">窯業系</text><text x="190" y="452">サイディング</text>
 <rect x="40" y="550" width="300" height="180" rx="10" fill="#12325b"/>
-<text x="190" y="630">鉄・トタン</text><text x="190" y="672">（鉄部）</text>
+<text x="190" y="630">鉄</text><text x="190" y="672">（手すりなど）</text>
 <rect x="40" y="770" width="300" height="180" rx="10" fill="#12325b"/>
-<text x="190" y="850">アルミ・</text><text x="190" y="892">亜鉛めっき</text>
+<text x="190" y="850">アルミ・トタン</text><text x="190" y="892">（亜鉛めっき）</text>
 </g>
 <g fill="#f7931e">
 <polygon points="350,185 385,200 350,215"/>
@@ -20,8 +20,8 @@
 <g font-size="32" fill="#12325b">
 <rect x="400" y="110" width="310" height="180" rx="10" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
 <text x="425" y="175" font-weight="bold">シーラー</text>
-<text x="425" y="220" font-size="30">ひびが多いと</text>
-<text x="425" y="260" font-size="30">フィラー</text>
+<text x="425" y="220" font-size="30">細かいひびが</text>
+<text x="425" y="260" font-size="30">多いとフィラーも</text>
 <rect x="400" y="330" width="310" height="180" rx="10" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
 <text x="425" y="432" font-weight="bold">シーラー</text>
 <rect x="400" y="550" width="310" height="180" rx="10" fill="#fff4e6" stroke="#f7931e" stroke-width="3"/>
