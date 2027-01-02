@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 820" width="750" height="820" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="820" fill="#ffffff"/>
+<text x="375" y="62" font-size="38" font-weight="bold" fill="#12325b" text-anchor="middle">洗う時の5つの注意</text>
+<rect x="40" y="100" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="158" r="32" fill="#f59e0b"/><text x="100" y="171" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="155" y="170" font-size="34" font-weight="bold" fill="#12325b">屋根に乗らない</text>
+<rect x="40" y="240" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="298" r="32" fill="#f59e0b"/><text x="100" y="311" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="155" y="310" font-size="34" font-weight="bold" fill="#12325b">水は離して弱めに</text>
+<rect x="40" y="380" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="438" r="32" fill="#f59e0b"/><text x="100" y="451" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="155" y="450" font-size="34" font-weight="bold" fill="#12325b">こすらない・溶剤を使わない</text>
+<rect x="40" y="520" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="578" r="32" fill="#f59e0b"/><text x="100" y="591" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="155" y="590" font-size="34" font-weight="bold" fill="#12325b">電気の部品に水をかけない</text>
+<rect x="40" y="660" width="670" height="116" fill="#f4f9fd" stroke="#0b6fb8" stroke-width="3"/>
+<circle cx="100" cy="718" r="32" fill="#f59e0b"/><text x="100" y="731" font-size="36" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="155" y="730" font-size="34" font-weight="bold" fill="#12325b">車と物をどかす</text>
+</svg>

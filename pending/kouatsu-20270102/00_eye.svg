@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="1200" height="900" fill="#f4f9fd"/>
+<rect x="0" y="0" width="1200" height="24" fill="#0b6fb8"/>
+<text x="600" y="170" font-size="84" font-weight="bold" fill="#12325b" text-anchor="middle">カーポートの屋根の</text>
+<text x="600" y="280" font-size="84" font-weight="bold" fill="#12325b" text-anchor="middle">水垢・黒ずみ</text>
+<text x="600" y="370" font-size="48" font-weight="bold" fill="#0b6fb8" text-anchor="middle">高圧洗浄で洗う時の注意</text>
+<polygon points="250,520 950,480 950,505 250,545" fill="#cfe6f6" stroke="#0b6fb8" stroke-width="6"/>
+<rect x="280" y="545" width="34" height="245" fill="#12325b"/>
+<rect x="886" y="505" width="34" height="285" fill="#12325b"/>
+<rect x="150" y="790" width="900" height="40" fill="#c9d1d9"/>
+</svg>

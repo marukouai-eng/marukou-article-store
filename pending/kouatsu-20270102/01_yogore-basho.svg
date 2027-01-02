@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1060" width="750" height="1060" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1060" fill="#ffffff"/>
+<text x="375" y="62" font-size="38" font-weight="bold" fill="#12325b" text-anchor="middle">カーポートの汚れやすい所</text>
+<polygon points="60,212 660,262 660,286 60,236" fill="#cfe6f6" stroke="#0b6fb8" stroke-width="4"/>
+<rect x="110" y="241" width="30" height="279" fill="#12325b"/>
+<rect x="40" y="520" width="670" height="40" fill="#c9d1d9"/>
+<line x1="654" y1="294" x2="654" y2="506" stroke="#0b6fb8" stroke-width="4" stroke-dasharray="12 10"/>
+<rect x="620" y="514" width="70" height="12" fill="#4d8b31"/>
+<circle cx="330" cy="170" r="27" fill="#f59e0b"/><text x="330" y="182" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="660" cy="200" r="27" fill="#f59e0b"/><text x="660" y="212" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="200" cy="400" r="27" fill="#f59e0b"/><text x="200" y="412" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="570" cy="460" r="27" fill="#f59e0b"/><text x="570" y="472" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<line x1="40" y1="610" x2="710" y2="610" stroke="#b8c7d3" stroke-width="2"/>
+<circle cx="70" cy="658" r="24" fill="#f59e0b"/><text x="70" y="669" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="110" y="669" font-size="32" fill="#12325b">屋根の板：水垢・黒ずみ</text>
+<circle cx="70" cy="728" r="24" fill="#f59e0b"/><text x="70" y="739" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="110" y="739" font-size="32" fill="#12325b">屋根の低い端：落ち葉</text>
+<circle cx="70" cy="798" r="24" fill="#f59e0b"/><text x="70" y="809" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="110" y="809" font-size="32" fill="#12325b">柱：土ぼこり・泥はね</text>
+<circle cx="70" cy="868" r="24" fill="#f59e0b"/><text x="70" y="879" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="110" y="879" font-size="32" fill="#12325b">下の土間：黒い線・苔</text>
+<line x1="46" y1="948" x2="96" y2="948" stroke="#0b6fb8" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="110" y="959" font-size="30" fill="#12325b">青の点線＝屋根から落ちる雨</text>
+<rect x="46" y="1012" width="50" height="12" fill="#4d8b31"/>
+<text x="110" y="1029" font-size="30" fill="#12325b">緑＝苔が出やすい所</text>
+</svg>
