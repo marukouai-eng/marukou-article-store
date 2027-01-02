@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1160" width="750" height="1160" font-family="'Yu Gothic','Meiryo','Noto Sans JP',sans-serif">
+<rect x="0" y="0" width="750" height="1160" fill="#ffffff"/>
+<text x="375" y="58" text-anchor="middle" font-size="36" font-weight="bold" fill="#1f3a5f">雨が入りやすい5つの場所</text>
+<!-- ground -->
+<line x1="30" y1="870" x2="720" y2="870" stroke="#1f3a5f" stroke-width="4"/>
+<!-- body -->
+<rect x="100" y="230" width="450" height="640" fill="#f2f5f9" stroke="#1f3a5f" stroke-width="4"/>
+<!-- parapet cap (kasagi) -->
+<rect x="90" y="214" width="470" height="18" fill="#5b6b7c" stroke="#1f3a5f" stroke-width="3"/>
+<!-- roof floor behind parapet (dashed) -->
+<line x1="104" y1="290" x2="546" y2="290" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/>
+<!-- panel joints (vertical) -->
+<g stroke="#9aabbd" stroke-width="3">
+<line x1="190" y1="232" x2="190" y2="868"/><line x1="280" y1="232" x2="280" y2="868"/>
+<line x1="370" y1="232" x2="370" y2="868"/><line x1="460" y1="232" x2="460" y2="868"/>
+</g>
+<!-- floor joint (horizontal) -->
+<line x1="102" y1="560" x2="548" y2="560" stroke="#9aabbd" stroke-width="3"/>
+<!-- highlighted joint -->
+<line x1="190" y1="600" x2="190" y2="860" stroke="#ff6a00" stroke-width="6"/>
+<!-- windows -->
+<rect x="300" y="360" width="130" height="110" fill="#cfe3f2" stroke="#1f3a5f" stroke-width="3"/>
+<rect x="300" y="660" width="130" height="110" fill="#cfe3f2" stroke="#1f3a5f" stroke-width="3"/>
+<!-- balcony -->
+<rect x="550" y="540" width="150" height="22" fill="#9aabbd" stroke="#1f3a5f" stroke-width="3"/>
+<g stroke="#1f3a5f" stroke-width="3" fill="none">
+<line x1="556" y1="460" x2="700" y2="460"/>
+<line x1="700" y1="460" x2="700" y2="540"/>
+<line x1="604" y1="460" x2="604" y2="540"/><line x1="652" y1="460" x2="652" y2="540"/>
+</g>
+<!-- markers -->
+<g font-size="30" font-weight="bold" text-anchor="middle">
+<line x1="190" y1="720" x2="140" y2="770" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="60" cy="790" r="28" fill="#ff6a00"/><text x="60" y="801" fill="#ffffff">1</text>
+<line x1="88" y1="790" x2="140" y2="770" stroke="#ff6a00" stroke-width="4"/>
+<line x1="325" y1="290" x2="325" y2="160" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="325" cy="136" r="28" fill="#ff6a00"/><text x="325" y="147" fill="#ffffff">2</text>
+<line x1="540" y1="214" x2="600" y2="160" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="620" cy="140" r="28" fill="#ff6a00"/><text x="620" y="151" fill="#ffffff">3</text>
+<line x1="430" y1="400" x2="500" y2="350" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="520" cy="330" r="28" fill="#ff6a00"/><text x="520" y="341" fill="#ffffff">4</text>
+<line x1="650" y1="562" x2="650" y2="620" stroke="#ff6a00" stroke-width="4"/>
+<circle cx="650" cy="646" r="28" fill="#ff6a00"/><text x="650" y="657" fill="#ffffff">5</text>
+</g>
+<!-- legend -->
+<g font-size="30" fill="#1f3a5f">
+<circle cx="66" cy="920" r="22" fill="#ff6a00"/><text x="66" y="930" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text><text x="104" y="931">外壁パネルの継ぎ目</text>
+<circle cx="66" cy="970" r="22" fill="#ff6a00"/><text x="66" y="980" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text><text x="104" y="981">屋上（陸屋根）の防水層</text>
+<circle cx="66" cy="1020" r="22" fill="#ff6a00"/><text x="66" y="1030" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text><text x="104" y="1031">パラペット・笠木</text>
+<circle cx="66" cy="1070" r="22" fill="#ff6a00"/><text x="66" y="1080" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text><text x="104" y="1081">窓まわり</text>
+<circle cx="390" cy="1070" r="22" fill="#ff6a00"/><text x="390" y="1080" text-anchor="middle" font-weight="bold" fill="#ffffff">5</text><text x="428" y="1081">ベランダ</text>
+<line x1="44" y1="1124" x2="94" y2="1124" stroke="#0080c9" stroke-width="5" stroke-dasharray="14 9"/><text x="104" y="1134">屋上の床の位置（壁の向こう）</text>
+</g>
+</svg>
